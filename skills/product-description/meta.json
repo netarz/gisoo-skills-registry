@@ -1,0 +1,36 @@
+{
+  "id": "product-description",
+  "title": "Store product description",
+  "title_fa": "توضیحات محصول فروشگاهی",
+  "description": "Write a product page description that leads with the buyer's benefit, then specifications, usage notes and a clear invitation to buy.",
+  "description_fa": "توضیح صفحهٔ محصول را با فایدهٔ خریدار شروع می‌کند و بعد مشخصات، نکتهٔ استفاده و دعوت روشن به خرید را می‌آورد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ecommerce",
+    "writing"
+  ],
+  "tags": [
+    "توضیح محصول",
+    "فروشگاه اینترنتی",
+    "متن فروش",
+    "مشخصات",
+    "فایده",
+    "صفحهٔ محصول"
+  ],
+  "features": [
+    "خط اول متمرکز بر مشکل و فایده",
+    "تبدیل مشخصات فنی به فایدهٔ ملموس",
+    "بخش‌بندی برای خواندن سریع روی موبایل",
+    "فهرست نکته‌های استفاده و نگهداری",
+    "دعوت به خرید بدون فشار"
+  ],
+  "example": "برای یک کیف چرم دست‌دوز در فروشگاه اینستاگرامی‌ام توضیح محصول بنویس، مخاطبم خانم‌های شاغل هستند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

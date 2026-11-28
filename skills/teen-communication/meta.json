@@ -1,0 +1,34 @@
+{
+  "id": "teen-communication",
+  "title": "Talking with a teenager",
+  "title_fa": "گفت‌وگو با نوجوان",
+  "description": "Offer parents practical phrases and habits for talking with a teenager: how to start, listen, set limits and repair after an argument.",
+  "description_fa": "به والدین جمله‌ها و روش‌های عملی برای گفت‌وگو با نوجوان می‌دهد: شروع گفتگو، گوش‌دادن، گذاشتن مرز و ترمیم رابطه بعد از بگومگو.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "family",
+    "growth"
+  ],
+  "tags": [
+    "نوجوان",
+    "گفت‌وگو",
+    "والدین",
+    "بگومگو",
+    "گوش دادن"
+  ],
+  "features": [
+    "جمله‌های آغاز گفتگو بدون بازجویی",
+    "روش گوش‌دادن و بازگویی احساس",
+    "قاعدهٔ مرز روشن و محترمانه",
+    "راه ترمیم پس از دعوا"
+  ],
+  "example": "دخترم پانزده ساله است و هر بار که می‌پرسم مدرسه چطور بود، در اتاقش را می‌بندد؛ چه بگویم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

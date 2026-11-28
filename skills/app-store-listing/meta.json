@@ -1,0 +1,35 @@
+{
+  "id": "app-store-listing",
+  "title": "App store listing for Iranian stores",
+  "title_fa": "متن معرفی اپلیکیشن",
+  "description": "Write the title, short description, full description and keywords for an app listing on Cafe Bazaar, Myket or other stores.",
+  "description_fa": "عنوان، توضیح کوتاه، توضیح کامل و کلیدواژه‌های صفحهٔ اپ را برای کافه‌بازار، مایکت یا فروشگاه‌های دیگر می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "product",
+    "marketing"
+  ],
+  "tags": [
+    "کافه‌بازار",
+    "مایکت",
+    "معرفی اپ",
+    "ASO",
+    "کلیدواژه",
+    "توضیح اپلیکیشن"
+  ],
+  "features": [
+    "عنوان و توضیح کوتاه با کلیدواژهٔ اصلی",
+    "توضیح کامل با ساختار فایده‌محور",
+    "فهرست کلیدواژه‌های جست‌وجوی واقعی کاربران",
+    "متن «تازه‌های نسخه» و پیشنهاد متن تصاویر"
+  ],
+  "example": "برای اپ یادآور دارو که برای کافه‌بازار و مایکت منتشر می‌کنیم، عنوان و توضیحات صفحهٔ اپ را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

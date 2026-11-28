@@ -1,0 +1,35 @@
+{
+  "id": "grammar-explainer",
+  "title": "Grammar explainer for Persian speakers",
+  "title_fa": "توضیح گرامر انگلیسی برای فارسی‌زبان",
+  "description": "Explain an English grammar rule by contrasting it with Persian, using short examples, common mistakes of Persian speakers and a mini exercise.",
+  "description_fa": "قاعدهٔ گرامری را با مقایسه با زبان فارسی توضیح می‌دهد، خطاهای رایج فارسی‌زبانان را نشان می‌دهد و تمرین کوتاه با پاسخ می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "language",
+    "education"
+  ],
+  "tags": [
+    "گرامر انگلیسی",
+    "زمان‌ها",
+    "مقایسه فارسی و انگلیسی",
+    "تمرین",
+    "خطای رایج",
+    "قاعده"
+  ],
+  "features": [
+    "قاعده در سه خط ساده",
+    "مقایسه با ساختار معادل فارسی",
+    "خطاهای رایج فارسی‌زبانان با تصحیح",
+    "تمرین کوتاه همراه پاسخ"
+  ],
+  "example": "فرق Present Perfect و Past Simple را با مثال برایم توضیح بده، همیشه قاطی‌شان می‌کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

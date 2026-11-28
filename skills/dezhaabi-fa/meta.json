@@ -1,0 +1,35 @@
+{
+  "id": "dezhaabi-fa",
+  "title": "Persian equivalents for foreign words",
+  "title_fa": "زدودن واژه‌های بیگانه",
+  "description": "Suggest common Persian equivalents for foreign words in a text, with options by register, and keep the original where no natural equivalent exists.",
+  "description_fa": "برای واژه‌های بیگانه معادل‌های فارسی رایج پیشنهاد می‌دهد و جایی را که معادل طبیعی ندارد به همان شکل می‌گذارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "editing-fa",
+    "writing"
+  ],
+  "tags": [
+    "معادل فارسی",
+    "واژهٔ بیگانه",
+    "واژه‌گزینی",
+    "فرهنگستان",
+    "ویرایش",
+    "واژگان"
+  ],
+  "features": [
+    "فهرست واژه‌های بیگانه متن",
+    "دو تا سه معادل برای هر واژه با لحن‌های مختلف",
+    "نگه داشتن اصطلاح‌های تخصصی جاافتاده",
+    "بازنویسی متن با گزینه‌های انتخاب‌شده"
+  ],
+  "example": "متن اداری من پر از کلمه‌های انگلیسی است؛ معادل فارسی روان برایشان پیشنهاد بده ولی اصطلاح‌های فنی را نگه دار",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

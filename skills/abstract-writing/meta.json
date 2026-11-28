@@ -1,0 +1,36 @@
+{
+  "id": "abstract-writing",
+  "title": "Structured abstract for a paper",
+  "title_fa": "نگارش چکیده مقاله",
+  "description": "Write a structured abstract of a research paper with background, objective, method, results and conclusion, within a word limit.",
+  "description_fa": "چکیدهٔ ساختاریافتهٔ مقاله را با زمینه، هدف، روش، یافته و نتیجه می‌نویسد و آن را در سقف تعداد کلمهٔ نشریه نگه می‌دارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "research",
+    "writing"
+  ],
+  "tags": [
+    "چکیده",
+    "مقاله علمی",
+    "نشریه",
+    "واژه‌های کلیدی",
+    "پایان‌نامه",
+    "نگارش علمی"
+  ],
+  "features": [
+    "پنج بخش: زمینه، هدف، روش، یافته، نتیجه",
+    "رعایت سقف کلمه",
+    "یافتهٔ اصلی با عدد یا جهت مشخص",
+    "پیشنهاد پنج واژهٔ کلیدی",
+    "نسخهٔ یک‌پاراگرافی و نسخهٔ ساختاریافته"
+  ],
+  "example": "این مقاله را با نتایجش خلاصه کن و چکیدهٔ ۲۵۰ کلمه‌ای بنویس؛ می‌خواهم برای مجلهٔ علمی بفرستم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

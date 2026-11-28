@@ -1,0 +1,36 @@
+{
+  "id": "practice-test-self",
+  "title": "Self-assessment practice test",
+  "title_fa": "آزمون خودسنجی",
+  "description": "Create a practice test with an answer key from the user's own study material, balanced across recall, understanding and application.",
+  "description_fa": "از مطالب خود کاربر آزمون تمرینی همراه با پاسخ‌نامه می‌سازد؛ پرسش‌ها بین حفظ، فهم و کاربرد تقسیم می‌شوند و بارم‌بندی دارند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "study",
+    "education"
+  ],
+  "tags": [
+    "آزمون تمرینی",
+    "خودسنجی",
+    "پاسخ‌نامه",
+    "سؤال امتحانی",
+    "مرور",
+    "بارم‌بندی"
+  ],
+  "features": [
+    "پرسش‌ها در سه سطح: یادآوری، فهم، کاربرد",
+    "ترکیب تستی، کوتاه‌پاسخ و تشریحی",
+    "پاسخ‌نامه با توضیح کوتاه",
+    "بارم‌بندی و زمان پیشنهادی",
+    "جدول تحلیل نتیجه بر اساس مبحث"
+  ],
+  "example": "از این جزوهٔ فیزیک فصل الکتریسیته یک آزمون چهل‌دقیقه‌ای با پاسخ‌نامه بساز تا خودم را بسنجم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

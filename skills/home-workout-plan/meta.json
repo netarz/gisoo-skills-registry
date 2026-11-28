@@ -1,0 +1,34 @@
+{
+  "id": "home-workout-plan",
+  "title": "Home workout plan",
+  "title_fa": "برنامه ورزش خانگی",
+  "description": "Create a beginner-friendly weekly home workout plan without equipment, with warm-up, exercises, progression and safety notes.",
+  "description_fa": "برنامهٔ هفتگی ورزش خانگی مناسب مبتدی و بدون وسیله می‌چیند؛ با گرم‌کردن، حرکت‌ها، افزایش تدریجی و نکته‌های ایمنی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "health",
+    "lifestyle"
+  ],
+  "tags": [
+    "ورزش خانگی",
+    "برنامه تمرین",
+    "مبتدی",
+    "گرم‌کردن",
+    "بدون وسیله"
+  ],
+  "features": [
+    "برنامهٔ سه تا پنج روزه با زمان هر جلسه",
+    "حرکت‌های بدون وسیله با توضیح فرم درست",
+    "گرم‌کردن و سردکردن مشخص",
+    "قاعدهٔ افزایش تدریجی شدت"
+  ],
+  "example": "اضافه‌وزن ندارم ولی بی‌تحرکم، برنامهٔ ورزش خانگی نیم‌ساعته برای چهار روز در هفته و بدون وسیله می‌خواهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

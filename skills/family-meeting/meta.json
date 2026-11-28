@@ -1,0 +1,34 @@
+{
+  "id": "family-meeting",
+  "title": "Family meeting facilitator",
+  "title_fa": "جلسه خانوادگی منظم",
+  "description": "Plan a short, orderly family meeting with an agenda, turn-taking rules and written decisions so everyone is heard and tasks are shared fairly.",
+  "description_fa": "جلسهٔ کوتاه و منظم خانوادگی طراحی می‌کند؛ دستور جلسه، نوبت صحبت، تصمیم‌های ثبت‌شده و تقسیم کارها را مرتب می‌چیند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "family",
+    "planning"
+  ],
+  "tags": [
+    "جلسه خانوادگی",
+    "گفتگو",
+    "تقسیم کار",
+    "تصمیم‌گیری",
+    "نوبت صحبت"
+  ],
+  "features": [
+    "دستور جلسهٔ پانزده‌دقیقه‌ای",
+    "قانون‌های نوبت صحبت برای بزرگ و کوچک",
+    "جدول تصمیم و مسئول و مهلت",
+    "قالب مرور جلسهٔ هفتهٔ بعد"
+  ],
+  "example": "می‌خواهیم هر هفته یک جلسهٔ خانوادگی کوتاه داشته باشیم تا سر کارهای خانه و برنامهٔ آخر هفته دعوا نشود، ساختارش را بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

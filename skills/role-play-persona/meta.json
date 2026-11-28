@@ -1,0 +1,34 @@
+{
+  "id": "role-play-persona",
+  "title": "Assistant persona builder",
+  "title_fa": "ساخت شخصیت دستیار",
+  "description": "Define a consistent persona for a chatbot or assistant, with role, audience, tone, knowledge limits, boundaries and sample replies.",
+  "description_fa": "شخصیت یکدست برای چت‌بات یا دستیار تعریف می‌کند؛ نقش، مخاطب، لحن، حد دانش، مرزها و چند پاسخ نمونه.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ai",
+    "product"
+  ],
+  "tags": [
+    "شخصیت دستیار",
+    "چت‌بات",
+    "لحن",
+    "مرزها",
+    "نقش"
+  ],
+  "features": [
+    "شناسنامهٔ شخصیت در یک صفحه",
+    "قاعده‌های لحن با نمونهٔ بله و نه",
+    "مرزهای دانش و چیزهایی که نباید بگوید",
+    "پنج پاسخ نمونه برای موقعیت‌های دشوار"
+  ],
+  "example": "برای چت‌بات فروشگاه لوازم کودک یک شخصیت گرم و مؤدب بساز که حد دانش و مرزهایش هم مشخص باشد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

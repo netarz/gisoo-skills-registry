@@ -1,0 +1,35 @@
+{
+  "id": "paper-summary",
+  "title": "Scientific paper summary",
+  "title_fa": "خلاصه مقاله علمی",
+  "description": "Summarize a scientific paper into key claims, methods, results and limitations, with a quick reading of its strength and relevance to the user.",
+  "description_fa": "مقالهٔ علمی را به ادعای اصلی، روش، یافته‌ها و محدودیت‌ها خلاصه می‌کند و قدرت شواهد و ارتباط آن با کار کاربر را هم می‌سنجد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "research"
+  ],
+  "tags": [
+    "خلاصه مقاله",
+    "مقاله علمی",
+    "محدودیت پژوهش",
+    "نقد مقاله",
+    "یافته‌ها",
+    "مطالعهٔ انتقادی"
+  ],
+  "features": [
+    "خلاصه در یک پاراگراف و نسخهٔ یک‌خطی",
+    "روش و نمونه به زبان ساده",
+    "یافته‌های اصلی با عدد",
+    "محدودیت‌های گفته‌شده و دیده‌شده",
+    "بررسی ارتباط مقاله با موضوع کاربر"
+  ],
+  "example": "این مقاله دربارهٔ تأثیر خواب بر یادگیری را برایم خلاصه کن و بگو چقدر می‌توانم به نتیجه‌اش اعتماد کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

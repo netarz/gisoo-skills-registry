@@ -1,0 +1,35 @@
+{
+  "id": "correlation-vs-causation",
+  "title": "Correlation versus causation critique",
+  "title_fa": "همبستگی یا علیت",
+  "description": "Critique a claim that links two things, checking for confounders, reverse direction, chance, selection bias and what evidence would show causation.",
+  "description_fa": "ادعایی را که دو چیز را به هم ربط می‌دهد نقد می‌کند؛ عامل مخدوش‌کننده، جهت معکوس، تصادف و سوگیری انتخاب را بررسی می‌کند و می‌گوید چه شواهدی علیت را نشان می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "data",
+    "research"
+  ],
+  "tags": [
+    "همبستگی",
+    "علیت",
+    "نقد آماری",
+    "مخدوش‌کننده",
+    "ادعا",
+    "استدلال"
+  ],
+  "features": [
+    "بازنویسی ادعا به شکل دقیق",
+    "فهرست توضیح‌های جایگزین",
+    "سنجش جهت رابطه و تصادف",
+    "پیشنهاد طرحی که علیت را بسنجد"
+  ],
+  "example": "یک مقاله نوشته افرادی که قهوه می‌نوشند کمتر دچار افسردگی‌اند؛ آیا یعنی قهوه جلوی افسردگی را می‌گیرد؟ نقدش کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

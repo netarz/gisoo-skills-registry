@@ -1,0 +1,35 @@
+{
+  "id": "case-study-writing",
+  "title": "Case study writer",
+  "title_fa": "نگارش نمونه‌کار و مطالعهٔ موردی",
+  "description": "Turn a finished project into a documented case study with the problem, approach, results and lessons, using only facts the user confirms.",
+  "description_fa": "مسئله، راه‌حل و نتیجهٔ یک پروژه را به متن مستند تبدیل می‌کند تا برای نمونه‌کار یا پیشنهاد فروش قابل‌استفاده باشد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "writing",
+    "business"
+  ],
+  "tags": [
+    "مطالعهٔ موردی",
+    "نمونه‌کار",
+    "پروژه",
+    "نتیجه",
+    "مشتری",
+    "مستندسازی"
+  ],
+  "features": [
+    "ساختار مسئله، راه‌حل، نتیجه",
+    "جای عدد و شاهد برای هر ادعا",
+    "نقل‌قول مشتری با اجازه",
+    "نسخهٔ کوتاه برای شبکه‌های اجتماعی"
+  ],
+  "example": "برای یک مشتری سایت فروشگاهی ساختیم و فروشش بالا رفت؛ از این پروژه یک مطالعهٔ موردی برای سایت‌مان بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "aparat-video-seo",
+  "title": "Aparat video metadata",
+  "title_fa": "عنوان و توضیح آپارات",
+  "description": "Write the title, description, tags and chapter list of a video for Aparat so that viewers and Aparat search can understand it.",
+  "description_fa": "عنوان، توضیح، برچسب و فهرست زمانی ویدیو را برای آپارات می‌نویسد تا هم بیننده و هم جست‌وجوی آپارات موضوع را درست بفهمند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "social",
+    "seo"
+  ],
+  "tags": [
+    "آپارات",
+    "عنوان ویدیو",
+    "توضیح ویدیو",
+    "برچسب",
+    "سئوی ویدیو",
+    "کلیدواژه"
+  ],
+  "features": [
+    "سه گزینه عنوان با کلیدواژهٔ اصلی",
+    "توضیح کامل با دو خط اول قوی",
+    "فهرست زمانی بخش‌های ویدیو",
+    "برچسب‌های دسته‌بندی‌شده از کلی به جزئی",
+    "متن کوتاه برای کاور"
+  ],
+  "example": "یک ویدیوی آموزشی دربارهٔ نصب کاغذ دیواری برای کانال آپارات دارم، عنوان و توضیح و برچسب‌هایش را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

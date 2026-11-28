@@ -1,0 +1,34 @@
+{
+  "id": "home-organization",
+  "title": "Room and closet decluttering method",
+  "title_fa": "روش مرتب‌سازی اتاق و کمد",
+  "description": "Guide the user through decluttering a room or closet in a fixed order, with sorting categories, storage rules and a plan to keep it tidy.",
+  "description_fa": "مرتب‌سازی یک اتاق یا کمد را با ترتیب مشخص، دسته‌بندی وسایل، قاعدهٔ جاسازی و برنامهٔ حفظ نظم راهنمایی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "lifestyle",
+    "productivity"
+  ],
+  "tags": [
+    "مرتب‌سازی",
+    "کمد",
+    "خانهٔ شلوغ",
+    "دور ریختن",
+    "جاسازی"
+  ],
+  "features": [
+    "روش چهار جعبه برای تصمیم‌گیری",
+    "ترتیب کار از دسته‌ها نه از اتاق‌ها",
+    "قاعدهٔ جا برای هر وسیله",
+    "برنامهٔ ده‌دقیقه‌ای نگه‌داری نظم"
+  ],
+  "example": "کمد اتاق خوابم سرریز شده و هر روز صبح دنبال لباس می‌گردم، یک روش مرتب کردنش بگو",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

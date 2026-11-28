@@ -1,0 +1,35 @@
+{
+  "id": "power-of-attorney-info",
+  "title": "Power of attorney basics",
+  "title_fa": "آشنایی با وکالت‌نامه",
+  "description": "Explain in general terms what a power of attorney is, common kinds, risks and questions to ask before granting one.",
+  "description_fa": "به‌طور عمومی توضیح می‌دهد وکالت‌نامه چیست، چه انواعی دارد، چه خطرهایی دارد و پیش از دادن آن چه باید پرسید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "legal",
+    "daily-life"
+  ],
+  "tags": [
+    "وکالت‌نامه",
+    "وکیل",
+    "موکل",
+    "اختیارات",
+    "دفتر اسناد",
+    "ریسک"
+  ],
+  "features": [
+    "توضیح ساده نقش موکل و وکیل",
+    "تفاوت اختیارات محدود و گسترده",
+    "خطرهای رایج پیش از دادن وکالت",
+    "پرسش‌هایی برای دفتر اسناد"
+  ],
+  "example": "برادرم می‌خواهد از طرف من یک معامله انجام دهد و وکالت‌نامه می‌خواهد. باید به چه چیزهایی دقت کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

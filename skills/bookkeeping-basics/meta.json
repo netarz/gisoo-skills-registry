@@ -1,0 +1,35 @@
+{
+  "id": "bookkeeping-basics",
+  "title": "Small business bookkeeping basics",
+  "title_fa": "مبانی دفترداری کسب‌وکار کوچک",
+  "description": "Set up simple bookkeeping for a small business with income and expense categories, a monthly routine and a list of records to keep.",
+  "description_fa": "دفترداری ساده برای کسب‌وکار کوچک راه می‌اندازد؛ دسته‌های درآمد و هزینه، روال ماهانه و فهرست اسنادی که باید نگه داشت.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "finance",
+    "business"
+  ],
+  "tags": [
+    "دفترداری",
+    "کسب‌وکار کوچک",
+    "درآمد",
+    "هزینه",
+    "فاکتور",
+    "حسابدار"
+  ],
+  "features": [
+    "دسته‌بندی ساده درآمد و هزینهٔ کسب‌وکار",
+    "جدا کردن پول شخصی از پول کار",
+    "روال ماهانهٔ ثبت و تطبیق با بانک",
+    "فهرست اسنادی که باید نگه‌داشته شود"
+  ],
+  "example": "یک کارگاه کوچک تولید شمع دارم و حساب‌وکتابم در گوشی و دفتر پخش است. یک روش ساده دفترداری بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

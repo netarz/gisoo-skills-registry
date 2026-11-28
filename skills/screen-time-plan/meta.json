@@ -1,0 +1,34 @@
+{
+  "id": "screen-time-plan",
+  "title": "Family screen-time agreement",
+  "title_fa": "قرارداد خانوادگی زمان صفحه‌نمایش",
+  "description": "Draft a written family agreement on phone, tablet and game time with clear rules, exceptions and consequences that children help to set.",
+  "description_fa": "توافق‌نامهٔ مکتوب خانوادگی دربارهٔ زمان موبایل، تبلت و بازی می‌نویسد، با قاعده‌های روشن، استثناها و پیامدهایی که خود کودکان در تعیینشان نقش دارند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "family",
+    "lifestyle"
+  ],
+  "tags": [
+    "زمان صفحه‌نمایش",
+    "موبایل کودک",
+    "بازی رایانه‌ای",
+    "قاعدهٔ خانواده",
+    "توافق‌نامه"
+  ],
+  "features": [
+    "قواعد زمان و مکان به‌جای ممنوعیت کلی",
+    "مشارکت کودک در نوشتن قاعده‌ها",
+    "استثناهای روشن مثل سفر و بیماری",
+    "پیامد از پیش گفته‌شده و منصفانه"
+  ],
+  "example": "پسرم دوازده ساله است و ساعت‌ها بازی می‌کند؛ یک توافق‌نامهٔ خانوادگی بنویس که دعوا نشود",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

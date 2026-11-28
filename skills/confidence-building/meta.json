@@ -1,0 +1,34 @@
+{
+  "id": "confidence-building",
+  "title": "Step-by-step confidence building",
+  "title_fa": "تقویت اعتمادبه‌نفس گام‌به‌گام",
+  "description": "Build confidence through a ladder of small, measurable challenges, an evidence log of past wins and a rewrite of self-critical thoughts.",
+  "description_fa": "اعتمادبه‌نفس را با نردبان چالش‌های کوچک و قابل‌سنجش، دفتر شواهد موفقیت‌های گذشته و بازنویسی افکار انتقادی از خود تقویت می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "growth",
+    "career"
+  ],
+  "tags": [
+    "اعتمادبه‌نفس",
+    "چالش کوچک",
+    "افکار منفی",
+    "تمرین",
+    "عزت‌نفس"
+  ],
+  "features": [
+    "نردبان ده‌پله‌ای از آسان به سخت",
+    "دفتر شواهد با سه موفقیت واقعی",
+    "بازنویسی جملهٔ انتقادی از خود",
+    "برنامهٔ دو‌هفته‌ای با مرور نتیجه"
+  ],
+  "example": "در جمع حرف نمی‌زنم و همیشه فکر می‌کنم نظرم مهم نیست، یک برنامهٔ تمرینی برای اعتمادبه‌نفس بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

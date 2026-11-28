@@ -1,0 +1,35 @@
+{
+  "id": "mood-board-text",
+  "title": "Text-based mood board",
+  "title_fa": "مودبرد متنی",
+  "description": "Describe the mood, keywords, colors, textures, light and references of a creative project as a text mood board to align everyone.",
+  "description_fa": "حال‌وهوا، کلیدواژه‌ها، رنگ‌ها، بافت‌ها، نور و ارجاع‌های یک پروژهٔ خلاق را به‌شکل مودبرد متنی می‌نویسد تا همهٔ اعضای تیم یک تصویر ذهنی داشته باشند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "design",
+    "creative"
+  ],
+  "tags": [
+    "مودبرد",
+    "حال‌وهوا",
+    "کلیدواژه بصری",
+    "جهت هنری",
+    "بافت و نور",
+    "پروژه خلاق"
+  ],
+  "features": [
+    "خلاصهٔ حال‌وهوا در یک جمله",
+    "کلیدواژه‌های بصری در چهار گروه",
+    "فهرست «بله» و «نه» برای جلوگیری از سوءتفاهم",
+    "پرسش‌های بررسی هماهنگی تصویر"
+  ],
+  "example": "برای فیلم تبلیغاتی کوتاه یک کافهٔ قدیمی، مودبرد متنی بنویس: حال‌وهوا، رنگ، نور و بافت",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "spelling-check-fa",
+  "title": "Persian spelling checker",
+  "title_fa": "غلط‌یاب املایی",
+  "description": "Find spelling errors in Persian text, give the correct form, explain the rule for the most common ones and flag uncertain words for the user.",
+  "description_fa": "غلط‌های املایی متن فارسی را پیدا می‌کند، شکل درست را می‌نویسد و قاعدهٔ خطاهای رایج را کوتاه توضیح می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "editing-fa",
+    "education"
+  ],
+  "tags": [
+    "املا",
+    "غلط‌یابی",
+    "ویرایش",
+    "نگارش درست",
+    "ذ و ز",
+    "ث و س"
+  ],
+  "features": [
+    "فهرست غلط‌ها با شکل درست",
+    "دسته‌بندی خطا: همآوا، پیوسته‌نویسی، همزه",
+    "قاعدهٔ کوتاه برای یادگیری",
+    "علامت‌گذاری واژه‌های مشکوک برای تصمیم کاربر"
+  ],
+  "example": "متن گزارشم را از نظر املا کنترل کن؛ می‌خواهم غلط‌هایش را با توضیح ببینم تا دفعهٔ بعد تکرار نکنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

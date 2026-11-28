@@ -1,0 +1,35 @@
+{
+  "id": "thematic-coding",
+  "title": "Thematic coding of interviews",
+  "title_fa": "کدگذاری مضمونی مصاحبه‌ها",
+  "description": "Turn interview or open-ended text into codes, sub-themes and main themes with supporting quotes, following a clear step-by-step coding path.",
+  "description_fa": "متن مصاحبه یا پاسخ‌های باز را گام‌به‌گام به کد، مضمون فرعی و مضمون اصلی تبدیل می‌کند و برای هر مضمون نقل‌قول شاهد می‌آورد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "research",
+    "data"
+  ],
+  "tags": [
+    "کدگذاری",
+    "تحلیل مضمون",
+    "مصاحبه",
+    "پژوهش کیفی",
+    "مضمون",
+    "نقل‌قول"
+  ],
+  "features": [
+    "استخراج کدهای اولیه از متن",
+    "گروه‌بندی کدها در مضمون‌های فرعی و اصلی",
+    "نقل‌قول شاهد برای هر مضمون",
+    "جدول کدبوک قابل‌استفاده در پایان‌نامه"
+  ],
+  "example": "این سه متن مصاحبه را چسباندم. کدگذاری مضمونی کن و مضمون‌های اصلی را با نقل‌قول بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

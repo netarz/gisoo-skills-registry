@@ -1,0 +1,35 @@
+{
+  "id": "poetry-meaning",
+  "title": "Poem explanation",
+  "title_fa": "شرح شعر",
+  "description": "Explain a poem verse by verse with word meanings, rewriting in plain prose, imagery and the overall idea for students or readers.",
+  "description_fa": "شعر را بیت‌به‌بیت شرح می‌دهد؛ معنی واژه‌ها، نثر ساده، تصویرها و مفهوم کلی را برای دانش‌آموز یا خوانندهٔ علاقه‌مند می‌آورد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "culture",
+    "study"
+  ],
+  "tags": [
+    "شرح شعر",
+    "معنی بیت",
+    "ادبیات",
+    "نثر ساده",
+    "آرایه‌های ادبی",
+    "درس ادبیات"
+  ],
+  "features": [
+    "معنی واژه‌های دشوار هر بیت",
+    "برگردان به نثر روان",
+    "شناسایی آرایه‌های ادبی با مثال از خود شعر",
+    "جمع‌بندی مفهوم کلی و قالب شعر"
+  ],
+  "example": "این شعر کتاب فارسی دهم را بیت‌به‌بیت شرح بده و آرایه‌هایش را هم نشان بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

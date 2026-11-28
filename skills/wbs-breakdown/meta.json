@@ -1,0 +1,33 @@
+{
+  "id": "wbs-breakdown",
+  "title": "Work breakdown structure",
+  "title_fa": "ساختار شکست کار",
+  "description": "Break a project into a hierarchy of deliverables and small work packages that can be estimated, assigned and checked.",
+  "description_fa": "پروژه را به سلسله‌مراتبی از تحویل‌ها و بسته‌های کاری ریز تقسیم می‌کند که قابل‌برآورد، قابل‌واگذاری و قابل‌بررسی باشند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "planning"
+  ],
+  "tags": [
+    "ساختار شکست کار",
+    "بستهٔ کاری",
+    "برآورد",
+    "تحویل",
+    "پروژه"
+  ],
+  "features": [
+    "درخت سه‌سطحی از تحویل‌ها",
+    "قاعدهٔ ۱۰۰ درصد برای کامل بودن",
+    "اندازهٔ مناسب هر بستهٔ کاری",
+    "شناسهٔ ردیف برای ارجاع"
+  ],
+  "example": "پروژهٔ بازسازی آپارتمان را به بسته‌های کاری ریز بشکن تا بتوانم پیمانکار بگیرم و هزینه برآورد کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

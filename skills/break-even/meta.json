@@ -1,0 +1,35 @@
+{
+  "id": "break-even",
+  "title": "Break-even point calculator",
+  "title_fa": "نقطه سربه‌سر",
+  "description": "Calculate how many units or how much revenue a business needs to cover its fixed and variable costs, and test price changes.",
+  "description_fa": "حساب می‌کند چند عدد یا چه مبلغ فروش لازم است تا هزینه‌ها جبران شود و با تغییر قیمت یا هزینه، نقطهٔ سربه‌سر چقدر جابه‌جا می‌شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "finance",
+    "business"
+  ],
+  "tags": [
+    "سربه‌سر",
+    "هزینه ثابت",
+    "هزینه متغیر",
+    "قیمت‌گذاری",
+    "حاشیه مشارکت",
+    "فروش هدف"
+  ],
+  "features": [
+    "تفکیک هزینهٔ ثابت و متغیر",
+    "تعداد و مبلغ فروش سربه‌سر",
+    "سناریوی تغییر قیمت یا اجاره",
+    "فروش لازم برای رسیدن به سود هدف"
+  ],
+  "example": "ماهی ۴۰ میلیون هزینهٔ ثابت دارم، هر محصول ۳۵۰ هزار تومان تمام می‌شود و ۶۰۰ هزار می‌فروشم. چندتا باید بفروشم تا سربه‌سر شوم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "party-menu-plan",
+  "title": "Party menu and cooking timeline",
+  "title_fa": "منوی مهمانی و زمان‌بندی پخت",
+  "description": "Plan a balanced party menu for a given guest count and build a countdown timeline so the host is not stuck in the kitchen when guests arrive.",
+  "description_fa": "منوی متعادل مهمانی را برای تعداد مهمان‌ها می‌چیند و جدول زمانی پخت از چند روز مانده تا لحظهٔ پذیرایی می‌سازد تا میزبان آخر شب خسته نشود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "lifestyle",
+    "events"
+  ],
+  "tags": [
+    "مهمانی",
+    "منوی پذیرایی",
+    "زمان‌بندی پخت",
+    "میزبانی",
+    "لیست خرید"
+  ],
+  "features": [
+    "منوی پیش‌غذا، غذای اصلی، دسر و نوشیدنی",
+    "مقدار تقریبی مواد برای تعداد مهمان",
+    "جدول پخت از دو روز قبل تا لحظهٔ سرو",
+    "گزینهٔ مناسب گیاه‌خوار و آلرژی"
+  ],
+  "example": "شنبه ده نفر مهمان شام داریم، دو نفرشان گیاه‌خوارند؛ منو و برنامهٔ پخت پیشنهاد بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "business-english-phrases",
+  "title": "Business English phrases",
+  "title_fa": "عبارت‌های انگلیسی تجاری",
+  "description": "Provide ready phrases and short templates for English meetings, emails and negotiations, with tone levels and when to use each.",
+  "description_fa": "عبارت‌ها و الگوهای آمادهٔ انگلیسی را برای جلسه، ایمیل و مذاکره با درجهٔ رسمی بودن و موقعیت مناسب هر کدام ارائه می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "language",
+    "business"
+  ],
+  "tags": [
+    "انگلیسی تجاری",
+    "جلسه",
+    "مذاکره",
+    "ایمیل کاری",
+    "عبارت آماده",
+    "مکالمهٔ حرفه‌ای"
+  ],
+  "features": [
+    "عبارت‌های آغاز، ادامه و پایان جلسه",
+    "الگوی مذاکره: پیشنهاد، مخالفت مؤدبانه، توافق",
+    "عبارت‌های ایمیل با سه درجهٔ رسمی",
+    "یادداشت فرهنگی دربارهٔ لحن مؤدبانه"
+  ],
+  "example": "فردا اولین جلسهٔ آنلاینم با یک شرکت اروپایی است. عبارت‌های لازم برای معرفی، مخالفت مؤدبانه و جمع‌بندی را بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

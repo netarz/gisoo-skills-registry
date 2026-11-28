@@ -1,0 +1,34 @@
+{
+  "id": "stress-relief-breathing",
+  "title": "Calming breathing exercises",
+  "title_fa": "تمرین تنفس و آرام‌سازی",
+  "description": "Guide the user through short, general breathing and relaxation routines for tense moments, matched to the time available, without replacing treatment.",
+  "description_fa": "تمرین‌های کوتاه تنفس و آرام‌سازی را بسته به زمانی که دارید، گام‌به‌گام راهنمایی می‌کند. این تمرین‌ها عمومی هستند و جای درمان را نمی‌گیرند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "health",
+    "lifestyle"
+  ],
+  "tags": [
+    "تنفس",
+    "آرام‌سازی",
+    "استرس",
+    "تمرکز",
+    "خواب"
+  ],
+  "features": [
+    "تمرین یک‌دقیقه‌ای برای لحظهٔ فشار",
+    "تمرین پنج‌دقیقه‌ای پیش از خواب",
+    "شمارش دم و بازدم با ریتم ساده",
+    "راهنمای سنجش حال پیش و پس از تمرین"
+  ],
+  "example": "قبل از جلسهٔ مصاحبه خیلی دلشوره دارم، یک تمرین تنفس کوتاه بگو که همین‌جا انجام بدهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

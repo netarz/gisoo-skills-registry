@@ -1,0 +1,34 @@
+{
+  "id": "excel-error-fix",
+  "title": "Excel error diagnosis and fix",
+  "title_fa": "رفع خطای اکسل",
+  "description": "Explain what an Excel error such as N/A, REF, VALUE, DIV/0 or NAME means in the user's formula, find the likely cause and give a fix.",
+  "description_fa": "معنی خطاهایی مثل N/A، REF، VALUE، DIV/0 و NAME را در فرمول خود کاربر توضیح می‌دهد، علت محتمل را پیدا می‌کند و راه اصلاح می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "office",
+    "data"
+  ],
+  "tags": [
+    "اکسل",
+    "خطای فرمول",
+    "N/A",
+    "REF",
+    "عیب‌یابی"
+  ],
+  "features": [
+    "تشخیص نوع خطا از روی نشانه",
+    "فهرست علت‌ها به ترتیب احتمال",
+    "اصلاح فرمول با IFERROR فقط در جای درست",
+    "ابزار ردیابی پیش‌نیازها و سلول‌های وابسته"
+  ],
+  "example": "فرمولم در اکسل خطای #VALUE می‌دهد، این است: =B2*C2. چرا و چطور درستش کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

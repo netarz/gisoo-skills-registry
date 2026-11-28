@@ -1,0 +1,34 @@
+{
+  "id": "istanbul-trip-plan",
+  "title": "Istanbul multi-day trip plan",
+  "title_fa": "سفر استانبول",
+  "description": "Plan a several-day Istanbul trip by district, with transport between the European and Asian sides, meal ideas and a list of documents and checks before departure.",
+  "description_fa": "سفر چندروزهٔ استانبول را بر پایهٔ محله‌ها برنامه‌ریزی می‌کند؛ با حمل‌ونقل میان دو سوی شهر، پیشنهاد غذا و فهرست مدارک و بررسی‌های پیش از پرواز.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "daily-life"
+  ],
+  "tags": [
+    "استانبول",
+    "سفر خارجی",
+    "برنامهٔ سفر",
+    "سلطان‌احمد",
+    "حمل‌ونقل شهری",
+    "مدارک سفر"
+  ],
+  "features": [
+    "گروه‌بندی دیدنی‌ها بر پایهٔ محله",
+    "راهنمای حرکت میان اروپایی و آسیایی",
+    "زمان‌بندی با فاصلهٔ استراحت و غذا",
+    "فهرست مدارک و بررسی قوانین ورود"
+  ],
+  "example": "پنج روز می‌خواهم تنها به استانبول بروم، به تاریخ و بازار علاقه دارم و بودجهٔ متوسط دارم. برنامه بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

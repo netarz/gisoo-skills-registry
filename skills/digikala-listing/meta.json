@@ -1,0 +1,36 @@
+{
+  "id": "digikala-listing",
+  "title": "Digikala listing",
+  "title_fa": "توضیحات کالا برای دیجی‌کالا",
+  "description": "Prepare product title, key features and description text arranged in the usual marketplace format, with a checklist of information to verify.",
+  "description_fa": "عنوان، ویژگی‌های کلیدی و توضیح کالا را در قالب رایج بازارگاه‌ها می‌چیند و فهرستی از مشخصاتی که باید پیش از ثبت راستی‌آزمایی شود می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ecommerce",
+    "writing"
+  ],
+  "tags": [
+    "دیجی‌کالا",
+    "فروشگاه اینترنتی",
+    "مشخصات کالا",
+    "عنوان کالا",
+    "بازارگاه",
+    "ثبت محصول"
+  ],
+  "features": [
+    "عنوان کالا با ساختار برند، نوع، مدل",
+    "ویژگی‌های کلیدی در قالب فهرست کوتاه",
+    "توضیح تکمیلی با تمرکز بر کاربرد",
+    "فهرست مشخصات فنی برای پر کردن فرم",
+    "یادآوری اطلاعات ضروری برای تأیید"
+  ],
+  "example": "یک چراغ مطالعهٔ شارژی دارم که می‌خواهم در دیجی‌کالا ثبت کنم؛ عنوان و ویژگی و توضیحش را آماده کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ghazal-meter-help",
+  "title": "Meter and rhyme finder for Persian verse",
+  "title_fa": "کمک برای وزن و قافیهٔ شعر",
+  "description": "Find the likely prosodic meter and rhyme pattern of Persian lines, mark short and long syllables, and suggest small edits that repair broken meter.",
+  "description_fa": "وزن عروضی احتمالی و ساختار قافیهٔ مصرع‌های فارسی را پیدا می‌کند، هجاها را علامت می‌زند و برای رفع لنگی وزن اصلاح‌های کوچک پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "creative",
+    "writing"
+  ],
+  "tags": [
+    "عروض",
+    "وزن شعر",
+    "قافیه",
+    "ردیف",
+    "غزل"
+  ],
+  "features": [
+    "تقطیع هجا به هجا با علامت کوتاه و بلند",
+    "نام وزن و نمونهٔ مصرع هم‌وزن",
+    "تشخیص قافیه و ردیف",
+    "پیشنهاد اصلاح برای مصرع لنگ"
+  ],
+  "example": "این دو بیت را خودم گفته‌ام ولی حس می‌کنم وزنش لنگ می‌زند، وزنش را پیدا کن و بگو کجا مشکل دارد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

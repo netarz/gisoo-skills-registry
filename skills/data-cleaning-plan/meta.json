@@ -1,0 +1,34 @@
+{
+  "id": "data-cleaning-plan",
+  "title": "Data cleaning plan",
+  "title_fa": "برنامه پاک‌سازی داده",
+  "description": "Inspect a messy table description and produce an ordered cleaning plan for duplicates, missing values, formats and outliers, with a log of every change.",
+  "description_fa": "با توجه به وضعیت جدول داده، برنامهٔ مرتب پاک‌سازی تکراری‌ها، مقدارهای خالی، قالب‌ها و دادهٔ پرت را می‌نویسد و برای هر تغییر گزارش نگه می‌دارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "پاک‌سازی داده",
+    "تکراری",
+    "مقدار خالی",
+    "قالب",
+    "اکسل",
+    "کیفیت داده"
+  ],
+  "features": [
+    "بازبینی اولیهٔ ستون‌ها و نوع داده",
+    "قاعدهٔ تشخیص و حذف رکوردهای تکراری",
+    "روش مواجهه با مقدارهای خالی",
+    "ثبت گزارش تغییرها برای بازگشت‌پذیری"
+  ],
+  "example": "فهرست مشتریانم در اکسل پر از تکراری و شماره‌های با قالب‌های مختلف است؛ برنامهٔ پاک‌سازی بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

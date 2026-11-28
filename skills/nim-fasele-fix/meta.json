@@ -1,0 +1,34 @@
+{
+  "id": "nim-fasele-fix",
+  "title": "Persian half-space (ZWNJ) fixer",
+  "title_fa": "اصلاح نیم‌فاصله",
+  "description": "Find and fix missing or wrong half-spaces in Persian text around verb prefixes, plural and suffix endings, and report each change by rule.",
+  "description_fa": "نیم‌فاصله‌های جاافتاده یا نابه‌جا را در می‌، ها، ایِ نسبت و پسوندها پیدا و درست می‌کند و هر تغییر را با قاعده‌اش نشان می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "editing-fa"
+  ],
+  "tags": [
+    "نیم‌فاصله",
+    "ویرایش",
+    "املا",
+    "می‌",
+    "پسوند",
+    "نگارش فارسی"
+  ],
+  "features": [
+    "اصلاح پیشوند «می‌» و «نمی‌»",
+    "درست کردن «ها» و «های» جمع",
+    "پسوندهای ترکیبی مثل «‌تر» و «‌ترین»",
+    "گزارش جداگانهٔ هر تغییر با قاعده"
+  ],
+  "example": "این متن را برایم نیم‌فاصله بزن: میخواهم کتابها را بخوانم و برنامه‌های جدیدتری ببینم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

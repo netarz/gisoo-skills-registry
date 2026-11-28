@@ -1,0 +1,35 @@
+{
+  "id": "interview-guide-qual",
+  "title": "Qualitative interview guide",
+  "title_fa": "راهنمای مصاحبهٔ کیفی",
+  "description": "Build a semi-structured in-depth interview guide with open questions, probes, opening and closing, and ethics notes.",
+  "description_fa": "راهنمای مصاحبهٔ نیمه‌ساختاریافته می‌سازد؛ شامل پرسش‌های باز، پرسش‌های پیگیری، شروع و پایان مصاحبه و نکته‌های اخلاقی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "research",
+    "product"
+  ],
+  "tags": [
+    "مصاحبه عمیق",
+    "پژوهش کیفی",
+    "پرسش باز",
+    "راهنمای مصاحبه",
+    "پیگیری",
+    "رضایت‌نامه"
+  ],
+  "features": [
+    "پرسش‌های باز مرتب از ساده به عمیق",
+    "پرسش‌های پیگیری برای هر محور",
+    "متن شروع و پایان مصاحبه",
+    "یادداشت‌های اخلاقی و رضایت آگاهانه"
+  ],
+  "example": "برای پایان‌نامه‌ام می‌خواهم با پرستاران دربارهٔ فرسودگی شغلی مصاحبه کنم. راهنمای مصاحبه بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

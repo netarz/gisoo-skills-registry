@@ -1,0 +1,34 @@
+{
+  "id": "gift-idea-finder",
+  "title": "Gift idea finder",
+  "title_fa": "پیشنهاد هدیه بر اساس سلیقه و بودجه",
+  "description": "Suggest a short list of thoughtful gift options from the recipient's interests, the occasion and the budget, with a note on how to present each one.",
+  "description_fa": "بر اساس سلیقهٔ گیرنده، مناسبت و بودجه، فهرست کوتاهی از هدیه‌های سنجیده پیشنهاد می‌دهد و برای هر کدام شیوهٔ تقدیم را می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "lifestyle",
+    "daily-life"
+  ],
+  "tags": [
+    "هدیه",
+    "کادو",
+    "تولد",
+    "بودجه",
+    "مناسبت"
+  ],
+  "features": [
+    "سه هدیه در سه سطح هزینه",
+    "دلیل مناسب بودن هر هدیه برای گیرنده",
+    "ایدهٔ هدیهٔ دست‌ساز",
+    "کارت تبریک کوتاه با لحن دلخواه"
+  ],
+  "example": "برای تولد مادرم که باغبانی را دوست دارد و بیماری مفاصل دارد، با بودجهٔ حدود دو میلیون تومان هدیه پیشنهاد بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

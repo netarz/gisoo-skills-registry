@@ -1,0 +1,35 @@
+{
+  "id": "article-intro-hooks",
+  "title": "Article intro hooks",
+  "title_fa": "پاراگراف آغازین جذاب",
+  "description": "Write several distinct opening paragraphs for an article in the tone the user wants, each using a different hook technique.",
+  "description_fa": "چند نسخه مقدمهٔ گیرا برای مقاله با لحن دلخواه می‌نویسد که هرکدام با تکنیک متفاوتی خواننده را نگه می‌دارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "writing",
+    "marketing"
+  ],
+  "tags": [
+    "مقدمه",
+    "پاراگراف اول",
+    "قلاب",
+    "مقاله",
+    "لحن",
+    "شروع متن"
+  ],
+  "features": [
+    "پنج مقدمه با پنج تکنیک متفاوت",
+    "تنظیم لحن رسمی، صمیمی یا طنز",
+    "پیوند مقدمه به وعدهٔ مقاله",
+    "نکتهٔ تفاوت هر نسخه برای انتخاب سریع"
+  ],
+  "example": "مقاله‌ام دربارهٔ کم‌خوابی کارمندهاست؛ چند مقدمهٔ جذاب با لحن صمیمی برایش بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

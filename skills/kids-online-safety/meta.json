@@ -1,0 +1,35 @@
+{
+  "id": "kids-online-safety",
+  "title": "Family rules for kids online",
+  "title_fa": "ایمنی آنلاین کودکان",
+  "description": "Draft age-appropriate family rules for children's phone, games and social app use, with conversation starters and what to do when something goes wrong.",
+  "description_fa": "برای استفادهٔ کودک از گوشی، بازی و شبکه‌ها قواعد خانوادگی متناسب با سن می‌نویسد و جمله‌های شروع گفت‌وگو و رفتار در زمان بروز مشکل را هم می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "security",
+    "family"
+  ],
+  "tags": [
+    "کودکان",
+    "شبکه‌های اجتماعی",
+    "بازی آنلاین",
+    "قوانین خانواده",
+    "گفت‌وگو با کودک",
+    "نظارت والدین"
+  ],
+  "features": [
+    "قواعد جدا برای سه گروه سنی",
+    "جمله‌های آمادهٔ گفت‌وگو با کودک",
+    "مرور تنظیمات بازی و برنامه",
+    "روش برخورد وقتی کودک با مزاحمت روبه‌رو شد"
+  ],
+  "example": "پسرم هشت سال دارد و تازه گوشی گرفته. چه قوانینی برای استفاده و بازی آنلاین بگذارم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

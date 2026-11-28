@@ -1,0 +1,35 @@
+{
+  "id": "edari-nameh",
+  "title": "Official administrative letter writer",
+  "title_fa": "نامه اداری رسمی",
+  "description": "Write a formal Persian administrative letter with the customary header, reference line, body structure and closing, ready for the user to adapt.",
+  "description_fa": "نامهٔ اداری رسمی فارسی را با سربرگ، شماره و تاریخ، موضوع، متن و پایان مرسوم می‌نویسد، به‌طوری که کاربر بتواند آن را متناسب با سازمان خود تنظیم کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "office",
+    "writing"
+  ],
+  "tags": [
+    "نامه اداری",
+    "نگارش رسمی",
+    "سربرگ",
+    "موضوع",
+    "مکاتبه",
+    "اداره"
+  ],
+  "features": [
+    "ساختار کامل نامه با شماره، تاریخ و پیوست",
+    "عبارت‌های مرسوم آغاز و پایان",
+    "متن مختصر با یک موضوع در هر نامه",
+    "نسخهٔ رونوشت و ارجاع در صورت نیاز"
+  ],
+  "example": "می‌خواهم از مدیر منابع انسانی شرکت درخواست رسمی مرخصی دو هفته‌ای بنویسم؛ نامهٔ اداری مناسب بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

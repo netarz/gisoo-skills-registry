@@ -1,0 +1,35 @@
+{
+  "id": "code-review-checklist",
+  "title": "Code review checklist",
+  "title_fa": "بازبینی کد با چک‌لیست",
+  "description": "Review pasted code with a fixed checklist covering correctness, security, readability, performance and tests, and return prioritized comments.",
+  "description_fa": "کد چسبانده‌شده را با چک‌لیست ثابت دربارهٔ درستی، امنیت، خوانایی، کارایی و آزمون بازبینی می‌کند و نظرها را به‌ترتیب اهمیت با پیشنهاد اصلاح می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "programming",
+    "web"
+  ],
+  "tags": [
+    "بازبینی کد",
+    "Code Review",
+    "کیفیت کد",
+    "باگ",
+    "امنیت",
+    "خوانایی"
+  ],
+  "features": [
+    "چک‌لیست پنج‌بعدی ثابت",
+    "نظرها با اولویت بحرانی، مهم و سلیقه‌ای",
+    "پیشنهاد اصلاح همراه با نمونه کد",
+    "خلاصهٔ نهایی قابل‌گذاشتن در درخواست ادغام"
+  ],
+  "example": "این تابع را بازبینی کن و بگو باگ یا مشکل امنیتی دارد یا نه: (کد را چسباندم)",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

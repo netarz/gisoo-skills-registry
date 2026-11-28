@@ -1,0 +1,33 @@
+{
+  "id": "focus-session",
+  "title": "Ninety-minute focus session",
+  "title_fa": "جلسهٔ تمرکز نود دقیقه‌ای",
+  "description": "Plan and guide one 90-minute focus session with a single outcome, preparation list, distraction rules and a closing review.",
+  "description_fa": "یک جلسهٔ نود دقیقه‌ای کار متمرکز را با یک خروجی مشخص، فهرست آماده‌سازی، قاعدهٔ حواس‌پرتی و مرور پایانی برنامه‌ریزی و هدایت می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "تمرکز",
+    "کار عمیق",
+    "نود دقیقه",
+    "حواس‌پرتی",
+    "جلسهٔ کاری"
+  ],
+  "features": [
+    "تعریف خروجی دقیق جلسه",
+    "فهرست پنج‌دقیقه‌ای آماده‌سازی",
+    "تقسیم زمان به سه مرحله",
+    "ثبت حواس‌پرتی‌ها برای بعد"
+  ],
+  "example": "نود دقیقه وقت دارم تا فصل دوم مقاله را بنویسم. جلسهٔ تمرکزم را طراحی کن و هدایتم کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

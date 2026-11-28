@@ -1,0 +1,34 @@
+{
+  "id": "one-on-one-agenda",
+  "title": "One-on-one meeting agenda",
+  "title_fa": "دستور جلسه یک‌به‌یک",
+  "description": "Prepare a short recurring agenda for a manager and team member one-on-one, with a talk-order, questions per theme and a simple notes log.",
+  "description_fa": "دستور جلسهٔ کوتاه و تکرارشوندهٔ مدیر و همکار را آماده می‌کند؛ با ترتیب گفت‌وگو، پرسش‌های هر محور و ثبت تعهدها برای جلسهٔ بعد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "hr",
+    "productivity"
+  ],
+  "tags": [
+    "جلسه یک‌به‌یک",
+    "مدیریت تیم",
+    "گفتگو",
+    "بازخورد",
+    "پیگیری"
+  ],
+  "features": [
+    "ترتیب گفت‌وگو با اولویت همکار",
+    "بانک پرسش برای محورهای رشد، مانع و بازخورد",
+    "ثبت تعهدها و پیگیری جلسهٔ قبل",
+    "نسخهٔ سی‌دقیقه‌ای و پانزده‌دقیقه‌ای"
+  ],
+  "example": "برای جلسهٔ هفتگی با یکی از اعضای تیم فروشم یک دستور جلسهٔ یک‌به‌یک آماده کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "course-syllabus",
+  "title": "Course syllabus designer",
+  "title_fa": "سرفصل دوره آموزشی",
+  "description": "Design a course syllabus with measurable learning goals, session-by-session topics, activities and a simple assessment plan.",
+  "description_fa": "سرفصل دوره را با هدف‌های قابل سنجش، موضوع و فعالیت هر جلسه و روش ارزیابی طراحی می‌کند تا مدرس از همان ابتدا مسیر روشن داشته باشد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "سرفصل",
+    "دوره آموزشی",
+    "طرح درس",
+    "هدف یادگیری",
+    "جلسات",
+    "ارزیابی"
+  ],
+  "features": [
+    "هدف‌های یادگیری با فعل قابل سنجش",
+    "جدول جلسه‌به‌جلسه با فعالیت و تمرین",
+    "پیش‌نیازهای دوره و مخاطب",
+    "طرح ارزیابی با وزن هر بخش",
+    "پیشنهاد جلسهٔ مرور و جمع‌بندی"
+  ],
+  "example": "برای یک دورهٔ دوازده‌جلسه‌ای مقدماتی اکسل برای کارمندان اداری سرفصل بنویس، هر جلسه نود دقیقه",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

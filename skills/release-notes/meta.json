@@ -1,0 +1,35 @@
+{
+  "id": "release-notes",
+  "title": "User-facing release notes",
+  "title_fa": "یادداشت انتشار",
+  "description": "Write release notes for a new product version in plain language that tells users what changed, why it matters and what to do.",
+  "description_fa": "تغییرات نسخهٔ جدید را به زبان ساده برای کاربر می‌نویسد؛ چه تغییر کرده، چرا به کار او می‌آید و در صورت لزوم چه کاری باید بکند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "product",
+    "writing"
+  ],
+  "tags": [
+    "یادداشت انتشار",
+    "نسخه جدید",
+    "اطلاع‌رسانی",
+    "کاربر نهایی",
+    "به‌روزرسانی",
+    "نوشتن محصول"
+  ],
+  "features": [
+    "ترتیب بر پایهٔ اهمیت برای کاربر",
+    "زبان ساده بدون اصطلاح فنی",
+    "بخش «چه کاری باید بکنید»",
+    "نسخهٔ کوتاه برای اعلان درون‌برنامه"
+  ],
+  "example": "این فهرست تغییرات فنی نسخهٔ ۲٫۴ اپ ما را به یادداشت انتشار قابل‌فهم برای کاربران تبدیل کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

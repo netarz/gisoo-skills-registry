@@ -1,0 +1,35 @@
+{
+  "id": "phishing-recognition",
+  "title": "Phishing message recognition",
+  "title_fa": "تشخیص پیام فریبنده",
+  "description": "Examine a suspicious message or call script and judge, with concrete signals, whether it is a fake bank or service message, then say what to do next.",
+  "description_fa": "پیام یا تماس مشکوک را با نشانه‌های مشخص بررسی می‌کند و می‌گوید جعلی بودنش چقدر محتمل است و گام بعدی چیست.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "security",
+    "daily-life"
+  ],
+  "tags": [
+    "فیشینگ",
+    "پیام جعلی",
+    "بانک",
+    "کلاهبرداری",
+    "امنیت حساب",
+    "لینک مشکوک"
+  ],
+  "features": [
+    "امتیازدهی به پیام بر پایهٔ پنج نشانهٔ فریب",
+    "تشخیص فشار زمانی و ترس‌آفرینی",
+    "راه تأیید از مسیر رسمی",
+    "مراحل اقدام اگر لینک باز شده است"
+  ],
+  "example": "یک پیام از «بانک» آمده که حسابم مسدود می‌شود و باید با لینک زیر هویتم را تأیید کنم. جعلی است؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

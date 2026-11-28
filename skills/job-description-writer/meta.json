@@ -1,0 +1,36 @@
+{
+  "id": "job-description-writer",
+  "title": "Job description writer",
+  "title_fa": "شرح شغل دقیق",
+  "description": "Write a precise job description with purpose, responsibilities, required and preferred skills, conditions and a fair selection process.",
+  "description_fa": "شرح شغل دقیق می‌نویسد؛ هدف نقش، وظایف، شایستگی‌های ضروری و ترجیحی، شرایط کار و روند انتخاب را شفاف و منصفانه می‌آورد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "hr",
+    "writing"
+  ],
+  "tags": [
+    "شرح شغل",
+    "استخدام",
+    "آگهی استخدام",
+    "شایستگی",
+    "وظایف",
+    "نیروی جدید"
+  ],
+  "features": [
+    "هدف نقش در دو جمله",
+    "وظایف بر اساس اولویت و نتیجه",
+    "تفکیک شرط ضروری از شرط ترجیحی",
+    "شرایط کار و روند مصاحبه",
+    "نسخهٔ کوتاه برای آگهی"
+  ],
+  "example": "برای یک کارشناس پشتیبانی مشتری در شرکت نرم‌افزاری ده‌نفره شرح شغل و متن آگهی استخدام بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

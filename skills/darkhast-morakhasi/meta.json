@@ -1,0 +1,34 @@
+{
+  "id": "darkhast-morakhasi",
+  "title": "Leave request letter or email",
+  "title_fa": "درخواست مرخصی رسمی یا ایمیلی",
+  "description": "Write a polite, complete leave request as a formal letter or an email, with dates, handover plan and a clear ask for approval.",
+  "description_fa": "درخواست مرخصی را به شکل نامهٔ اداری یا ایمیل کوتاه می‌نویسد؛ تاریخ، دلیل، تحویل کارها و درخواست تأیید را مرتب می‌چیند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "office",
+    "career"
+  ],
+  "tags": [
+    "مرخصی",
+    "نامهٔ اداری",
+    "ایمیل کاری",
+    "مدیر مستقیم",
+    "تحویل کار"
+  ],
+  "features": [
+    "نسخهٔ نامهٔ اداری و نسخهٔ ایمیل",
+    "محاسبهٔ تعداد روزهای کاری مرخصی",
+    "بندی برای تحویل کارها به همکار جانشین",
+    "سه لحن رسمی، صمیمی و فوری"
+  ],
+  "example": "می‌خواهم از ۱۵ تا ۲۲ آذر مرخصی بگیرم، برای مدیرم یک ایمیل مؤدبانه بنویس که کارهایم هم معطل نماند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

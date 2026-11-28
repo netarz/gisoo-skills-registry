@@ -1,0 +1,35 @@
+{
+  "id": "toefl-essay-plan",
+  "title": "TOEFL essay plan with timing",
+  "title_fa": "برنامهٔ نگارش تافل با زمان‌بندی",
+  "description": "Plan a TOEFL independent or academic discussion writing task with a paragraph structure, time budget, idea generation and a sample outline.",
+  "description_fa": "برای نگارش تافل ساختار پاراگراف‌ها، زمان‌بندی دقیق، روش پیدا کردن ایده و یک طرح نمونه می‌دهد تا در زمان محدود منظم بنویسید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "language",
+    "education"
+  ],
+  "tags": [
+    "تافل",
+    "نگارش",
+    "انشا",
+    "زمان‌بندی",
+    "ساختار پاراگراف",
+    "آزمون زبان"
+  ],
+  "features": [
+    "زمان‌بندی دقیقه‌به‌دقیقه برای نوشتن",
+    "ساختار پاراگراف با جمله‌های الگو",
+    "روش پیدا کردن دو دلیل و مثال سریع",
+    "طرح نمونه برای موضوع شما"
+  ],
+  "example": "تافل دارم و در نوشتن زمان کم می‌آورم. برای این موضوع طرح انشا و زمان‌بندی بده: آیا دانشگاه باید حضور در کلاس را اجباری کند؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

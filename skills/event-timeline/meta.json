@@ -1,0 +1,35 @@
+{
+  "id": "event-timeline",
+  "title": "Backward planning from a deadline",
+  "title_fa": "زمان‌بندی معکوس",
+  "description": "Plan from a fixed final date backwards, listing milestones, their durations and the latest start date for each task.",
+  "description_fa": "از تاریخ نهایی شروع می‌کند و به عقب می‌آید تا برای هر کار مهلت شروع، مهلت پایان و نقطهٔ بازبینی مشخص شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "planning",
+    "productivity"
+  ],
+  "tags": [
+    "زمان‌بندی",
+    "مهلت",
+    "برنامه‌ریزی معکوس",
+    "نقطه عطف",
+    "تاریخ نهایی",
+    "تقویم"
+  ],
+  "features": [
+    "فهرست کارها با وابستگی به‌ترتیب اجرا",
+    "دیرترین تاریخ شروع هر کار",
+    "نقطهٔ بازبینی میانی برای کشف تأخیر",
+    "هشدار دربارهٔ تاریخ‌هایی که فشرده‌اند"
+  ],
+  "example": "مراسم رونمایی محصولمان ۲۵ آذر است و اکنون ۲۸ آبان. کارهایش را از آخر به اول زمان‌بندی کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

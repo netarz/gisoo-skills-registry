@@ -1,0 +1,35 @@
+{
+  "id": "design-feedback-brief",
+  "title": "Design feedback consolidation",
+  "title_fa": "جمع‌بندی بازخورد طراحی",
+  "description": "Merge conflicting feedback from several people on a design into one deduplicated action list that the designer can execute.",
+  "description_fa": "بازخوردهای متفاوت و گاهی متضاد چند نفر دربارهٔ یک طرح را به فهرست اقدام یکدست و بدون تکرار تبدیل می‌کند که طراح بتواند اجرا کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "design",
+    "productivity"
+  ],
+  "tags": [
+    "بازخورد طراحی",
+    "بازنگری",
+    "طراح و مشتری",
+    "فهرست اقدام",
+    "تضاد نظرها",
+    "ارتباط با طراح"
+  ],
+  "features": [
+    "ادغام نظرهای مشابه و حذف تکرار",
+    "شناسایی تعارض نظرها و پرسش برای تصمیم‌گیر",
+    "تبدیل نظر کلی به دستور قابل‌اجرا",
+    "نسخهٔ مؤدبانه برای ارسال به طراح"
+  ],
+  "example": "چهار نفر از تیم دربارهٔ طرح لندینگ نظر داده‌اند و حرف‌هایشان با هم نمی‌خواند. جمع‌بندی کن تا برای طراح بفرستم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

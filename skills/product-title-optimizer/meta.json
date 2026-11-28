@@ -1,0 +1,36 @@
+{
+  "id": "product-title-optimizer",
+  "title": "Product title optimizer",
+  "title_fa": "عنوان محصول",
+  "description": "Rewrite product titles to be readable, keyword-aware and consistent across a catalog, with a pattern the shop can reuse.",
+  "description_fa": "عنوان محصول را هم برای خریدار خوانا و هم برای جست‌وجو مناسب می‌کند و الگویی یکدست برای کل کاتالوگ فروشگاه می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ecommerce",
+    "seo"
+  ],
+  "tags": [
+    "عنوان محصول",
+    "کلیدواژه",
+    "جست‌وجوی فروشگاه",
+    "کاتالوگ",
+    "الگوی عنوان",
+    "سئو"
+  ],
+  "features": [
+    "دو تا سه گزینه برای هر عنوان",
+    "الگوی ثابت قابل استفاده برای کل کاتالوگ",
+    "حذف واژه‌های تکراری و تبلیغی",
+    "نمایش عنوان کوتاه‌شده برای موبایل",
+    "فهرست عنوان‌های مشکل‌دار با دلیل"
+  ],
+  "example": "عنوان این پنج محصول را اصلاح کن: «کفش ورزشی عالی ارزان مردانه اصل ۲۰۲۴ فروش ویژه» و چهار مورد دیگر",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

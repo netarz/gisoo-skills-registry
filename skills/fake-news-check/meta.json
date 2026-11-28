@@ -1,0 +1,35 @@
+{
+  "id": "fake-news-check",
+  "title": "Fake news and image verification",
+  "title_fa": "تشخیص خبر جعلی",
+  "description": "Check a viral claim, screenshot or image step by step by tracing its source, date and context, and report what is confirmed and what is not.",
+  "description_fa": "خبر یا تصویر پرتکرار را گام‌به‌گام بررسی می‌کند؛ منبع، تاریخ و بافت آن را می‌یابد و می‌گوید چه چیز تأیید شده و چه چیز نه.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "security",
+    "research"
+  ],
+  "tags": [
+    "خبر جعلی",
+    "راستی‌آزمایی",
+    "جست‌وجوی تصویر",
+    "منبع خبر",
+    "شایعه",
+    "اسکرین‌شات"
+  ],
+  "features": [
+    "بررسی منبع اصلی و زنجیرهٔ بازنشر",
+    "جست‌وجوی معکوس تصویر و بررسی تاریخ",
+    "تشخیص عنوان گمراه‌کننده و ادعای بدون مدرک",
+    "جملهٔ آمادهٔ پاسخ به کسی که شایعه را فرستاده"
+  ],
+  "example": "در یک گروه تصویری از یک حادثه پخش شده و می‌گویند دیروز اتفاق افتاده. چطور بفهمم درست است؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

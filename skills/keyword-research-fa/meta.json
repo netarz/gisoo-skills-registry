@@ -1,0 +1,35 @@
+{
+  "id": "keyword-research-fa",
+  "title": "Persian keyword ideas and grouping",
+  "title_fa": "ایده کلیدواژه فارسی",
+  "description": "Generate Persian keyword ideas from a topic using real search wording, then group them by theme and priority for a site.",
+  "description_fa": "از یک موضوع، کلیدواژه‌های فارسی با همان عبارت‌هایی که مردم تایپ می‌کنند می‌سازد و آن‌ها را بر اساس موضوع و اولویت گروه‌بندی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "seo",
+    "marketing"
+  ],
+  "tags": [
+    "کلیدواژه",
+    "سئو",
+    "جستجوی فارسی",
+    "گروه‌بندی کلیدواژه",
+    "محتوای سایت",
+    "ایده موضوع"
+  ],
+  "features": [
+    "ایده‌های کلیدواژه با غلط‌های املایی و نوشتار محاوره‌ای رایج",
+    "گروه‌بندی بر پایهٔ موضوع و مرحلهٔ تصمیم مشتری",
+    "اولویت‌بندی با سه معیار ساده",
+    "فهرست کلیدواژه‌هایی که باید با ابزار رسمی سنجیده شوند"
+  ],
+  "example": "سایت فروش لوازم یدکی خودرو دارم؛ کلیدواژه‌های فارسی مرتبط را پیدا کن و بر اساس موضوع دسته‌بندی کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

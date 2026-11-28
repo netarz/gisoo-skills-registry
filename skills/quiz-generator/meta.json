@@ -1,0 +1,34 @@
+{
+  "id": "quiz-generator",
+  "title": "Quiz from lesson text",
+  "title_fa": "ساخت آزمون از متن درس",
+  "description": "Generate multiple-choice, true/false and short-answer questions from a lesson text, with an answer key and a balance of easy and hard items.",
+  "description_fa": "از متن درس سؤال چندگزینه‌ای، درست‌ونادرست و تشریحی کوتاه می‌سازد، با پاسخ‌نامه و توازن میان سؤال‌های آسان و دشوار.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "education",
+    "study"
+  ],
+  "tags": [
+    "آزمون",
+    "سؤال چندگزینه‌ای",
+    "پاسخ‌نامه",
+    "ارزشیابی",
+    "متن درس"
+  ],
+  "features": [
+    "سؤال چندگزینه‌ای با گزینه‌های گمراه‌کنندهٔ منطقی",
+    "سؤال درست‌ونادرست و پاسخ کوتاه",
+    "پاسخ‌نامه با توضیح کوتاه",
+    "نسبت آسان، متوسط و دشوار"
+  ],
+  "example": "این فصل زیست‌شناسی را می‌فرستم، یک آزمون ده‌سؤالی چندگزینه‌ای با پاسخ‌نامه بساز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

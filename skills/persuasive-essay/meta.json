@@ -1,0 +1,35 @@
+{
+  "id": "persuasive-essay",
+  "title": "Persuasive essay builder",
+  "title_fa": "مقالهٔ استدلالی",
+  "description": "Organise a claim, supporting reasons, objections with rebuttals and a conclusion into a well-argued essay with a clear line of reasoning.",
+  "description_fa": "ادعا، دلیل، اعتراض احتمالی و پاسخ آن را در یک مقالهٔ مستدل مرتب می‌کند تا نتیجه‌گیری از دل استدلال بیرون بیاید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "writing",
+    "education"
+  ],
+  "tags": [
+    "مقالهٔ استدلالی",
+    "ادعا",
+    "استدلال",
+    "نقد",
+    "نتیجه‌گیری",
+    "انشا"
+  ],
+  "features": [
+    "ادعای اصلی در یک جمله",
+    "سه دلیل با شاهد و توضیح",
+    "بخش اعتراض احتمالی و پاسخ آن",
+    "جمع‌بندی بدون تکرار صرف مقدمه"
+  ],
+  "example": "باید برای کلاس یک مقاله بنویسم که چرا مدرسه‌ها باید ساعت شروع را دیرتر کنند، کمکم کن استدلالش را بچینم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

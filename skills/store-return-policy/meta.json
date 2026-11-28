@@ -1,0 +1,36 @@
+{
+  "id": "store-return-policy",
+  "title": "Store return policy",
+  "title_fa": "سیاست مرجوعی فروشگاه",
+  "description": "Draft a clear, fair return and refund policy text for an online shop with conditions, deadlines, steps and exceptions.",
+  "description_fa": "متن روشن و منصفانهٔ قوانین مرجوعی و استرداد را برای فروشگاه اینترنتی می‌نویسد؛ با شرط‌ها، مهلت، مراحل و استثناها.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ecommerce",
+    "legal"
+  ],
+  "tags": [
+    "مرجوعی",
+    "بازگشت کالا",
+    "استرداد وجه",
+    "قوانین فروشگاه",
+    "شرایط",
+    "مشتری"
+  ],
+  "features": [
+    "شرایط قابل مرجوع و غیرقابل مرجوع",
+    "مراحل ثبت درخواست قدم به قدم",
+    "روشن‌سازی هزینهٔ ارسال برگشت",
+    "مدت و روش بازگرداندن پول",
+    "نسخهٔ کوتاه برای صفحهٔ محصول"
+  ],
+  "example": "فروشگاه آنلاین پوشاک دارم و متن سیاست مرجوعی ندارم، یک متن شفاف برای سایتم بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

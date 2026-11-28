@@ -1,0 +1,35 @@
+{
+  "id": "case-timeline",
+  "title": "Case timeline for a lawyer",
+  "title_fa": "خط زمانی ماجرا",
+  "description": "Turn a messy account of events into a dated, factual timeline a lawyer can read in minutes, with evidence noted for each event.",
+  "description_fa": "روایت پراکندهٔ ماجرا را به خط زمانی تاریخ‌دار و بی‌تفسیر تبدیل می‌کند تا وکیل در چند دقیقه بفهمد چه شده و برای هر رویداد چه مدرکی هست.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "legal",
+    "writing"
+  ],
+  "tags": [
+    "خط زمانی",
+    "وکیل",
+    "وقایع",
+    "مستندات",
+    "تاریخ",
+    "روایت"
+  ],
+  "features": [
+    "ترتیب‌دهی رویدادها بر اساس تاریخ",
+    "جداسازی واقعیت از برداشت شخصی",
+    "مدرک مربوط به هر رویداد",
+    "فهرست شکاف‌ها و پرسش‌های بی‌پاسخ"
+  ],
+  "example": "ماجرای اختلافم با پیمانکار ساختمان را تعریف می‌کنم؛ آن را به یک خط زمانی مرتب برای وکیلم تبدیل کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

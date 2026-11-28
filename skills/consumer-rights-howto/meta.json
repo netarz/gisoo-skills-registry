@@ -1,0 +1,35 @@
+{
+  "id": "consumer-rights-howto",
+  "title": "Consumer complaint route guide",
+  "title_fa": "راهنمای حقوق مصرف‌کننده",
+  "description": "Explain the general path for a consumer complaint about goods or services, from the seller to official bodies, and what evidence to gather.",
+  "description_fa": "مسیر عمومی پیگیری شکایت از کالا یا خدمات را از فروشنده تا مراجع رسمی توضیح می‌دهد و می‌گوید چه مدارکی جمع شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "legal",
+    "daily-life"
+  ],
+  "tags": [
+    "حقوق مصرف‌کننده",
+    "شکایت",
+    "خرید",
+    "گارانتی",
+    "بازگشت کالا",
+    "مدارک"
+  ],
+  "features": [
+    "مراحل گام‌به‌گام از فروشنده تا مرجع رسمی",
+    "فهرست مدارکی که باید نگه داشت",
+    "پرسش‌هایی که باید از مرجع رسمی پرسید",
+    "متن کوتاه درخواست به فروشنده"
+  ],
+  "example": "لپ‌تاپی خریده‌ام که یک ماه بعد مشکل پیدا کرد و فروشنده می‌گوید گارانتی ندارد. مسیر پیگیری چیست؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

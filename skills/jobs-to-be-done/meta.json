@@ -1,0 +1,35 @@
+{
+  "id": "jobs-to-be-done",
+  "title": "Jobs to be done framework",
+  "title_fa": "کار برای انجام",
+  "description": "Find the real job a customer hires a product for, using a job statement, forces of progress and competing alternatives.",
+  "description_fa": "با چارچوب «کار برای انجام» (JTBD) مشخص می‌کند مشتری محصول را برای چه پیشرفتی استخدام می‌کند و رقیب واقعی چیست.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "product",
+    "marketing"
+  ],
+  "tags": [
+    "JTBD",
+    "نیاز واقعی",
+    "مشتری",
+    "رقیب واقعی",
+    "انگیزه خرید",
+    "چارچوب محصول"
+  ],
+  "features": [
+    "جملهٔ کار به قالب موقعیت-انگیزه-نتیجه",
+    "چهار نیروی تصمیم: فشار، جذب، اضطراب، عادت",
+    "شناسایی رقبای غیرمستقیم",
+    "پیامد برای پیام تبلیغ و ویژگی‌ها"
+  ],
+  "example": "افراد چرا اپ مدیتیشن نصب می‌کنند؟ با چارچوب کار برای انجام نیاز واقعی‌شان و رقبای غیرمستقیم را دربیاور",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

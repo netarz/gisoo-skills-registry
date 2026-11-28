@@ -1,0 +1,34 @@
+{
+  "id": "trip-itinerary-isfahan",
+  "title": "Isfahan sights and food trip plan",
+  "title_fa": "سفر اصفهان",
+  "description": "Plan an Isfahan trip around a central square, bridges, mosques and bazaar, adding local foods and a sensible order that avoids backtracking.",
+  "description_fa": "سفر اصفهان را حول میدان نقش جهان، پل‌ها، مسجدها و بازار می‌چیند، غذاهای محلی را اضافه می‌کند و ترتیبی می‌دهد که رفت‌وبرگشت بی‌جا نداشته باشد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "daily-life"
+  ],
+  "tags": [
+    "اصفهان",
+    "نقش جهان",
+    "سی‌وسه‌پل",
+    "بریانی",
+    "گز اصفهان",
+    "برنامهٔ سفر"
+  ],
+  "features": [
+    "ترتیب بازدید از میدان نقش جهان و بازار",
+    "مسیر پیاده‌روی کنار زاینده‌رود و پل‌ها",
+    "پیشنهاد غذا و شیرینی محلی",
+    "تقسیم کار برای دو، سه یا چهار روز"
+  ],
+  "example": "دو روز و نیم در اصفهان هستم، علاقه‌ام به معماری و غذای محلی است. برنامه بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "meta-title-description",
+  "title": "Meta title and description writer",
+  "title_fa": "عنوان و توضیح متا",
+  "description": "Write search-result titles and meta descriptions in suitable length, with the main keyword and a reason to click, in several variants.",
+  "description_fa": "برای هر صفحه عنوان و توضیح متا با طول مناسب و کلیدواژهٔ اصلی می‌نویسد و چند گزینه می‌دهد تا برای کلیک در نتایج جستجو انتخاب کنید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "seo",
+    "writing"
+  ],
+  "tags": [
+    "عنوان متا",
+    "توضیح متا",
+    "نتایج گوگل",
+    "نرخ کلیک",
+    "سئوی صفحه",
+    "کلیدواژه اصلی"
+  ],
+  "features": [
+    "دو تا سه گزینه برای عنوان با طول تقریبی مناسب",
+    "توضیح متا با دعوت به اقدام",
+    "رعایت کلیدواژهٔ اصلی بدون تکرار زیاد",
+    "بازبینی یکتایی عنوان‌ها در سایت"
+  ],
+  "example": "برای صفحهٔ دسته‌بندی «کفش کوهنوردی زنانه» عنوان و توضیح متا بنویس؛ فروشگاه ما فقط برند ایرانی دارد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

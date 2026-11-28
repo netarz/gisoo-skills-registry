@@ -1,0 +1,36 @@
+{
+  "id": "sales-meeting-prep",
+  "title": "Sales meeting preparation",
+  "title_fa": "آماده‌سازی جلسه فروش",
+  "description": "Prepare the goal, agenda, discovery questions, materials and follow-up plan for an upcoming sales meeting.",
+  "description_fa": "پیش از جلسهٔ فروش، هدف، دستور جلسه، سؤال‌های کشف نیاز، مدارک همراه و برنامهٔ پیگیری را آماده می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "sales",
+    "productivity"
+  ],
+  "tags": [
+    "جلسه فروش",
+    "آماده‌سازی",
+    "سؤال کشف نیاز",
+    "دستور جلسه",
+    "پیگیری",
+    "ارائه"
+  ],
+  "features": [
+    "هدف جلسه در یک جمله با نتیجهٔ قابل‌سنجش",
+    "دستور جلسهٔ زمان‌بندی‌شده",
+    "هشت سؤال کشف نیاز به ترتیب",
+    "فهرست مدارک و نمونه‌های لازم",
+    "قالب پیام پیگیری پس از جلسه"
+  ],
+  "example": "پس‌فردا یک ساعت جلسهٔ فروش پکیج دورهٔ آموزشی شرکتی دارم؛ هدف، سؤال‌ها و چیزهایی که باید همراه ببرم را آماده کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "video-transcript-summary",
+  "title": "Video transcript summary",
+  "title_fa": "خلاصه رونوشت ویدیو",
+  "description": "Condense a video or lecture transcript into key points, decisions and action items with approximate time markers.",
+  "description_fa": "رونوشت ویدیو، جلسه یا سخنرانی را به نکته‌های کلیدی، تصمیم‌ها و کارهای بعدی با نشان زمانی تقریبی خلاصه می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "media",
+    "productivity"
+  ],
+  "tags": [
+    "رونوشت",
+    "خلاصه‌سازی",
+    "ویدیو",
+    "نکته‌های کلیدی",
+    "جلسه"
+  ],
+  "features": [
+    "خلاصهٔ سه‌سطری برای نگاه سریع",
+    "نکته‌های کلیدی با نشان زمانی",
+    "جداسازی تصمیم‌ها و کارهای بعدی",
+    "فهرست ادعاهای نیازمند بررسی"
+  ],
+  "example": "رونوشت یک سخنرانی ۵۰ دقیقه‌ای را می‌چسبانم، نکته‌های اصلی و زمان هر کدام را برایم دربیاور",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

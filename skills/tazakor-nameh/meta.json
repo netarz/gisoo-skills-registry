@@ -1,0 +1,35 @@
+{
+  "id": "tazakor-nameh",
+  "title": "Polite reminder letter writer",
+  "title_fa": "نامه تذکر یا یادآوری",
+  "description": "Write a courteous but clear reminder or notice letter about an overdue matter, with a firm deadline, the specific item and a respectful tone.",
+  "description_fa": "نامهٔ یادآوری یا تذکر مؤدبانه ولی روشن دربارهٔ موضوع معوق می‌نویسد؛ موضوع مشخص، مهلت و اقدام بعدی را بدون تندی بیان می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "office",
+    "writing"
+  ],
+  "tags": [
+    "یادآوری",
+    "تذکر",
+    "نامه",
+    "مهلت",
+    "معوق",
+    "مکاتبه"
+  ],
+  "features": [
+    "سه سطح لحن از یادآوری ملایم تا تذکر رسمی",
+    "ذکر موضوع، تاریخ و سابقهٔ پیگیری",
+    "مهلت مشخص و اقدام بعدی",
+    "اصلاح لحن نامهٔ تند کاربر"
+  ],
+  "example": "مشتری فاکتور را سه هفته است نپرداخته؛ یک نامهٔ یادآوری مؤدبانه بنویس که مهلت پرداخت هم داشته باشد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

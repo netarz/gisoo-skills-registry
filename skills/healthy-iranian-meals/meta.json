@@ -1,0 +1,34 @@
+{
+  "id": "healthy-iranian-meals",
+  "title": "Lighter Iranian meals",
+  "title_fa": "غذاهای ایرانی سبک‌تر",
+  "description": "Suggest practical ways to make familiar Iranian dishes lighter through cooking method, portions and side choices, keeping the taste recognisable.",
+  "description_fa": "راه‌های عملی برای سبک‌تر کردن غذاهای آشنای ایرانی را از طریق شیوهٔ پخت، اندازهٔ سهم و همراهی‌ها پیشنهاد می‌دهد؛ بدون اینکه طعم آشنا از بین برود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "health",
+    "lifestyle"
+  ],
+  "tags": [
+    "غذای ایرانی",
+    "سبک‌تر",
+    "شیوهٔ پخت",
+    "اندازهٔ سهم",
+    "آشپزی"
+  ],
+  "features": [
+    "جایگزین‌های عملی برای روغن و سرخ‌کردن",
+    "تغییر اندازهٔ سهم برنج و نان",
+    "پیشنهاد همراه‌های سبز و ماست",
+    "نسخهٔ سبک‌شدهٔ چند غذای رایج مثل قورمه‌سبزی و کوکو"
+  ],
+  "example": "می‌خواهم قورمه‌سبزی و کوکوسبزی و چلو کباب را کمی سبک‌تر بپزم بدون اینکه طعمشان عوض شود، راهی بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

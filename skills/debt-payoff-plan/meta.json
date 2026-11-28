@@ -1,0 +1,35 @@
+{
+  "id": "debt-payoff-plan",
+  "title": "Debt payoff plan",
+  "title_fa": "برنامه تسویه بدهی",
+  "description": "Order several debts for repayment using the avalanche or snowball method, show a monthly payment plan and the expected payoff date.",
+  "description_fa": "بدهی‌های متعدد را به روش بهمن یا گلوله برفی مرتب می‌کند و برنامهٔ پرداخت ماهانه و زمان تقریبی تسویه را می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "finance",
+    "planning"
+  ],
+  "tags": [
+    "بدهی",
+    "تسویه",
+    "قسط",
+    "روش بهمن",
+    "گلوله برفی",
+    "پرداخت"
+  ],
+  "features": [
+    "فهرست بدهی‌ها با مانده، نرخ و حداقل قسط",
+    "مقایسهٔ روش بهمن و گلوله برفی",
+    "برنامهٔ ماه‌به‌ماه پرداخت مازاد",
+    "هشدار دربارهٔ بدهی‌های پرهزینه و نیاز به مذاکره"
+  ],
+  "example": "سه قسط دارم: کارت اعتباری، وام خودرو و قرض دوستانه. می‌خواهم ترتیب پرداختشان را طوری تنظیم کنم که زودتر خلاص شوم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

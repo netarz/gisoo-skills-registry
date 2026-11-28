@@ -1,0 +1,34 @@
+{
+  "id": "character-profile",
+  "title": "Story character profile",
+  "title_fa": "پروندهٔ شخصیت داستان",
+  "description": "Build a story character file around want, need, flaw and contradiction, with a voice sample and a short test scene that reveals the character in action.",
+  "description_fa": "پروندهٔ شخصیت داستان را بر پایهٔ خواسته، نیاز، نقص و تناقض می‌سازد و نمونهٔ صدا و صحنهٔ آزمون کوتاه را برای دیدن شخصیت در عمل می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "creative",
+    "writing"
+  ],
+  "tags": [
+    "شخصیت‌پردازی",
+    "انگیزه",
+    "تضاد درونی",
+    "داستان",
+    "نویسندگی"
+  ],
+  "features": [
+    "خواسته در برابر نیاز واقعی شخصیت",
+    "نقص و تناقضی که او را زنده می‌کند",
+    "نمونهٔ لحن گفتار و عادت‌ها",
+    "صحنهٔ آزمون برای شناخت واکنش او"
+  ],
+  "example": "قهرمان داستانم زنی چهل‌ساله و معلم است ولی شخصیتش تخت و بی‌جان شده، برایش یک پرونده بساز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

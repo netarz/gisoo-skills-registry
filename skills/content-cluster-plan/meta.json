@@ -1,0 +1,36 @@
+{
+  "id": "content-cluster-plan",
+  "title": "Content cluster with pillar page",
+  "title_fa": "خوشه محتوایی",
+  "description": "Plan a pillar page and its supporting articles around one broad topic, with titles, search intent and linking rules.",
+  "description_fa": "برای یک موضوع گسترده، صفحهٔ ستون و مقاله‌های پشتیبان را با عنوان، قصد جستجو و قاعدهٔ لینک‌دهی طراحی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "seo",
+    "marketing"
+  ],
+  "tags": [
+    "خوشه محتوایی",
+    "صفحه ستون",
+    "مقاله پشتیبان",
+    "برنامه محتوا",
+    "تخصص موضوعی",
+    "وبلاگ"
+  ],
+  "features": [
+    "صفحهٔ ستون با سرفصل‌های کلیدی",
+    "ده تا پانزده مقالهٔ پشتیبان با قصد مشخص",
+    "نقشهٔ لینک میان ستون و مقاله‌ها",
+    "ترتیب پیشنهادی انتشار",
+    "معیار ارزیابی پس از سه ماه"
+  ],
+  "example": "می‌خواهم دربارهٔ «کاشت زعفران در خانه» یک خوشه محتوا برای سایت باغبانی‌ام طراحی کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cohort-retention-explain",
+  "title": "Customer retention cohort analysis",
+  "title_fa": "تحلیل ریزش مشتری",
+  "description": "Read a cohort retention table, find where customers drop off, compare cohorts and suggest focused actions without overreading small numbers.",
+  "description_fa": "جدول ماندگاری گروه‌های مشتری (کوهورت) را می‌خواند، نقطهٔ ریزش را پیدا می‌کند، گروه‌ها را مقایسه می‌کند و بدون بزرگ‌نمایی عددهای کوچک اقدام پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "data",
+    "growth"
+  ],
+  "tags": [
+    "ماندگاری",
+    "ریزش",
+    "کوهورت",
+    "مشتری",
+    "تحلیل",
+    "نگهداشت"
+  ],
+  "features": [
+    "خواندن جدول کوهورت ردیف به ردیف",
+    "یافتن نقطهٔ افت اصلی",
+    "مقایسهٔ گروه‌های ورودی در ماه‌های مختلف",
+    "پیشنهاد اقدام برای هر مرحلهٔ ریزش"
+  ],
+  "example": "درصد مشتریان بازگشتی ما در ماه اول، دوم و سوم هر کوهورت را دارم؛ کمک کن بفهمم کجا مشتری از دست می‌رود",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

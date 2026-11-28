@@ -1,0 +1,34 @@
+{
+  "id": "linkedin-profile",
+  "title": "LinkedIn profile optimizer",
+  "title_fa": "بهینه‌سازی پروفایل لینکدین",
+  "description": "Rewrite a LinkedIn headline, About section and experience entries so recruiters can find and understand the profile quickly.",
+  "description_fa": "عنوان، بخش دربارهٔ من و شرح تجربه‌های پروفایل لینکدین را بازنویسی می‌کند تا جذب‌کنندگان آن را سریع پیدا کنند و بفهمند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "career",
+    "marketing"
+  ],
+  "tags": [
+    "لینکدین",
+    "پروفایل حرفه‌ای",
+    "برند شخصی",
+    "جذب",
+    "واژه کلیدی"
+  ],
+  "features": [
+    "عنوان پروفایل با واژهٔ کلیدی نقش",
+    "خلاصهٔ اول‌شخص با دستاورد",
+    "بازنویسی تجربه‌ها با نتیجه",
+    "فهرست مهارت‌ها و اولویت‌گذاری آن‌ها"
+  ],
+  "example": "پروفایل لینکدینم ضعیف است، من مدیر محصول با پنج سال سابقه‌ام و می‌خواهم شرکت‌های خارجی ببینندم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

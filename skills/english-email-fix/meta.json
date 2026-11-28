@@ -1,0 +1,35 @@
+{
+  "id": "english-email-fix",
+  "title": "English email proofread with explanations",
+  "title_fa": "اصلاح ایمیل انگلیسی با توضیح خطاها",
+  "description": "Correct a draft English email, keep the writer's meaning, explain each change in Persian and offer a more polite or more direct version.",
+  "description_fa": "ایمیل انگلیسی شما را اصلاح می‌کند، معنی را حفظ می‌کند، دلیل هر تغییر را به فارسی می‌گوید و نسخهٔ مؤدبانه‌تر یا کوتاه‌تر هم می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "language",
+    "writing"
+  ],
+  "tags": [
+    "ایمیل انگلیسی",
+    "ویرایش",
+    "گرامر",
+    "لحن رسمی",
+    "اصلاح متن",
+    "مکاتبه"
+  ],
+  "features": [
+    "متن اصلاح‌شده با حفظ مقصود شما",
+    "فهرست تغییرها با دلیل فارسی",
+    "دو نسخهٔ رسمی‌تر و کوتاه‌تر",
+    "نکتهٔ لحن مناسب برای گیرنده"
+  ],
+  "example": "این ایمیل را برای استاد دانشگاهم در کانادا نوشته‌ام. گرامرش را درست کن و بگو چه اشتباهی داشتم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

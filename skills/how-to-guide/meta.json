@@ -1,0 +1,35 @@
+{
+  "id": "how-to-guide",
+  "title": "Step-by-step how-to guide",
+  "title_fa": "راهنمای گام‌به‌گام",
+  "description": "Convert a process the user knows into a numbered guide with prerequisites, one action per step, expected results and a troubleshooting list.",
+  "description_fa": "فرایندی را که می‌شناسید به راهنمای شماره‌دار تبدیل می‌کند؛ با پیش‌نیاز، یک کار در هر گام، نتیجهٔ مورد انتظار و بخش رفع مشکل.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "writing",
+    "education"
+  ],
+  "tags": [
+    "راهنما",
+    "آموزش",
+    "گام‌به‌گام",
+    "پیش‌نیاز",
+    "رفع مشکل",
+    "دستورالعمل"
+  ],
+  "features": [
+    "فهرست پیش‌نیازها در ابتدا",
+    "هر گام با یک کار و نتیجهٔ قابل‌دیدن",
+    "هشدار جدا برای گام‌های حساس",
+    "بخش پرسش‌های رایج و رفع مشکل"
+  ],
+  "example": "روش تنظیم ایمیل شرکتی روی گوشی را برای همکاران تازه‌وارد به‌صورت یک راهنمای شماره‌دار بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

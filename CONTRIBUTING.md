@@ -23,12 +23,18 @@
 | `title`، `title_fa` | عنوان انگلیسی و فارسی |
 | `description`، `description_fa` | توضیح کوتاه (تا ۲۸۰ نویسه) به انگلیسی و فارسی |
 | `publisher` | `name` و `url` (https) ناشر یا نویسنده |
-| `categories`، `tags` | دسته‌ها (۱ تا ۵، حروف کوچک انگلیسی) و برچسب‌ها |
+| `categories`، `tags` | دسته‌ها (۱ تا ۵) از شناسه‌های `categories.json` و برچسب‌ها |
+| `features` | قابلیت‌ها: ۴ تا ۶ عبارت کوتاه فارسی دربارهٔ آنچه کاربر می‌گیرد (اختیاری، برای نمایش در فروشگاه) |
+| `example` | یک نمونه درخواست واقعی کاربر به فارسی (اختیاری) |
 | `language` | `fa`، `en` یا `multi` |
 | `version` | نسخه به‌صورت `1.0.0`؛ با هر تغییر متن بالا ببرید تا اپ گیسو به‌روزرسانی را نشان بدهد |
 | `license` | پروانهٔ مهارت، مثلاً `MIT` |
 | `verified` | فقط نگهدارندگان `true` می‌کنند؛ شما `false` بگذارید |
 | `added_at` | تاریخ افزودن به‌صورت `YYYY-MM-DD` |
+
+## دسته‌ها
+
+فهرست دسته‌ها و گروه‌ها در `categories.json` است (هر دسته: شناسه، گروه، نماد، عنوان و توضیح فارسی). فقط از همان شناسه‌ها استفاده کنید؛ شناسهٔ ناشناخته در اعتبارسنجی خطا می‌دهد. اگر دستهٔ تازه‌ای لازم است، آن را در یک Issue پیشنهاد بدهید.
 
 ## محدودیت‌ها
 
@@ -79,12 +85,18 @@ If you do not have time to write it, open an Issue with the «suggest a skill» 
 | `title`, `title_fa` | English and Persian title |
 | `description`, `description_fa` | Short text (up to 280 characters) in English and Persian |
 | `publisher` | Publisher or author `name` and `url` (https) |
-| `categories`, `tags` | Categories (1 to 5, lowercase English) and tags |
+| `categories`, `tags` | Categories (1 to 5) from the ids in `categories.json`, and tags |
+| `features` | «Capabilities»: 4 to 6 short Persian phrases on what the user gets (optional; shown in the store) |
+| `example` | One realistic user request in Persian (optional) |
 | `language` | `fa`, `en` or `multi` |
 | `version` | Entry version as `1.0.0`; bump it on every text change so the Gisoo app can offer the update |
 | `license` | Licence of the skill, e.g. `MIT` |
 | `verified` | Set by maintainers only; leave it `false` |
 | `added_at` | Date added, `YYYY-MM-DD` |
+
+## Categories
+
+The categories and groups live in `categories.json` (per category: id, group, icon, Persian and English title, Persian description). Use only those ids; an unknown id fails validation. If you need a new category, propose it in an Issue.
 
 ## Limits
 

@@ -1,0 +1,35 @@
+{
+  "id": "event-budget",
+  "title": "Event budget estimator",
+  "title_fa": "بودجه مراسم",
+  "description": "Build an event budget with cost categories, a quote-comparison method and a contingency line, using figures the user provides.",
+  "description_fa": "بودجهٔ مراسم را با دسته‌بندی هزینه‌ها، روش مقایسهٔ پیشنهاد قیمت و ردیف احتیاط بر پایهٔ عددهای خود کاربر می‌سازد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "events",
+    "finance"
+  ],
+  "tags": [
+    "بودجه مراسم",
+    "برآورد هزینه",
+    "پذیرایی",
+    "مقایسهٔ قیمت",
+    "هزینهٔ سرانه",
+    "برنامه‌ریزی مالی"
+  ],
+  "features": [
+    "دسته‌بندی کامل هزینه‌ها",
+    "هزینهٔ سرانهٔ هر مهمان",
+    "مقایسهٔ پیشنهاد قیمت چند تأمین‌کننده",
+    "ردیف احتیاط و فهرست هزینه‌های پنهان"
+  ],
+  "example": "بودجهٔ مراسم نامزدی برای هشتاد مهمان دارم؛ جدول هزینه‌ها را بساز تا من عددها را پر کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

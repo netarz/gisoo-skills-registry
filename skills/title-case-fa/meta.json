@@ -1,0 +1,35 @@
+{
+  "id": "title-case-fa",
+  "title": "Heading style consistency",
+  "title_fa": "یکدست‌سازی عنوان‌ها",
+  "description": "Standardise the style, length, punctuation and numbering of headings in a Persian document so the table of contents reads consistently.",
+  "description_fa": "سبک، طول، نشانه‌گذاری و شماره‌گذاری تیترها و سرفصل‌های یک سند فارسی را یکدست می‌کند تا فهرست مطالب منظم و خوانا شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "editing-fa",
+    "office"
+  ],
+  "tags": [
+    "عنوان",
+    "سرفصل",
+    "شماره‌گذاری",
+    "فهرست مطالب",
+    "سبک تیتر",
+    "یکدستی"
+  ],
+  "features": [
+    "یک الگوی ثابت برای هر سطح عنوان",
+    "شماره‌گذاری سلسله‌مراتبی درست",
+    "حذف نقطه و نشانه‌های اضافی از تیتر",
+    "فهرست عنوان‌های ناهمخوان با پیشنهاد جایگزین"
+  ],
+  "example": "عنوان‌های گزارشم بعضی با نقطه‌اند، بعضی پرسشی و بعضی خیلی بلند؛ همه را یکدست کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

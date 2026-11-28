@@ -1,0 +1,36 @@
+{
+  "id": "hashtag-research-fa",
+  "title": "Persian and Latin hashtag sets",
+  "title_fa": "هشتگ فارسی",
+  "description": "Build categorized hashtag sets in Persian and Latin for a page or post, mixing broad, niche and local tags, with usage rules.",
+  "description_fa": "هشتگ‌های فارسی و لاتین مرتبط را در سه دستهٔ عمومی، تخصصی و محلی می‌چیند و قاعدهٔ استفاده و چرخش آن‌ها را می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "social",
+    "marketing"
+  ],
+  "tags": [
+    "هشتگ",
+    "هشتگ فارسی",
+    "اینستاگرام",
+    "دسته‌بندی هشتگ",
+    "دیده‌شدن",
+    "پیج کسب‌وکار"
+  ],
+  "features": [
+    "سه دسته: عمومی، تخصصی، محلی",
+    "هر دو شکل نوشتاری فارسی و لاتین",
+    "مجموعه‌های قابل‌چرخش برای چند پست",
+    "قاعدهٔ نیم‌فاصله و املا در هشتگ",
+    "روش بررسی هشتگ پیش از استفاده"
+  ],
+  "example": "صفحهٔ من آموزش پخت نان سنتی است و هشتگ‌های فارسی و انگلیسی مناسب پست‌ها می‌خواهم؛ آن‌ها را دسته‌بندی کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

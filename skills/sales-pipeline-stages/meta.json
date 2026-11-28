@@ -1,0 +1,35 @@
+{
+  "id": "sales-pipeline-stages",
+  "title": "Sales pipeline stages with exit criteria",
+  "title_fa": "مراحل قیف فروش",
+  "description": "Define the stages of a sales pipeline for a given business, with clear entry and exit criteria so every deal can be placed in one stage.",
+  "description_fa": "مراحل قیف فروش کسب‌وکار شما را تعریف می‌کند و برای هر مرحله معیار ورود و عبور می‌نویسد تا وضعیت هر معامله روشن باشد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "sales",
+    "business"
+  ],
+  "tags": [
+    "قیف فروش",
+    "مراحل فروش",
+    "معیار عبور",
+    "پیگیری",
+    "معامله",
+    "مدیریت فروش"
+  ],
+  "features": [
+    "شش تا هفت مرحلهٔ متناسب با نوع فروش شما",
+    "معیار قابل‌سنجش برای عبور از هر مرحله",
+    "احتمال بسته‌شدن هر مرحله برای پیش‌بینی فروش",
+    "فهرست دلیل‌های ازدست‌رفتن معامله"
+  ],
+  "example": "ما خدمات طراحی سایت می‌فروشیم و فروش‌هایمان درهم‌ریخته است؛ مراحل قیف فروش و شرط رد شدن از هر مرحله را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

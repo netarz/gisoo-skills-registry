@@ -1,0 +1,36 @@
+{
+  "id": "cro-review",
+  "title": "Page conversion review",
+  "title_fa": "بررسی نرخ تبدیل صفحه",
+  "description": "Review a page or checkout flow for conversion blockers across clarity, trust, friction and speed, and produce a ranked fix list with tests.",
+  "description_fa": "صفحه یا مسیر خرید را از نظر وضوح، اعتماد، اصطکاک و سرعت بررسی می‌کند و فهرستی اولویت‌دار از اصلاحات و آزمون‌های پیشنهادی می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "marketing",
+    "ecommerce"
+  ],
+  "tags": [
+    "نرخ تبدیل",
+    "بهینه‌سازی",
+    "مسیر خرید",
+    "اعتماد",
+    "فرم",
+    "صفحه محصول"
+  ],
+  "features": [
+    "بررسی پنج‌لایه از وضوح تا سرعت",
+    "امتیاز اثر و سختی برای هر اصلاح",
+    "حذف موانع فرم و پرداخت",
+    "فرضیهٔ آزمون برای تغییرهای مهم",
+    "ترتیب اجرا"
+  ],
+  "example": "صفحهٔ محصول فروشگاه ما بازدید خوبی دارد ولی کمتر خرید می‌شود. متن و لینک را می‌فرستم، موانع را پیدا کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

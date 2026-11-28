@@ -1,0 +1,34 @@
+{
+  "id": "subtitle-timing-plan",
+  "title": "Subtitle line splitting",
+  "title_fa": "تقسیم زیرنویس",
+  "description": "Split text into subtitle lines of readable length with line breaks at natural phrase boundaries and a suggested display duration for each.",
+  "description_fa": "متن را به خط‌های زیرنویس با طول قابل‌خواندن می‌شکند، شکست خط را در مرز طبیعی عبارت‌ها می‌گذارد و مدت نمایش هر خط را پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "media",
+    "editing-fa"
+  ],
+  "tags": [
+    "زیرنویس",
+    "فارسی",
+    "شکست خط",
+    "زمان‌بندی",
+    "ویدیو"
+  ],
+  "features": [
+    "خط‌هایی با حداکثر دو سطر و طول مناسب",
+    "شکست خط در مرز عبارت نه وسط جمله",
+    "مدت نمایش پیشنهادی برای هر زیرنویس",
+    "اصلاح نیم‌فاصله و علامت‌ها در متن فارسی"
+  ],
+  "example": "متن گفتار ویدیوی آموزشی‌ام را دادم، آن را برای زیرنویس فارسی تکه‌تکه کن و زمان هر تکه را پیشنهاد بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "classroom-activity",
+  "title": "Creative classroom group activity",
+  "title_fa": "فعالیت کلاسی خلاق",
+  "description": "Design a short group activity or educational game that makes students practice a specific lesson goal, with rules, timing and a debrief.",
+  "description_fa": "فعالیت گروهی یا بازی آموزشی کوتاهی طراحی می‌کند که دانش‌آموزان با آن هدف مشخص درس را تمرین کنند؛ قانون، زمان و جمع‌بندی دارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "فعالیت کلاسی",
+    "بازی آموزشی",
+    "کار گروهی",
+    "معلم",
+    "مشارکت",
+    "تدریس"
+  ],
+  "features": [
+    "فعالیت متناسب با هدف درس و زمان کلاس",
+    "قانون‌ها و نقش اعضای گروه",
+    "وسایل ساده و در دسترس",
+    "پرسش‌های جمع‌بندی بعد از فعالیت",
+    "نسخهٔ ساده‌تر برای کلاس شلوغ یا کم‌امکانات"
+  ],
+  "example": "برای درس کسرها در کلاس چهارم، یک فعالیت گروهی بیست‌دقیقه‌ای بساز؛ کلاس سی نفره است و فقط تخته و کاغذ داریم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

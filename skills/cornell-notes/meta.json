@@ -1,0 +1,35 @@
+{
+  "id": "cornell-notes",
+  "title": "Cornell-style note taking",
+  "title_fa": "یادداشت‌برداری کرنل",
+  "description": "Convert lesson text or lecture notes into Cornell format with a cue column, a notes column and a short summary for review.",
+  "description_fa": "متن درس یا جزوهٔ کلاس را به قالب کرنل درمی‌آورد: ستون واژه‌های کلیدی و پرسش، ستون یادداشت اصلی و خلاصهٔ پایین صفحه برای مرور.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "study"
+  ],
+  "tags": [
+    "یادداشت‌برداری",
+    "روش کرنل",
+    "جزوه",
+    "خلاصه",
+    "مرور",
+    "مطالعه"
+  ],
+  "features": [
+    "ستون یادداشت اصلی با جمله‌های کوتاه",
+    "ستون پرسش و کلیدواژه برای خودآزمایی",
+    "خلاصهٔ دو تا سه جمله‌ای پایین صفحه",
+    "پیشنهاد روش مرور با پوشاندن ستون",
+    "تبدیل جزوهٔ بی‌نظم به صفحه‌های منظم"
+  ],
+  "example": "این جزوهٔ جلسهٔ پنجم اقتصاد خرد را به قالب یادداشت کرنل دربیاور تا برای میان‌ترم بخوانم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

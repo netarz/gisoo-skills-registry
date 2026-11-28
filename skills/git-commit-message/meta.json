@@ -1,0 +1,35 @@
+{
+  "id": "git-commit-message",
+  "title": "Clear Git commit message",
+  "title_fa": "پیام کامیت روشن از شرح تغییرات",
+  "description": "Turn a diff or a description of changes into a clear Git commit message with a short subject line, a reasoned body and splitting advice for mixed changes.",
+  "description_fa": "از diff یا شرح تغییرها پیام کامیت روشن می‌سازد؛ عنوان کوتاه، توضیح دلیل تغییر و پیشنهاد جدا کردن کامیت‌ها وقتی چند کار قاطی شده است.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "programming",
+    "productivity"
+  ],
+  "tags": [
+    "گیت",
+    "پیام کامیت",
+    "تاریخچهٔ تغییرات",
+    "Conventional Commits",
+    "کنترل نسخه",
+    "diff"
+  ],
+  "features": [
+    "عنوان کامیت تا ۷۲ نویسه با فعل امری",
+    "بدنه‌ای که «چرا» را می‌گوید",
+    "پیشنهاد جدا کردن تغییرهای بی‌ربط",
+    "گزینهٔ قالب Conventional Commits"
+  ],
+  "example": "این diff را چسباندم: ورود کاربر با ایمیل را درست کرده‌ام و ضمناً چند فایل را فرمت کرده‌ام. پیام کامیت خوب برایش بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

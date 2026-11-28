@@ -1,0 +1,35 @@
+{
+  "id": "persian-literature-summary",
+  "title": "Persian literature overview",
+  "title_fa": "خلاصه ادبیات فارسی",
+  "description": "Give a clear overview of Persian literature by period, style and major works, arranged for exam revision or a first introduction.",
+  "description_fa": "نگاهی منظم به ادبیات فارسی بر پایهٔ دوره، سبک و آثار شاخص می‌دهد؛ برای مرور امتحان یا آشنایی نخست با ادبیات.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "culture",
+    "study"
+  ],
+  "tags": [
+    "ادبیات فارسی",
+    "سبک‌شناسی",
+    "دوره‌های ادبی",
+    "شاعران",
+    "آثار ادبی",
+    "خلاصهٔ درس"
+  ],
+  "features": [
+    "تقسیم دوره‌ها و سبک‌ها در یک نگاه",
+    "ویژگی‌های زبانی و محتوایی هر سبک",
+    "آثار و شاعران شاخص هر دوره",
+    "نکته‌های مرور برای امتحان"
+  ],
+  "example": "سبک‌های شعر فارسی را از خراسانی تا نو برایم خلاصه کن و آثار مهم هر کدام را بگو",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

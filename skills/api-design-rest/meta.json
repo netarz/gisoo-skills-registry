@@ -1,0 +1,35 @@
+{
+  "id": "api-design-rest",
+  "title": "REST API design",
+  "title_fa": "طراحی مسیرها و پاسخ‌های REST API",
+  "description": "Design consistent REST API resources, routes, status codes, error format, pagination and versioning for a feature, with a clear contract.",
+  "description_fa": "برای یک قابلیت، منابع، مسیرها، کدهای وضعیت، قالب خطا، صفحه‌بندی و نسخه‌گذاری API را یکدست طراحی می‌کند و قرارداد روشنی برای مصرف‌کنندگان می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "programming",
+    "web"
+  ],
+  "tags": [
+    "REST API",
+    "طراحی API",
+    "مسیر",
+    "کد وضعیت",
+    "صفحه‌بندی",
+    "قرارداد"
+  ],
+  "features": [
+    "فهرست منابع و مسیرها با فعل‌های درست HTTP",
+    "کدهای وضعیت و قالب یکسان خطا",
+    "صفحه‌بندی، فیلتر و مرتب‌سازی",
+    "نمونهٔ درخواست و پاسخ برای هر مسیر"
+  ],
+  "example": "برای یک اپ سفارش غذا API لازم دارم: رستوران‌ها، منو، سبد خرید و سفارش. مسیرها و قالب پاسخ‌ها را طراحی کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

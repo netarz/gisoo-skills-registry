@@ -1,0 +1,34 @@
+{
+  "id": "offer-letter-draft",
+  "title": "Job offer letter draft",
+  "title_fa": "پیش‌نویس پیشنهاد کاری",
+  "description": "Draft a clear job offer letter listing role, start date, pay structure, hours and conditions, and flag the points to confirm with a legal or HR adviser.",
+  "description_fa": "پیش‌نویس نامهٔ پیشنهاد همکاری را با سمت، تاریخ شروع، حقوق، ساعت کار و شرایط روشن می‌نویسد و نکته‌های نیازمند تأیید مشاور را جدا می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "hr",
+    "legal"
+  ],
+  "tags": [
+    "پیشنهاد کاری",
+    "استخدام",
+    "قرارداد",
+    "حقوق",
+    "شرایط همکاری"
+  ],
+  "features": [
+    "ساختار کامل نامه با سمت و تاریخ شروع",
+    "بخش جداگانه برای حقوق و مزایا",
+    "شرایط آزمایشی و پایان همکاری به زبان ساده",
+    "فهرست نکته‌هایی که باید با مشاور تأیید شود"
+  ],
+  "example": "برای مهندس نرم‌افزار که انتخاب کرده‌ایم نامهٔ پیشنهاد همکاری با شروع از اول ماه بعد بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

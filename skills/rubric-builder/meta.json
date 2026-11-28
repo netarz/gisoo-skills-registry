@@ -1,0 +1,33 @@
+{
+  "id": "rubric-builder",
+  "title": "Assignment rubric builder",
+  "title_fa": "ساخت روبریک ارزشیابی تکلیف",
+  "description": "Create a scoring rubric with criteria, level descriptors and weights for an assignment so grading is clear to students and consistent for the teacher.",
+  "description_fa": "برای یک تکلیف، جدول معیار، توصیف سطوح و وزن‌ها می‌سازد تا نمره‌دهی برای دانش‌آموز روشن و برای معلم یکدست باشد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "روبریک",
+    "نمره‌دهی",
+    "تکلیف",
+    "معیار ارزیابی",
+    "معلم"
+  ],
+  "features": [
+    "معیارهای مرتبط با هدف تکلیف",
+    "توصیف رفتاری هر سطح نمره",
+    "وزن‌دهی و محاسبهٔ نمرهٔ نهایی",
+    "نسخهٔ ساده‌شده برای دانش‌آموز"
+  ],
+  "example": "برای تکلیف تحقیق یک‌صفحه‌ای زبان فارسی نهم یک روبریک چهارسطحی بساز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

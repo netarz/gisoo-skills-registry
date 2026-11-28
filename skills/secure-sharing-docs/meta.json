@@ -1,0 +1,35 @@
+{
+  "id": "secure-sharing-docs",
+  "title": "Safe sharing of personal documents",
+  "title_fa": "اشتراک امن مدارک",
+  "description": "Plan how to send personal documents such as ID scans or contracts safely, with minimal exposure, watermarking and a way to retract access.",
+  "description_fa": "روش ارسال امن مدارک شخصی مثل اسکن کارت ملی یا قرارداد را می‌چیند؛ با کمترین افشا، نشان‌گذاری روی فایل و راه بستن دسترسی بعد از کار.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "security",
+    "office"
+  ],
+  "tags": [
+    "مدارک شخصی",
+    "کارت ملی",
+    "لینک اشتراک",
+    "واترمارک",
+    "قرارداد",
+    "حریم خصوصی"
+  ],
+  "features": [
+    "ارزیابی نیاز واقعی گیرنده به مدرک",
+    "روش نشان‌گذاری روی تصویر مدرک",
+    "انتخاب مسیر ارسال و تاریخ انقضای لینک",
+    "چک‌لیست پس از ارسال"
+  ],
+  "example": "مالک خانه اسکن شناسنامه و کارت ملی‌ام را می‌خواهد. چطور بفرستم که سوءاستفاده نشود؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

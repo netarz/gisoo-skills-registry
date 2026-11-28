@@ -1,0 +1,35 @@
+{
+  "id": "backup-plan",
+  "title": "3-2-1 backup plan",
+  "title_fa": "برنامه پشتیبان‌گیری",
+  "description": "Build a simple backup routine for personal or small-office files using the 3-2-1 rule, with a schedule and a restore test.",
+  "description_fa": "با قانون ۳-۲-۱ برای فایل‌های شخصی یا دفتر کوچک برنامهٔ پشتیبان‌گیری می‌سازد؛ با زمان‌بندی مشخص و آزمایش بازیابی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "security",
+    "productivity"
+  ],
+  "tags": [
+    "پشتیبان‌گیری",
+    "قانون ۳-۲-۱",
+    "هارد اکسترنال",
+    "ابر ذخیره‌سازی",
+    "بازیابی فایل",
+    "عکس‌ها"
+  ],
+  "features": [
+    "تفکیک فایل‌های حیاتی از قابل‌جایگزین",
+    "طرح سه نسخه روی دو رسانه و یک مکان بیرونی",
+    "زمان‌بندی هفتگی و ماهانه",
+    "آزمایش بازیابی هر سه ماه"
+  ],
+  "example": "همهٔ عکس‌ها و مدارک کاری‌ام فقط روی لپ‌تاپ است. یک برنامهٔ پشتیبان‌گیری ساده برایم بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

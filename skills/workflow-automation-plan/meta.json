@@ -1,0 +1,34 @@
+{
+  "id": "workflow-automation-plan",
+  "title": "Workflow automation plan",
+  "title_fa": "طراحی خودکارسازی کار",
+  "description": "Map a manual process step by step, mark which steps can be automated, and design the trigger, inputs, outputs, checks and fallback for each.",
+  "description_fa": "فرایند دستی را گام‌به‌گام ترسیم می‌کند، گام‌های قابل خودکارسازی را مشخص می‌کند و برای هرکدام محرک، ورودی، خروجی، کنترل و راه جایگزین طراحی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ai",
+    "productivity"
+  ],
+  "tags": [
+    "خودکارسازی",
+    "فرایند",
+    "گردش کار",
+    "محرک",
+    "کنترل خطا"
+  ],
+  "features": [
+    "نقشهٔ گام‌های فرایند فعلی",
+    "تفکیک گام‌های خودکار، نیمه‌خودکار و دستی",
+    "طراحی محرک و ورودی و خروجی هر گام",
+    "نقطهٔ کنترل انسانی و راه برگشت هنگام خطا"
+  ],
+  "example": "هر هفته فاکتورها را از ایمیل جمع می‌کنم و در اکسل وارد می‌کنم، می‌خواهم این فرایند را خودکار کنم؛ طرحش را بریز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

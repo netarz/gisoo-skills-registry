@@ -1,0 +1,35 @@
+{
+  "id": "csv-structure-review",
+  "title": "Table and CSV structure review",
+  "title_fa": "بازبینی ساختار جدول",
+  "description": "Review the columns and layout of a spreadsheet or CSV file and propose a cleaner, analysis-ready structure with consistent names and formats.",
+  "description_fa": "ستون‌ها و چینش یک جدول یا فایل CSV را بازبینی می‌کند و ساختار تمیزتر و آمادهٔ تحلیل با نام و قالب یکدست پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "data",
+    "office"
+  ],
+  "tags": [
+    "جدول",
+    "سی‌اس‌وی",
+    "ساختار",
+    "ستون",
+    "اکسل",
+    "قالب"
+  ],
+  "features": [
+    "تشخیص اشکال رایج مثل سلول‌های ادغام‌شده",
+    "الگوی یک سطر برای هر رکورد",
+    "نام‌گذاری یکدست ستون‌ها",
+    "راه تبدیل جدول عریض به بلند"
+  ],
+  "example": "جدول فروش اکسلم هر ماه یک ستون دارد و بالایش چند ردیف عنوان است؛ ساختارش را برای تحلیل درست کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

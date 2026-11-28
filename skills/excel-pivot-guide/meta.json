@@ -1,0 +1,34 @@
+{
+  "id": "excel-pivot-guide",
+  "title": "Excel PivotTable step-by-step guide",
+  "title_fa": "راهنمای جدول محوری اکسل",
+  "description": "Guide the user through building a PivotTable from a flat data sheet, from cleaning the source to choosing rows, values and filters.",
+  "description_fa": "ساخت جدول محوری (PivotTable) را از آماده‌کردن داده تا چیدن سطر، ستون و مقدار گام‌به‌گام توضیح می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "office",
+    "data"
+  ],
+  "tags": [
+    "اکسل",
+    "جدول محوری",
+    "گزارش فروش",
+    "خلاصه‌سازی",
+    "فیلتر"
+  ],
+  "features": [
+    "چک‌لیست آماده‌سازی دادهٔ منبع",
+    "انتخاب سطر، ستون و مقدار بر اساس سؤال",
+    "گروه‌بندی تاریخ و درصدها",
+    "رفع مشکلات رایج مثل اعداد متنی"
+  ],
+  "example": "ستون‌های فروشم تاریخ، فروشنده، محصول و مبلغ است. چطور با جدول محوری فروش هر فروشنده را در ماه ببینم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

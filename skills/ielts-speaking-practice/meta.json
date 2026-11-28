@@ -1,0 +1,35 @@
+{
+  "id": "ielts-speaking-practice",
+  "title": "IELTS speaking practice",
+  "title_fa": "تمرین اسپیکینگ آیلتس",
+  "description": "Run an IELTS speaking mock across Parts 1, 2 and 3 with topic questions, model answer outlines and feedback on the user's typed answers.",
+  "description_fa": "بخش‌های یک، دو و سه اسپیکینگ آیلتس را با سؤال موضوعی، چارچوب پاسخ نمونه و بازخورد به پاسخ‌های نوشته‌شدهٔ شما تمرین می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "language",
+    "education"
+  ],
+  "tags": [
+    "آیلتس",
+    "اسپیکینگ",
+    "مصاحبهٔ شفاهی",
+    "پاسخ نمونه",
+    "کارت موضوع",
+    "تمرین گفتار"
+  ],
+  "features": [
+    "سؤال‌های پارت یک تا سه برای موضوع انتخابی",
+    "کارت موضوع پارت دو با یادداشت‌برداری یک‌دقیقه‌ای",
+    "چارچوب پاسخ نمونه با عبارت‌های ربط",
+    "بازخورد روانی، واژگان و گرامر پاسخ شما"
+  ],
+  "example": "می‌خواهم برای اسپیکینگ آیلتس تمرین کنم. موضوع «سفر» را بده و پاسخ‌هایم را اصلاح کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

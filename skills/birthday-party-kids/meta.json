@@ -1,0 +1,34 @@
+{
+  "id": "birthday-party-kids",
+  "title": "Kids birthday party planner",
+  "title_fa": "برنامه و بازی جشن تولد کودک",
+  "description": "Plan a kids birthday party by age with a timeline, simple games, a food list, a safety checklist and a budget the parent confirms.",
+  "description_fa": "جشن تولد کودک را بر پایهٔ سن او برنامه‌ریزی می‌کند؛ زمان‌بندی، بازی‌های ساده، خوراکی، نکته‌های ایمنی و فهرست خرید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "family",
+    "events"
+  ],
+  "tags": [
+    "تولد کودک",
+    "جشن",
+    "بازی گروهی",
+    "برنامه‌ریزی",
+    "خوراکی"
+  ],
+  "features": [
+    "زمان‌بندی دوساعتهٔ جشن",
+    "بازی‌های متناسب با سن بدون وسیلهٔ گران",
+    "فهرست خرید و کارهای روز قبل",
+    "نکته‌های ایمنی و حساسیت غذایی"
+  ],
+  "example": "برای تولد شش‌سالگی پسرم در خانه، با پانزده بچه، برنامه و بازی پیشنهاد بده؛ بودجه‌مان محدود است",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

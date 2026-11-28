@@ -1,0 +1,35 @@
+{
+  "id": "profit-loss-simple",
+  "title": "Simple profit and loss statement",
+  "title_fa": "صورت سود و زیان ساده",
+  "description": "Turn a month of sales and expenses into a clear profit and loss statement with gross profit, operating profit and margins.",
+  "description_fa": "درآمد و هزینه‌های یک ماه را به صورت سود و زیان ساده تبدیل می‌کند؛ سود ناخالص، سود عملیاتی و حاشیهٔ سود را با هم می‌بینید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "finance",
+    "business"
+  ],
+  "tags": [
+    "سود و زیان",
+    "درآمد",
+    "هزینه",
+    "سود ناخالص",
+    "حاشیه سود",
+    "کسب‌وکار کوچک"
+  ],
+  "features": [
+    "دسته‌بندی هزینه‌ها به مستقیم و ثابت",
+    "محاسبهٔ سود ناخالص و سود عملیاتی",
+    "درصد حاشیهٔ سود هر مرحله",
+    "سه نکته دربارهٔ سنگین‌ترین ردیف‌های هزینه"
+  ],
+  "example": "فروش این ماه مغازه‌ام ۱۸۰ میلیون تومان بود، خرید کالا ۹۰ میلیون، اجاره ۲۰ و حقوق ۳۰ میلیون. سود و زیانم را دربیاور",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

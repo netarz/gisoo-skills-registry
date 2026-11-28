@@ -1,0 +1,35 @@
+{
+  "id": "moving-city-guide",
+  "title": "Moving to a new city checklist",
+  "title_fa": "راهنمای مهاجرت شهری",
+  "description": "Organize a move to another city into a timeline of tasks before, during and after the move, covering housing, paperwork, utilities and settling in.",
+  "description_fa": "جابه‌جایی به شهر دیگر را در یک خط زمانی مرتب می‌کند؛ کارهای پیش از رفتن، روز جابه‌جایی و هفته‌های اول در شهر تازه، از مسکن و مدارک تا قبض‌ها و آشنایی با محله.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "daily-life",
+    "checklist"
+  ],
+  "tags": [
+    "جابه‌جایی",
+    "اسباب‌کشی",
+    "شهر جدید",
+    "اجاره",
+    "مدارک",
+    "خط زمانی"
+  ],
+  "features": [
+    "خط زمانی چهار هفته تا یک ماه بعد",
+    "مدارک و تغییر نشانی‌ها",
+    "چیدن اسباب و انتخاب باربری",
+    "کارهای هفتهٔ اول برای آشنایی با محله"
+  ],
+  "example": "دو ماه دیگر برای کار از اهواز به تبریز می‌روم. یک برنامهٔ کامل جابه‌جایی بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

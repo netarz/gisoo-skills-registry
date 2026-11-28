@@ -1,0 +1,35 @@
+{
+  "id": "two-factor-setup-guide",
+  "title": "Two-step verification setup guide",
+  "title_fa": "راهنمای تأیید دومرحله‌ای",
+  "description": "Guide the user through enabling two-step verification on key accounts, choosing the method, and storing recovery codes safely.",
+  "description_fa": "فعال‌سازی تأیید دومرحله‌ای را برای مهم‌ترین حساب‌ها قدم‌به‌قدم توضیح می‌دهد، روش مناسب را انتخاب می‌کند و نگهداری کدهای بازیابی را یاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "security",
+    "productivity"
+  ],
+  "tags": [
+    "تأیید دومرحله‌ای",
+    "کد بازیابی",
+    "برنامهٔ تأییدکننده",
+    "امنیت حساب",
+    "ایمیل",
+    "پیامک"
+  ],
+  "features": [
+    "ترتیب اولویت حساب‌ها برای فعال‌سازی",
+    "مقایسهٔ پیامک، برنامهٔ تأییدکننده و کلید سخت‌افزاری",
+    "روش نگهداری کدهای بازیابی",
+    "برنامه برای زمان تعویض یا گم شدن گوشی"
+  ],
+  "example": "می‌خواهم تأیید دومرحله‌ای را برای جیمیل و اینستاگرامم فعال کنم، از کجا شروع کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

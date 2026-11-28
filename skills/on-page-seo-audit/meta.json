@@ -1,0 +1,36 @@
+{
+  "id": "on-page-seo-audit",
+  "title": "On-page SEO audit checklist",
+  "title_fa": "بازبینی سئوی صفحه",
+  "description": "Audit a single page against an on-page SEO checklist and return findings ranked by impact with concrete fixes.",
+  "description_fa": "یک صفحه را با چک‌لیست سئوی داخلی بررسی می‌کند و ایرادها را بر اساس اثر مرتب می‌کند و برای هرکدام راه‌حل مشخص می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "seo",
+    "web"
+  ],
+  "tags": [
+    "بازبینی سئو",
+    "چک‌لیست",
+    "سئوی داخلی",
+    "تیتر",
+    "ساختار صفحه",
+    "بهبود رتبه"
+  ],
+  "features": [
+    "بررسی عنوان، تیترها، متن و تصاویر",
+    "کنترل ساختار لینک و نشانی صفحه",
+    "فهرست ایرادها با اولویت زیاد، متوسط و کم",
+    "راه‌حل مشخص برای هر ایراد",
+    "پیشنهاد سه اقدام برای همین هفته"
+  ],
+  "example": "متن و تیترهای صفحهٔ خدمات نقاشی ساختمانی‌مان را می‌فرستم؛ سئوی داخلی آن را بررسی کن و ایرادها را بگو",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

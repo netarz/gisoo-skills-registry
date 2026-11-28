@@ -1,0 +1,35 @@
+{
+  "id": "saving-goal-plan",
+  "title": "Savings goal calculator",
+  "title_fa": "برنامه پس‌انداز",
+  "description": "Work out how much to save each month to reach a goal by a deadline, with milestones and adjustments if income changes.",
+  "description_fa": "حساب می‌کند برای رسیدن به یک هدف مالی تا تاریخ مشخص ماهی چقدر باید پس‌انداز شود و نقاط میانی و روش اصلاح برنامه را می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "finance",
+    "planning"
+  ],
+  "tags": [
+    "پس‌انداز",
+    "هدف مالی",
+    "محاسبه ماهانه",
+    "صندوق اضطراری",
+    "برنامه",
+    "نقطه میانی"
+  ],
+  "features": [
+    "محاسبهٔ پس‌انداز ماهانه بر اساس مبلغ و زمان",
+    "نقاط میانی برای پیگیری",
+    "پیشنهاد صندوق اضطراری پیش از اهداف دیگر",
+    "سه سناریو برای مدت‌های مختلف"
+  ],
+  "example": "می‌خواهم تا دو سال دیگر ۳۰۰ میلیون تومان برای پیش‌پرداخت خانه جمع کنم. ماهی چقدر باید کنار بگذارم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

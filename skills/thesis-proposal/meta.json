@@ -1,0 +1,36 @@
+{
+  "id": "thesis-proposal",
+  "title": "Thesis proposal sections",
+  "title_fa": "پروپوزال پایان‌نامه",
+  "description": "Draft the core sections of a thesis proposal: problem statement, objectives, questions, significance, method outline and timeline.",
+  "description_fa": "بخش‌های اصلی پروپوزال پایان‌نامه را پیش‌نویس می‌کند: بیان مسئله، اهداف، سؤال‌ها، ضرورت، طرح روش و زمان‌بندی اجرا.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "research",
+    "education"
+  ],
+  "tags": [
+    "پروپوزال",
+    "پایان‌نامه",
+    "بیان مسئله",
+    "اهداف پژوهش",
+    "روش تحقیق",
+    "زمان‌بندی"
+  ],
+  "features": [
+    "بیان مسئله با ساختار قیف: کلی، شکاف، سؤال",
+    "اهداف اصلی و فرعی با فعل قابل سنجش",
+    "ضرورت و کاربرد نتایج",
+    "طرح روش: جامعه، نمونه، ابزار، تحلیل",
+    "جدول زمان‌بندی مراحل"
+  ],
+  "example": "می‌خواهم پروپوزال ارشد مدیریت دربارهٔ تأثیر رهبری تحول‌آفرین بر تعهد سازمانی کارکنان بانک بنویسم؛ بخش‌هایش را پیش‌نویس کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

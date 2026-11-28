@@ -1,0 +1,34 @@
+{
+  "id": "decision-fatigue",
+  "title": "Reducing decision load with rules",
+  "title_fa": "کاهش بار تصمیم‌گیری",
+  "description": "Find repeated daily decisions and replace them with routines, default choices and simple if-then rules to save mental energy.",
+  "description_fa": "تصمیم‌های تکراری روزانه را پیدا می‌کند و با روتین، گزینهٔ پیش‌فرض و قاعدهٔ «اگر این بود، آن» جایگزین می‌کند تا انرژی ذهنی کمتر خرج شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "productivity",
+    "lifestyle"
+  ],
+  "tags": [
+    "تصمیم‌گیری",
+    "روتین",
+    "گزینهٔ پیش‌فرض",
+    "خستگی ذهنی",
+    "قاعدهٔ شخصی"
+  ],
+  "features": [
+    "سیاههٔ تصمیم‌های تکراری هفته",
+    "قاعده‌های اگر-آنگاه",
+    "منوی ثابت برای غذا، لباس و برنامه",
+    "زمان‌بندی تصمیم‌های مهم در ساعت پرانرژی"
+  ],
+  "example": "هر روز نمی‌دانم ناهار چه بخورم، چه بپوشم و اول کدام کار را بکنم و خسته می‌شوم. راه‌حل بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

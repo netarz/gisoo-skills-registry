@@ -1,0 +1,33 @@
+{
+  "id": "interview-scorecard",
+  "title": "Interview scorecard",
+  "title_fa": "برگه ارزیابی مصاحبه",
+  "description": "Create a weighted scoring sheet with clear anchors for each criterion so every candidate is scored the same way and decisions can be compared.",
+  "description_fa": "برگهٔ امتیازدهی با معیارهای وزن‌دار و توضیح هر نمره می‌سازد تا همهٔ کاندیداها یکسان سنجیده شوند و تصمیم استخدام قابل‌دفاع باشد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "hr"
+  ],
+  "tags": [
+    "مصاحبه",
+    "ارزیابی کاندیدا",
+    "نمره‌دهی",
+    "معیار",
+    "استخدام"
+  ],
+  "features": [
+    "معیارهای وزن‌دار متناسب با نقش",
+    "توضیح روشن برای نمرهٔ یک تا پنج",
+    "جای یادداشت شاهد از مصاحبه",
+    "جمع‌بندی نهایی و مقایسهٔ کاندیداها"
+  ],
+  "example": "یک برگه ارزیابی مصاحبه برای استخدام طراح گرافیک بساز که بین سه کاندیدا مقایسه کنیم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

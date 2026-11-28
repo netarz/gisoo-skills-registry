@@ -1,0 +1,34 @@
+{
+  "id": "excel-vlookup-xlookup",
+  "title": "Choosing the right Excel lookup formula",
+  "title_fa": "انتخاب فرمول جست‌وجو در اکسل",
+  "description": "Pick between VLOOKUP, XLOOKUP and INDEX with MATCH for the user's table, write the formula with their real columns and explain how to check it.",
+  "description_fa": "بین VLOOKUP، XLOOKUP و ترکیب INDEX و MATCH برای جدول کاربر انتخاب می‌کند، فرمول را با ستون‌های واقعی او می‌نویسد و روش کنترلش را می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "office",
+    "data"
+  ],
+  "tags": [
+    "اکسل",
+    "جست‌وجو",
+    "VLOOKUP",
+    "XLOOKUP",
+    "فرمول"
+  ],
+  "features": [
+    "انتخاب فرمول مناسب بر اساس نسخهٔ اکسل",
+    "فرمول آماده با آدرس سلول‌های کاربر",
+    "مدیریت مقدار پیدا نشد",
+    "راه کنترل نتیجه با چند نمونه"
+  ],
+  "example": "در برگهٔ اول کد کالا دارم و در برگهٔ دوم کد و قیمت. چطور قیمت را کنار کد بیاورم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

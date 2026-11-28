@@ -1,0 +1,35 @@
+{
+  "id": "user-feedback-synthesis",
+  "title": "User feedback synthesis",
+  "title_fa": "جمع‌بندی بازخورد کاربر",
+  "description": "Turn a pile of user comments, tickets and reviews into themed patterns with counts, quotes and ranked actions.",
+  "description_fa": "انبوه نظرها، تیکت‌ها و نقدهای کاربران را به الگوهای موضوعی با شمارش، نقل‌قول و فهرست اقدام اولویت‌دار تبدیل می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "product",
+    "research"
+  ],
+  "tags": [
+    "بازخورد کاربر",
+    "تحلیل نظرات",
+    "الگوها",
+    "دسته‌بندی",
+    "نقل‌قول",
+    "اولویت اقدام"
+  ],
+  "features": [
+    "برچسب‌گذاری هر نظر با موضوع",
+    "شمارش فراوانی هر الگو",
+    "نقل‌قول نمایندهٔ هر دسته",
+    "فهرست اقدام رتبه‌بندی‌شده"
+  ],
+  "example": "این ۴۰ نظر کاربران اپ را دارم. دسته‌بندی‌شان کن و بگو بیشترین شکایت‌ها دربارهٔ چیست و اول چه چیزی را درست کنیم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

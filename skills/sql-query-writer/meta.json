@@ -1,0 +1,35 @@
+{
+  "id": "sql-query-writer",
+  "title": "SQL query writer from Persian description",
+  "title_fa": "نوشتن کوئری SQL از توصیف فارسی",
+  "description": "Turn a Persian request and a table description into a correct SQL query with explanation, indexes advice and a safe way to test it first.",
+  "description_fa": "از توصیف فارسی نیاز و ساختار جدول‌ها، کوئری SQL درست می‌سازد، منطقش را توضیح می‌دهد و راه آزمودن امن پیش از اجرا روی داده واقعی را می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "programming",
+    "data"
+  ],
+  "tags": [
+    "SQL",
+    "کوئری",
+    "پایگاه داده",
+    "JOIN",
+    "گزارش‌گیری",
+    "MySQL"
+  ],
+  "features": [
+    "کوئری با نام‌گذاری روشن و توضیح گام‌به‌گام",
+    "JOIN و GROUP BY با دلیل انتخاب",
+    "پیشنهاد ایندکس برای کندی",
+    "روش امن آزمودن بدون تغییر داده"
+  ],
+  "example": "جدول orders و users دارم. می‌خواهم کاربرانی را ببینم که در ۳۰ روز گذشته بیش از سه سفارش پرداخت‌شده داشته‌اند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "poster-layout-brief",
+  "title": "Poster layout brief",
+  "title_fa": "بریف پوستر",
+  "description": "Define a poster's message hierarchy, headline, supporting text, layout zones and image needs so a designer can produce it quickly.",
+  "description_fa": "سلسله‌مراتب پیام پوستر، تیتر، متن‌های کمکی، بخش‌بندی صفحه و تصویرهای لازم را مشخص می‌کند تا طراح بتواند سریع شروع کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "design",
+    "marketing"
+  ],
+  "tags": [
+    "پوستر",
+    "چیدمان",
+    "تیتر",
+    "سلسله‌مراتب بصری",
+    "بریف طراحی",
+    "رویداد"
+  ],
+  "features": [
+    "تیتر و متن‌های کمکی به ترتیب اهمیت",
+    "بخش‌بندی صفحه به ناحیه‌ها",
+    "فهرست تصویر و سایز چاپ",
+    "متن کوتاه‌شدهٔ اطلاعات رویداد"
+  ],
+  "example": "برای جشنوارهٔ کتاب مدرسه‌مان یک پوستر A3 لازم دارم. بریفش را بنویس تا به طراح بدهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

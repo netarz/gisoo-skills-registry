@@ -1,0 +1,34 @@
+{
+  "id": "goal-smart",
+  "title": "SMART goal rewrite",
+  "title_fa": "هدف‌گذاری هوشمند",
+  "description": "Turn a vague goal into a specific, measurable goal with a deadline, first steps and a checkpoint to see if it is on track.",
+  "description_fa": "هدف مبهم را به هدفی مشخص و قابل‌سنجش با مهلت، قدم‌های اول و نقطهٔ بررسی تبدیل می‌کند تا کاربر بداند در مسیر هست یا نه.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "productivity",
+    "planning"
+  ],
+  "tags": [
+    "هدف‌گذاری",
+    "سنجش‌پذیر",
+    "مهلت",
+    "نقطهٔ بررسی",
+    "برنامهٔ اجرا"
+  ],
+  "features": [
+    "بازنویسی هدف با پنج پرسش",
+    "تعیین شاخص عددی یا قابل مشاهده",
+    "شکستن هدف به نقطه‌های ماهانه",
+    "هشدار دربارهٔ هدف‌های غیرواقعی"
+  ],
+  "example": "می‌خواهم تا سال آینده وضعیت مالی‌ام بهتر شود. این هدف را دقیق و قابل‌اندازه‌گیری کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

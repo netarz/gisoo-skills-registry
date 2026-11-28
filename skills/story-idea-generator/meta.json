@@ -1,0 +1,34 @@
+{
+  "id": "story-idea-generator",
+  "title": "Story idea generator",
+  "title_fa": "ایدهٔ داستان از ژانر و شخصیت",
+  "description": "Generate original story ideas from a genre, a character and a central conflict, then test each with a what-if question and a one-paragraph pitch.",
+  "description_fa": "از ژانر، شخصیت و تضاد اصلی چند ایدهٔ داستانی اصیل می‌سازد و هرکدام را با پرسش «اگر… چه می‌شد» و خلاصهٔ یک‌بندی می‌سنجد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "creative",
+    "writing"
+  ],
+  "tags": [
+    "ایدهٔ داستان",
+    "ژانر",
+    "تضاد",
+    "خلاصهٔ داستان",
+    "نویسندگی"
+  ],
+  "features": [
+    "پنج ایده از ترکیب ژانر، شخصیت و محل",
+    "پرسش «اگر…» برای هر ایده",
+    "خلاصهٔ یک‌بندی با آغاز، تضاد و پایان باز",
+    "معیار انتخاب ایدهٔ برتر"
+  ],
+  "example": "می‌خواهم داستان کوتاهی بنویسم با فضای معمایی در یک شهر کوچک شمالی، چند ایده بده که کلیشه نباشد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

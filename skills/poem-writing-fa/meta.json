@@ -1,0 +1,34 @@
+{
+  "id": "poem-writing-fa",
+  "title": "Persian poem writing",
+  "title_fa": "سرودن شعر نو و کلاسیک",
+  "description": "Compose a Persian poem on a chosen theme in free verse or simple classical form, with imagery notes and an offer to revise tone, rhyme or length.",
+  "description_fa": "شعر فارسی با موضوع دلخواه، در قالب نو یا کلاسیک ساده می‌سراید و دربارهٔ تصویرها توضیح می‌دهد؛ ویرایش لحن، قافیه و طول را هم می‌پذیرد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "creative",
+    "writing"
+  ],
+  "tags": [
+    "شعر",
+    "شعر نو",
+    "غزل",
+    "قافیه",
+    "تصویر شعری"
+  ],
+  "features": [
+    "انتخاب قالب: نو، دوبیتی یا غزل ساده",
+    "تصویرهای تازه به‌جای کلیشه",
+    "دو پیش‌نویس با لحن‌های متفاوت",
+    "توضیح کوتاه دربارهٔ انتخاب‌های شعر"
+  ],
+  "example": "برای سالگرد ازدواجمان یک شعر کوتاه نو دربارهٔ چای صبحگاهی و خانهٔ اجاره‌ای بنویس، گرم و بی‌ادعا",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

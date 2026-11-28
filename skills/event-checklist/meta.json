@@ -1,0 +1,35 @@
+{
+  "id": "event-checklist",
+  "title": "Event planning checklist",
+  "title_fa": "چک‌لیست برگزاری مراسم",
+  "description": "Build a phased checklist for organizing an event, covering tasks before, during and after the day with owners and deadlines.",
+  "description_fa": "چک‌لیست مرحله‌ای برای برگزاری مراسم می‌سازد؛ کارهای پیش از مراسم، روز مراسم و پس از آن، با مسئول و موعد هر کار.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "events",
+    "checklist"
+  ],
+  "tags": [
+    "چک‌لیست",
+    "برگزاری مراسم",
+    "برنامه‌ریزی",
+    "هماهنگی",
+    "مسئول کار",
+    "زمان‌بندی"
+  ],
+  "features": [
+    "کارها در سه مرحله پیش، حین و پس",
+    "مسئول و مهلت برای هر کار",
+    "فهرست وسایل روز مراسم",
+    "برنامهٔ جایگزین برای مشکل‌های رایج"
+  ],
+  "example": "برای مراسم سالگرد تأسیس شرکت با صد مهمان یک چک‌لیست کامل بساز که تیم بتواند تقسیمش کند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

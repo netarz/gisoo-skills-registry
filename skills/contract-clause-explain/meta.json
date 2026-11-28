@@ -1,0 +1,35 @@
+{
+  "id": "contract-clause-explain",
+  "title": "Contract clause plain-language explainer",
+  "title_fa": "توضیح بند قرارداد",
+  "description": "Explain a contract clause in plain language, show who it favors, what it means in practice and what questions to ask before signing.",
+  "description_fa": "یک بند قرارداد را به زبان ساده توضیح می‌دهد، می‌گوید به نفع کدام طرف است، در عمل چه معنا دارد و پیش از امضا چه باید پرسید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "legal",
+    "business"
+  ],
+  "tags": [
+    "قرارداد",
+    "بند",
+    "توضیح ساده",
+    "حقوقی",
+    "امضا",
+    "تعهد"
+  ],
+  "features": [
+    "بازنویسی بند به زبان روزمره",
+    "مشخص‌کردن تعهد هر طرف",
+    "پرسش‌هایی برای روشن‌شدن ابهام پیش از امضا",
+    "نشانه‌های بندهای یک‌طرفه"
+  ],
+  "example": "این بند را برایم توضیح بده: «در صورت تأخیر، کارفرما حق فسخ یکجانبه و کسر ده درصد مبلغ قرارداد را دارد»",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

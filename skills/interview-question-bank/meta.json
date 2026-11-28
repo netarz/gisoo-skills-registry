@@ -1,0 +1,33 @@
+{
+  "id": "interview-question-bank",
+  "title": "Interview question bank by role",
+  "title_fa": "بانک سؤال مصاحبه استخدامی",
+  "description": "Build a structured set of interview questions for one job role, grouped by skill, with what a strong answer looks like and follow-up probes.",
+  "description_fa": "برای یک نقش شغلی مشخص، پرسش‌های مصاحبه را در گروه‌های مهارتی می‌چیند و برای هر پرسش نشانهٔ پاسخ قوی و پرسش پیگیری می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "hr"
+  ],
+  "tags": [
+    "مصاحبه",
+    "استخدام",
+    "پرسش",
+    "جذب نیرو",
+    "ارزیابی"
+  ],
+  "features": [
+    "پرسش‌ها به تفکیک مهارت فنی، رفتاری و انگیزه",
+    "نشانهٔ پاسخ قوی و ضعیف برای هر پرسش",
+    "پرسش پیگیری برای عمیق‌تر شدن",
+    "زمان‌بندی پیشنهادی جلسه"
+  ],
+  "example": "برای استخدام کارشناس فروش تلفنی در یک فروشگاه اینترنتی یک بانک سؤال مصاحبه آماده کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

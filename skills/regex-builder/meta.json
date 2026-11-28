@@ -1,0 +1,35 @@
+{
+  "id": "regex-builder",
+  "title": "Regex builder with explanation",
+  "title_fa": "ساخت عبارت منظم با توضیح هر بخش",
+  "description": "Build and test a regular expression from a Persian description and examples, explain each part and warn about engine differences and edge cases.",
+  "description_fa": "از توصیف فارسی و نمونه‌ها یک عبارت منظم (Regex) می‌سازد، هر بخش را توضیح می‌دهد، با نمونهٔ مثبت و منفی آزمون می‌کند و تفاوت موتورها را می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "programming",
+    "data"
+  ],
+  "tags": [
+    "عبارت منظم",
+    "Regex",
+    "الگو",
+    "اعتبارسنجی",
+    "جست‌وجوی متن",
+    "برنامه‌نویسی"
+  ],
+  "features": [
+    "الگوی نهایی با توضیح بخش‌به‌بخش",
+    "جدول نمونه‌های منطبق و نامنطبق",
+    "هشدار تفاوت PHP، JavaScript و Python",
+    "نسخهٔ ساده‌تر یا امن‌تر در صورت امکان"
+  ],
+  "example": "یک regex برای تشخیص شمارهٔ موبایل ایرانی با صفر اول یا ‎+98 و بدون فاصله بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

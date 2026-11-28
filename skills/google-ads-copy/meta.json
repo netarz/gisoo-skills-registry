@@ -1,0 +1,36 @@
+{
+  "id": "google-ads-copy",
+  "title": "Google Ads search ad copy",
+  "title_fa": "متن تبلیغ جستجوی گوگل ادز",
+  "description": "Write responsive search ad headlines and descriptions inside the character limits, grouped by keyword intent, with extensions and negative keyword ideas.",
+  "description_fa": "تیترها و توضیح‌های تبلیغ جستجو را در محدودیت نویسه می‌نویسد، با توجه به قصد جست‌وجو دسته‌بندی می‌کند و برای افزونه‌ها و کلمات منفی پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "marketing",
+    "seo"
+  ],
+  "tags": [
+    "گوگل ادز",
+    "تبلیغ جستجو",
+    "تیتر",
+    "کلمهٔ کلیدی",
+    "قصد جست‌وجو",
+    "کلمهٔ منفی"
+  ],
+  "features": [
+    "پانزده تیتر در سه خانوادهٔ پیام",
+    "چهار توضیح با فراخوان متفاوت",
+    "شمارش نویسه برای هر خط",
+    "افزونه‌های لینک و ویژگی",
+    "کلمات منفی پیشنهادی"
+  ],
+  "example": "برای عبارت جست‌وجوی «تعمیر لپ‌تاپ در مشهد» یک تبلیغ گوگل می‌خواهم. خدماتمان نصب در محل و تعمیر همان روز است",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

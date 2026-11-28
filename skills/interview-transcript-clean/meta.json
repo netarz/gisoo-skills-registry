@@ -1,0 +1,34 @@
+{
+  "id": "interview-transcript-clean",
+  "title": "Interview transcript cleanup",
+  "title_fa": "پاکسازی رونوشت مصاحبه",
+  "description": "Turn a raw spoken-word interview transcript into a readable edited text, removing fillers and repetitions while keeping the speaker's meaning and wording.",
+  "description_fa": "رونوشت خام مصاحبه را خوانا و ویراسته می‌کند؛ حشو و تکرار گفتاری را برمی‌دارد، اما معنا و لحن گوینده را نگه می‌دارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "media",
+    "editing-fa"
+  ],
+  "tags": [
+    "رونوشت",
+    "مصاحبه",
+    "ویرایش گفتار",
+    "پاکسازی",
+    "نقل‌قول"
+  ],
+  "features": [
+    "حذف حشو و تکرار بدون تغییر معنا",
+    "جداسازی گوینده‌ها با برچسب ثابت",
+    "علامت‌گذاری بخش‌های نامفهوم برای بازبینی",
+    "دو سطح ویرایش، سبک و کامل"
+  ],
+  "example": "رونوشت مصاحبهٔ یک ساعته‌ام پر از «ام» و تکرار است، آن را برای چاپ در مجله ویراسته کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

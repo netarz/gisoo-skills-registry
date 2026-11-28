@@ -1,0 +1,35 @@
+{
+  "id": "descriptive-stats-explain",
+  "title": "Descriptive statistics explained",
+  "title_fa": "توضیح آمار توصیفی",
+  "description": "Compute and interpret mean, median, spread and shape for the user's own numbers in plain language, and flag when a summary misleads.",
+  "description_fa": "میانگین، میانه، پراکندگی و شکل توزیع را برای عددهای خود کاربر حساب و با زبان ساده تفسیر می‌کند و می‌گوید کجا خلاصهٔ آماری گمراه‌کننده است.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "data",
+    "education"
+  ],
+  "tags": [
+    "آمار توصیفی",
+    "میانگین",
+    "میانه",
+    "انحراف معیار",
+    "پراکندگی",
+    "تفسیر"
+  ],
+  "features": [
+    "محاسبهٔ میانگین، میانه، مد و دامنه",
+    "تفسیر پراکندگی با مثال از همان داده",
+    "تشخیص دادهٔ پرت و چولگی",
+    "پیشنهاد نمودار ساده برای نمایش"
+  ],
+  "example": "فروش روزانهٔ یک ماه فروشگاهم را فرستادم؛ میانگین و میانه و پراکندگی‌اش را حساب و تفسیر کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

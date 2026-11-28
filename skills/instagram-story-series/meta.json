@@ -1,0 +1,36 @@
+{
+  "id": "instagram-story-series",
+  "title": "Instagram story series for launch or sale",
+  "title_fa": "ایده استوری",
+  "description": "Plan a sequence of five to seven Instagram stories that introduces, builds trust and leads to an action, using interactive stickers.",
+  "description_fa": "توالی پنج تا هفت استوری می‌چیند که معرفی، اعتمادسازی و اقدام نهایی را پوشش دهد و از قابلیت‌های تعاملی استفاده کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "social",
+    "marketing"
+  ],
+  "tags": [
+    "استوری",
+    "اینستاگرام",
+    "معرفی محصول",
+    "نظرسنجی",
+    "پرسش و پاسخ",
+    "فروش"
+  ],
+  "features": [
+    "توالی پنج تا هفت استوری با نقش مشخص",
+    "متن و تصویر هر اسلاید",
+    "استیکر تعاملی مناسب هر مرحله",
+    "زمان‌بندی انتشار در یک تا سه روز",
+    "قالب پاسخ به پیام‌های بعد از استوری"
+  ],
+  "example": "دو روز دیگر مجموعهٔ جدید روسری‌هایم عرضه می‌شود؛ یک توالی استوری برای معرفی و فروش بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

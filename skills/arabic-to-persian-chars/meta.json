@@ -1,0 +1,35 @@
+{
+  "id": "arabic-to-persian-chars",
+  "title": "Arabic to Persian letters unifier",
+  "title_fa": "یکدست‌سازی «ی» و «ک»",
+  "description": "Replace Arabic-form letters in Persian text with the standard Persian forms and report where each change happened and which words need review.",
+  "description_fa": "شکل عربی دو حرف «ی» و «ک» و چند نویسهٔ مشابه را در متن فارسی با شکل فارسی جایگزین می‌کند و جاهای نیازمند بررسی را اعلام می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "editing-fa",
+    "data"
+  ],
+  "tags": [
+    "ی و ک",
+    "نویسه",
+    "یکدست‌سازی",
+    "یونیکد",
+    "جستجو",
+    "ویرایش"
+  ],
+  "features": [
+    "جایگزینی ye و kaf عربی با فارسی",
+    "بررسی نویسه‌های مشابه مثل «ة» و «ۀ»",
+    "فهرست واژه‌های عربی که تغییر نباید بخورند",
+    "توضیح اثر روی جستجو و پایگاه‌داده"
+  ],
+  "example": "متنی که از وب کپی کردم ی و ک عربی دارد و جستجو در آن کار نمی‌کند؛ همه‌اش را فارسی کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

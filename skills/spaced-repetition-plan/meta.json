@@ -1,0 +1,36 @@
+{
+  "id": "spaced-repetition-plan",
+  "title": "Spaced repetition review schedule",
+  "title_fa": "برنامه مرور فاصله‌دار",
+  "description": "Build a calendar for reviewing study material at growing intervals, based on the exam date, the topics list and daily review time.",
+  "description_fa": "تقویمی برای مرور مطالب در فاصله‌های رو به افزایش می‌سازد، بر پایهٔ تاریخ امتحان، فهرست مباحث و وقتی که کاربر روزانه برای مرور دارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "study",
+    "planning"
+  ],
+  "tags": [
+    "مرور فاصله‌دار",
+    "حفظ بلندمدت",
+    "برنامه مرور",
+    "امتحان",
+    "فراموشی",
+    "تقویم مطالعه"
+  ],
+  "features": [
+    "فاصله‌های مرور: یک، سه، هفت، چهارده و سی‌ودو روز",
+    "تطبیق برنامه با تاریخ امتحان",
+    "سقف زمان مرور هر روز",
+    "قاعدهٔ دوباره‌شروع برای مطلب فراموش‌شده",
+    "جدول ساده برای تیک زدن"
+  ],
+  "example": "امتحان پایان‌ترم من چهل روز دیگر است و بیست فصل دارم؛ برنامهٔ مرور فاصله‌دار بساز، روزی نیم‌ساعت وقت مرور دارم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

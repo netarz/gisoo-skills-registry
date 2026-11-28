@@ -1,0 +1,34 @@
+{
+  "id": "time-blocking",
+  "title": "Time blocking for focused days",
+  "title_fa": "بلوک‌بندی زمان",
+  "description": "Arrange a working day into focused blocks for deep work, shallow tasks, meetings and breaks, with rules for protecting the blocks.",
+  "description_fa": "روز کاری را به بلوک‌های متمرکز برای کار عمیق، کارهای سبک، جلسه و استراحت تقسیم می‌کند و قاعده‌هایی برای حفظ آن بلوک‌ها می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "productivity",
+    "planning"
+  ],
+  "tags": [
+    "بلوک‌بندی",
+    "تقویم",
+    "کار عمیق",
+    "زمان‌بندی",
+    "استراحت"
+  ],
+  "features": [
+    "چینش بلوک‌ها بر اساس انرژی کاربر",
+    "بلوک ثابت برای ایمیل و پیام‌ها",
+    "قاعدهٔ جابه‌جایی وقتی برنامه به هم خورد",
+    "برگهٔ چاپی ساده برای روز"
+  ],
+  "example": "ساعت کارم ۹ تا ۵ است، دو جلسه دارم و سه کار تمرکزی؛ برایم بلوک‌بندی کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

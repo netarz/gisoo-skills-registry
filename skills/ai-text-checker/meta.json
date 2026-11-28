@@ -1,0 +1,34 @@
+{
+  "id": "ai-text-checker",
+  "title": "AI output review",
+  "title_fa": "ارزیابی خروجی هوش مصنوعی",
+  "description": "Review a text produced by an AI assistant for factual errors, invented sources, unsupported claims and awkward phrasing, and mark what to verify.",
+  "description_fa": "متن تولیدشده با دستیار هوشمند را از نظر خطای واقعی، منبع ساختگی، ادعای بی‌پشتوانه و زبان نامناسب بررسی می‌کند و موردهای نیازمند راستی‌آزمایی را نشان می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ai",
+    "editing-fa"
+  ],
+  "tags": [
+    "بررسی خروجی",
+    "راستی‌آزمایی",
+    "خطای هوش مصنوعی",
+    "منبع",
+    "ویرایش"
+  ],
+  "features": [
+    "فهرست ادعاهایی که باید راستی‌آزمایی شوند",
+    "تشخیص منبع، عدد و نقل‌قول مشکوک",
+    "علامت‌گذاری جمله‌های کلی و بی‌اطلاع",
+    "نسخهٔ اصلاح‌شده با موارد نامعتبر برداشته‌شده"
+  ],
+  "example": "این مقاله را با هوش مصنوعی نوشته‌ام و می‌خواهم قبل از انتشار ببینی چه ادعاهایی را باید دوباره چک کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "resume-english-translate",
+  "title": "Persian-to-English resume",
+  "title_fa": "رزومه انگلیسی حرفه‌ای از روی رزومه فارسی",
+  "description": "Rebuild a Persian resume as a natural English resume for international employers, adapting titles, education and dates instead of translating word by word.",
+  "description_fa": "رزومهٔ فارسی را برای کارفرمای خارجی به رزومهٔ انگلیسی طبیعی تبدیل می‌کند؛ عنوان‌ها، تحصیلات و تاریخ‌ها را تطبیق می‌دهد، نه ترجمهٔ کلمه‌به‌کلمه.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "career",
+    "language"
+  ],
+  "tags": [
+    "رزومه انگلیسی",
+    "ترجمه رزومه",
+    "مهاجرت کاری",
+    "درخواست خارج",
+    "تطبیق"
+  ],
+  "features": [
+    "عنوان‌های شغلی معادل در بازار انگلیسی",
+    "تبدیل تاریخ شمسی به میلادی",
+    "معادل‌یابی مدرک و دانشگاه",
+    "حذف اطلاعاتی که رزومهٔ خارجی لازم ندارد"
+  ],
+  "example": "رزومهٔ فارسی‌ام را دارم و می‌خواهم برای شرکت‌های اروپایی یک رزومهٔ انگلیسی تمیز داشته باشم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

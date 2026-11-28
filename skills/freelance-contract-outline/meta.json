@@ -1,0 +1,35 @@
+{
+  "id": "freelance-contract-outline",
+  "title": "Freelance project contract outline",
+  "title_fa": "ساختار قرارداد فریلنسری",
+  "description": "Outline the usual clauses of a freelance project contract in plain Persian for the user to adapt and review with a lawyer.",
+  "description_fa": "بندهای رایج قرارداد پروژه‌ای برای فریلنسر و کارفرما را به فارسی ساده می‌چیند تا کاربر آن را تنظیم کند و با وکیل بازبینی نماید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "legal",
+    "career"
+  ],
+  "tags": [
+    "قرارداد",
+    "فریلنسر",
+    "پروژه",
+    "کارفرما",
+    "پرداخت",
+    "تحویل کار"
+  ],
+  "features": [
+    "بندهای اصلی از شرح کار تا فسخ",
+    "نمونهٔ جمله برای هر بند قابل‌ویرایش",
+    "روش پرداخت مرحله‌ای و پیش‌پرداخت",
+    "بندهای مالکیت اثر و تعداد بازبینی"
+  ],
+  "example": "برای یک پروژهٔ طراحی لوگو برای مشتری، ساختار قرارداد ساده می‌خواهم تا خودم را از سوءتفاهم‌ها حفظ کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

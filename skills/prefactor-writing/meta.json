@@ -1,0 +1,34 @@
+{
+  "id": "prefactor-writing",
+  "title": "Proforma invoice with terms and validity",
+  "title_fa": "نگارش پیش‌فاکتور",
+  "description": "Write a proforma invoice with item lines, payment terms, delivery time and validity period so the buyer can decide and approve.",
+  "description_fa": "پیش‌فاکتور را با اقلام، شرایط پرداخت، زمان تحویل و مهلت اعتبار می‌نویسد تا خریدار بتواند تصمیم بگیرد و تأیید کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "office",
+    "sales"
+  ],
+  "tags": [
+    "پیش‌فاکتور",
+    "شرایط پرداخت",
+    "اعتبار پیشنهاد",
+    "تحویل",
+    "قیمت‌گذاری"
+  ],
+  "features": [
+    "جدول اقلام با مشخصات دقیق",
+    "شرایط پرداخت پیش‌پرداخت و باقی‌مانده",
+    "مهلت اعتبار قیمت و زمان تحویل",
+    "متن همراه برای ارسال در ایمیل یا پیام‌رسان"
+  ],
+  "example": "برای یک مشتری شرکتی که ۲۰ دستگاه چاپگر می‌خواهد پیش‌فاکتور بنویس؛ پرداخت ۵۰ درصد پیش و بقیه هنگام تحویل",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

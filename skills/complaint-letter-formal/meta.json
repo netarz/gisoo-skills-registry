@@ -1,0 +1,35 @@
+{
+  "id": "complaint-letter-formal",
+  "title": "Formal complaint letter to a company",
+  "title_fa": "شکایت‌نامه رسمی به شرکت",
+  "description": "Write a calm, formal complaint letter to a company or organization with facts, evidence, a clear request and a response deadline.",
+  "description_fa": "نامهٔ شکایت رسمی و آرام به شرکت یا سازمان می‌نویسد؛ با شرح واقعه، مستندات، خواستهٔ روشن و مهلت پاسخ.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "legal",
+    "writing"
+  ],
+  "tags": [
+    "شکایت",
+    "نامه رسمی",
+    "مستندات",
+    "پیگیری",
+    "مشتری",
+    "درخواست"
+  ],
+  "features": [
+    "ساختار رسمی با موضوع، شرح واقعه و درخواست",
+    "فهرست مستندات پیوست",
+    "لحن محترمانه ولی قاطع",
+    "مهلت پاسخ و گام بعدی در صورت بی‌پاسخی"
+  ],
+  "example": "دو هفته پیش یخچال خریدم و سه روز بعد خراب شد، فروشگاه جواب نمی‌دهد. یک شکایت‌نامهٔ رسمی برایم بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

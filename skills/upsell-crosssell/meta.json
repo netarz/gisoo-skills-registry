@@ -1,0 +1,35 @@
+{
+  "id": "upsell-crosssell",
+  "title": "Natural upsell and cross-sell suggestions",
+  "title_fa": "فروش مکمل",
+  "description": "Plan and phrase add-on and upgrade offers that fit the customer's stated need, with timing and a graceful way to accept a no.",
+  "description_fa": "پیشنهاد محصول مکمل یا ارتقا را متناسب با نیاز گفته‌شدهٔ مشتری می‌چیند و جمله‌هایی می‌دهد که فشار نیاورند و «نه» را محترمانه بپذیرند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "sales",
+    "ecommerce"
+  ],
+  "tags": [
+    "فروش مکمل",
+    "ارتقا",
+    "پیشنهاد جانبی",
+    "ارزش سبد",
+    "گفتگوی فروش",
+    "مشتری فعلی"
+  ],
+  "features": [
+    "فهرست مکمل‌های منطقی برای هر محصول اصلی",
+    "زمان‌بندی درست پیشنهاد در گفت‌وگو",
+    "سه جملهٔ آمادهٔ پیشنهاد بدون فشار",
+    "پاسخ به «نمی‌خواهم» بدون از دست دادن اعتماد"
+  ],
+  "example": "مشتری یک دوربین مداربسته می‌خرد؛ چه چیزهای مکمل و چطور بدون سمج‌شدن به او پیشنهاد بدهم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

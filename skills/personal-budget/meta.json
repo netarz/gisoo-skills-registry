@@ -1,0 +1,35 @@
+{
+  "id": "personal-budget",
+  "title": "Monthly personal budget",
+  "title_fa": "بودجه ماهانه شخصی",
+  "description": "Build a monthly personal budget from income and spending, split into needs, wants and saving, with a simple rule to adjust it.",
+  "description_fa": "از درآمد و هزینهٔ کاربر بودجهٔ ماهانه می‌سازد؛ با تفکیک نیازها، خواسته‌ها و پس‌انداز و قاعده‌ای ساده برای اصلاح آن.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "finance",
+    "lifestyle"
+  ],
+  "tags": [
+    "بودجه",
+    "درآمد",
+    "هزینه",
+    "پس‌انداز",
+    "مدیریت مالی",
+    "ماهانه"
+  ],
+  "features": [
+    "دسته‌بندی هزینه‌ها به نیاز، خواسته و پس‌انداز",
+    "محاسبهٔ سهم هر دسته از درآمد",
+    "بودجهٔ جدا برای هزینه‌های غیرماهانه",
+    "پیشنهاد کاهش در دسته‌هایی که بیش از حد است"
+  ],
+  "example": "حقوقم ماهی ۲۵ میلیون تومان است و آخر ماه چیزی نمی‌ماند. یک بودجهٔ ماهانه برایم بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

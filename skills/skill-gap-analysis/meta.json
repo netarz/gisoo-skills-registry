@@ -1,0 +1,34 @@
+{
+  "id": "skill-gap-analysis",
+  "title": "Skill gap analysis",
+  "title_fa": "تحلیل شکاف مهارت برای نقش هدف",
+  "description": "Compare the skills a target role requires with what the user already has, rank the gaps by impact and effort, and suggest a short learning order.",
+  "description_fa": "مهارت‌های لازم برای نقش هدف را با داشته‌های شما مقایسه می‌کند، شکاف‌ها را بر اساس اثر و زحمت اولویت می‌دهد و ترتیب یادگیری پیشنهاد می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "career",
+    "growth"
+  ],
+  "tags": [
+    "شکاف مهارت",
+    "مسیر شغلی",
+    "یادگیری",
+    "اولویت‌بندی",
+    "توسعه فردی"
+  ],
+  "features": [
+    "جدول مهارت لازم، سطح فعلی و سطح مطلوب",
+    "اولویت‌بندی با معیار اثر و زحمت",
+    "شواهدی که هر مهارت را نشان می‌دهد",
+    "ترتیب یادگیری با خروجی عملی"
+  ],
+  "example": "می‌خواهم مدیر محصول شوم و الان کارشناس پشتیبانی‌ام؛ ببین کدام مهارت‌ها را کم دارم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

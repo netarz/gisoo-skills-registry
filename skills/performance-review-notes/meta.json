@@ -1,0 +1,33 @@
+{
+  "id": "performance-review-notes",
+  "title": "Performance review notes",
+  "title_fa": "یادداشت ارزیابی عملکرد",
+  "description": "Turn a manager's observations into a documented, balanced performance review with evidence, strengths, growth areas and next-period goals.",
+  "description_fa": "مشاهده‌های مدیر را به یادداشت ارزیابی مستند و متوازن تبدیل می‌کند؛ با شواهد، نقاط قوت، موارد قابل‌رشد و اهداف دورهٔ بعد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "hr"
+  ],
+  "tags": [
+    "ارزیابی عملکرد",
+    "بازخورد",
+    "کارمند",
+    "اهداف",
+    "مدیر"
+  ],
+  "features": [
+    "ساختار قوت، رشد و هدف بعدی",
+    "هر قضاوت با شاهد مشخص همراه می‌شود",
+    "حذف واژه‌های کلی و برچسب شخصیتی",
+    "پیشنهاد اهداف قابل‌اندازه‌گیری برای دورهٔ بعد"
+  ],
+  "example": "یادداشت‌هایم دربارهٔ کار سارا در شش ماه گذشته را به یک ارزیابی عملکرد منظم تبدیل کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

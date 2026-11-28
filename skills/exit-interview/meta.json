@@ -1,0 +1,33 @@
+{
+  "id": "exit-interview",
+  "title": "Exit interview guide",
+  "title_fa": "مصاحبه خروج و تحلیل پاسخ‌ها",
+  "description": "Prepare an exit interview with ordered questions, a way to record answers and a method to find repeated reasons for people leaving.",
+  "description_fa": "مصاحبهٔ خروج را با پرسش‌های مرتب آماده می‌کند و روشی برای ثبت پاسخ‌ها و پیدا کردن دلایل تکراری ترک کار می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "hr"
+  ],
+  "tags": [
+    "مصاحبه خروج",
+    "ترک کار",
+    "ماندگاری کارکنان",
+    "بازخورد",
+    "تحلیل"
+  ],
+  "features": [
+    "پرسش‌های مرتب از انگیزهٔ رفتن تا پیشنهاد بهبود",
+    "نکته‌های برگزاری مصاحبه در فضای امن",
+    "الگوی ثبت پاسخ‌ها",
+    "روش دسته‌بندی دلایل در چند مصاحبه"
+  ],
+  "example": "یکی از کارمندان باتجربه‌ام استعفا داده، می‌خواهم یک مصاحبهٔ خروج درست با او داشته باشم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

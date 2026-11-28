@@ -1,0 +1,36 @@
+{
+  "id": "feynman-explain",
+  "title": "Feynman method for learning a concept",
+  "title_fa": "روش فاینمن",
+  "description": "Help the user learn a concept by explaining it simply, spotting where the explanation breaks down and sending them back to the exact gap.",
+  "description_fa": "به کاربر کمک می‌کند مفهومی را با زبان ساده توضیح بدهد، جاهایی را که توضیحش می‌لنگد پیدا کند و دقیقاً همان نقطه را دوباره یاد بگیرد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "study",
+    "education"
+  ],
+  "tags": [
+    "روش فاینمن",
+    "توضیح ساده",
+    "یادگیری عمیق",
+    "مفهوم",
+    "درک مطلب",
+    "مطالعه"
+  ],
+  "features": [
+    "توضیح مفهوم با زبان یک کودک دوازده‌ساله",
+    "شناسایی نقطه‌های مبهم و خالی",
+    "ساخت مثال یا تشبیه روزمره",
+    "پرسش‌های پیگیر برای سنجش درک",
+    "برگرداندن کاربر به همان بخش از منبع"
+  ],
+  "example": "مفهوم نرخ بهره مرکب را نمی‌فهمم؛ به روش فاینمن با هم کار کنیم و ببینیم دقیقاً کجایش را نفهمیده‌ام",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

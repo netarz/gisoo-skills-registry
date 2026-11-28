@@ -1,0 +1,36 @@
+{
+  "id": "product-faq",
+  "title": "Product FAQ",
+  "title_fa": "پرسش‌های متداول محصول",
+  "description": "Predict the questions buyers ask before purchase and answer them briefly and accurately on the product page.",
+  "description_fa": "پرسش‌هایی را که مشتری پیش از خرید می‌پرسد پیش‌بینی می‌کند و پاسخ کوتاه و دقیق آن‌ها را برای صفحهٔ محصول می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ecommerce",
+    "support"
+  ],
+  "tags": [
+    "پرسش متداول",
+    "صفحهٔ محصول",
+    "مشتری",
+    "پاسخ آماده",
+    "اعتماد",
+    "تصمیم خرید"
+  ],
+  "features": [
+    "فهرست پرسش‌ها بر اساس مانع‌های خرید",
+    "پاسخ‌های کوتاه با عدد و شرط مشخص",
+    "گروه‌بندی برای خواندن سریع",
+    "نشانه‌گذاری پاسخ‌هایی که باید تأیید شوند",
+    "قالب آمادهٔ درج در سایت"
+  ],
+  "example": "برای دستگاه تصفیه آب خانگی‌ام پرسش‌های متداول صفحهٔ محصول را بنویس، نصب و فیلتر بیشترین سؤال است",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

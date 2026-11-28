@@ -1,0 +1,34 @@
+{
+  "id": "salary-negotiation",
+  "title": "Salary negotiation preparation",
+  "title_fa": "آماده‌سازی مذاکرهٔ حقوق",
+  "description": "Prepare arguments, a target range and exact phrases for a salary or raise negotiation, including answers to common pushback.",
+  "description_fa": "استدلال‌ها، بازهٔ هدف و جمله‌های دقیق مذاکرهٔ حقوق یا افزایش حقوق را آماده می‌کند، همراه پاسخ به مخالفت‌های رایج.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "career",
+    "finance"
+  ],
+  "tags": [
+    "مذاکره حقوق",
+    "افزایش حقوق",
+    "پیشنهاد کاری",
+    "ارزش‌گذاری",
+    "گفتگو"
+  ],
+  "features": [
+    "بازهٔ هدف با سه سطح: حداقل، هدف و بالا",
+    "استدلال‌های مبتنی بر دستاورد و بازار",
+    "جمله‌های آمادهٔ آغاز و پاسخ به مخالفت",
+    "گزینه‌های غیرنقدی مثل ساعت و آموزش"
+  ],
+  "example": "شرکت به من پیشنهاد کار داده و عددش کمتر از انتظارم است، می‌خواهم درست مذاکره کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

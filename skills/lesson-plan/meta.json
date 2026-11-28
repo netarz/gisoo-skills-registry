@@ -1,0 +1,33 @@
+{
+  "id": "lesson-plan",
+  "title": "Lesson plan builder",
+  "title_fa": "طرح درس با هدف، فعالیت و ارزشیابی",
+  "description": "Write a lesson plan with measurable objectives, a timed sequence of activities, materials and a quick check of learning, for a stated class level.",
+  "description_fa": "طرح درس را با هدف‌های قابل‌سنجش، توالی زمان‌بندی‌شدهٔ فعالیت‌ها، وسایل لازم و ارزشیابی کوتاه برای پایهٔ مشخص می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "طرح درس",
+    "معلم",
+    "کلاس",
+    "هدف رفتاری",
+    "ارزشیابی"
+  ],
+  "features": [
+    "هدف‌های قابل‌سنجش با فعل رفتاری",
+    "زمان‌بندی دقیق فعالیت‌ها",
+    "فعالیت‌های متنوع برای دانش‌آموزان با سرعت متفاوت",
+    "پرسش‌های ارزشیابی پایانی"
+  ],
+  "example": "برای کلاس پنجم دبستان، درس کسرها، یک جلسهٔ پنجاه‌دقیقه‌ای طرح درس بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

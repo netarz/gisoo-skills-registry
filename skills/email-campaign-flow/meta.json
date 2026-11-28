@@ -1,0 +1,36 @@
+{
+  "id": "email-campaign-flow",
+  "title": "Welcome and follow-up email flow",
+  "title_fa": "مسیر ایمیل خوش‌آمد و پیگیری",
+  "description": "Design an automated email sequence for new subscribers or leads, with the goal, timing, subject lines, one idea per email and exit rules.",
+  "description_fa": "زنجیرهٔ خودکار ایمیل برای مشترک یا سرنخ تازه را طراحی می‌کند: هدف، فاصلهٔ زمانی، موضوع هر ایمیل، یک پیام برای هر نامه و قاعدهٔ خروج.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "marketing",
+    "writing"
+  ],
+  "tags": [
+    "ایمیل مارکتینگ",
+    "ایمیل خوش‌آمد",
+    "خبرنامه",
+    "اتوماسیون",
+    "موضوع ایمیل",
+    "پیگیری"
+  ],
+  "features": [
+    "زنجیرهٔ پنج‌ایمیلی با فاصله‌های زمانی",
+    "دو موضوع آزمایشی برای هر نامه",
+    "یک فراخوان واحد در هر ایمیل",
+    "قاعدهٔ توقف پس از خرید یا پاسخ",
+    "لینک لغو عضویت و رضایت مخاطب"
+  ],
+  "example": "کسانی که فایل رایگان راهنمای خرید لپ‌تاپ را از سایت ما می‌گیرند چند ایمیل بعدی را بگیرند. مسیرش را طراحی کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

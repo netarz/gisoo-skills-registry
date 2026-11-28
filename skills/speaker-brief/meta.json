@@ -1,0 +1,35 @@
+{
+  "id": "speaker-brief",
+  "title": "Speaker briefing sheet",
+  "title_fa": "بریف سخنران",
+  "description": "Prepare a briefing sheet for a speaker covering the audience, topic, time slot, logistics and what the organizers need from them.",
+  "description_fa": "برگهٔ هماهنگی سخنران را می‌سازد؛ مخاطب، موضوع، زمان، هماهنگی‌های فنی و آنچه برگزارکننده از او می‌خواهد را روشن می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "events",
+    "office"
+  ],
+  "tags": [
+    "سخنران",
+    "بریف",
+    "هماهنگی",
+    "همایش",
+    "ارائه",
+    "اطلاعات فنی"
+  ],
+  "features": [
+    "معرفی مخاطب و هدف نشست",
+    "زمان دقیق و قواعد پرسش و پاسخ",
+    "نیازهای فنی و فایل‌های لازم",
+    "فهرست آنچه باید تا موعد برسد"
+  ],
+  "example": "برای سخنران مهمان همایش مدیریت منابع انسانی یک بریف کامل بنویس تا بداند چه چیزی ارائه کند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

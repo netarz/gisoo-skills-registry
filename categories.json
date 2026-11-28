@@ -1,0 +1,52 @@
+{
+  "groups": [
+    { "id": "work", "title_fa": "کار و کسب‌وکار", "title": "Work and business" },
+    { "id": "learn", "title_fa": "شغل و یادگیری", "title": "Career and learning" },
+    { "id": "tech", "title_fa": "فناوری و داده", "title": "Technology and data" },
+    { "id": "create", "title_fa": "نوشتن و خلاقیت", "title": "Writing and creativity" },
+    { "id": "life", "title_fa": "زندگی روزمره", "title": "Everyday life" }
+  ],
+  "categories": [
+    { "id": "business", "group": "work", "icon": "briefcase", "title_fa": "کسب‌وکار", "title": "Business", "description_fa": "گزارش، تحلیل، جلسه و مدیریت کار روزمرهٔ کسب‌وکار" },
+    { "id": "marketing", "group": "work", "icon": "megaphone", "title_fa": "بازاریابی", "title": "Marketing", "description_fa": "استراتژی، کمپین، پیام برند و تحلیل بازار" },
+    { "id": "sales", "group": "work", "icon": "handshake", "title_fa": "فروش", "title": "Sales", "description_fa": "پیشنهاد فروش، مذاکره، پیگیری مشتری و قیف فروش" },
+    { "id": "seo", "group": "work", "icon": "search", "title_fa": "سئو و محتوای وب", "title": "SEO and web content", "description_fa": "کلیدواژه، مقالهٔ بهینه، متای صفحه و ساختار سایت" },
+    { "id": "social", "group": "work", "icon": "share-2", "title_fa": "شبکه‌های اجتماعی", "title": "Social media", "description_fa": "اینستاگرام، تلگرام، ایتا، لینکدین و تولید محتوای کوتاه" },
+    { "id": "ecommerce", "group": "work", "icon": "shopping-cart", "title_fa": "فروشگاه اینترنتی", "title": "E-commerce", "description_fa": "توضیح محصول، آگهی، فهرست‌نویسی و مدیریت فروشگاه آنلاین" },
+    { "id": "support", "group": "work", "icon": "headset", "title_fa": "پشتیبانی مشتری", "title": "Customer support", "description_fa": "پاسخ به مشتری، رسیدگی به شکایت و پایگاه دانش" },
+    { "id": "hr", "group": "work", "icon": "users", "title_fa": "منابع انسانی و مدیریت", "title": "HR and management", "description_fa": "استخدام، ارزیابی عملکرد، جلسهٔ یک‌به‌یک و رهبری تیم" },
+    { "id": "finance", "group": "work", "icon": "wallet", "title_fa": "مالی و حسابداری", "title": "Finance and accounting", "description_fa": "بودجه، گزارش مالی و برنامهٔ مالی؛ بدون ادعای مشاورهٔ تخصصی" },
+    { "id": "legal", "group": "work", "icon": "scale", "title_fa": "قرارداد و امور حقوقی", "title": "Contracts and legal prep", "description_fa": "آماده‌سازی و مرور اسناد؛ مشاورهٔ حقوقی نیست" },
+    { "id": "product", "group": "work", "icon": "package-open", "title_fa": "محصول و استارتاپ", "title": "Product and startup", "description_fa": "ایدهٔ محصول، نیازسنجی، نقشهٔ راه و ارائه به سرمایه‌گذار" },
+
+    { "id": "career", "group": "learn", "icon": "graduation-cap", "title_fa": "شغل و استخدام", "title": "Career", "description_fa": "رزومه، مصاحبه، مسیر شغلی و کار فریلنسری" },
+    { "id": "education", "group": "learn", "icon": "book-open", "title_fa": "آموزش", "title": "Education", "description_fa": "طرح درس، تدریس، توضیح مفاهیم و ساخت آزمون" },
+    { "id": "study", "group": "learn", "icon": "notebook-pen", "title_fa": "درس و امتحان", "title": "Study and exams", "description_fa": "برنامهٔ مطالعه، خلاصه‌برداری، کنکور و آمادگی امتحان" },
+    { "id": "research", "group": "learn", "icon": "microscope", "title_fa": "پژوهش و دانشگاه", "title": "Research and academia", "description_fa": "مرور منابع، پروپوزال، مقاله و پایان‌نامه" },
+    { "id": "language", "group": "learn", "icon": "languages", "title_fa": "زبان و ترجمه", "title": "Language and translation", "description_fa": "ترجمه، یادگیری زبان، مکالمه و آمادگی آزمون‌های زبان" },
+
+    { "id": "programming", "group": "tech", "icon": "code", "title_fa": "برنامه‌نویسی", "title": "Programming", "description_fa": "توضیح، مرور و بهبود کد، طراحی و مستندسازی" },
+    { "id": "web", "group": "tech", "icon": "globe", "title_fa": "وب و وردپرس", "title": "Web and WordPress", "description_fa": "طراحی سایت، وردپرس، لاراول و ساخت صفحه" },
+    { "id": "data", "group": "tech", "icon": "bar-chart-3", "title_fa": "داده و تحلیل", "title": "Data and analysis", "description_fa": "تحلیل داده، پرسش‌های SQL، نمودار و گزارش" },
+    { "id": "office", "group": "tech", "icon": "file-spreadsheet", "title_fa": "اکسل و آفیس", "title": "Office and spreadsheets", "description_fa": "اکسل، گوگل‌شیت، ورد و پاورپوینت" },
+    { "id": "ai", "group": "tech", "icon": "bot", "title_fa": "هوش مصنوعی و پرامپت", "title": "AI and prompting", "description_fa": "پرامپت‌نویسی، کار با مدل‌ها و ساخت دستیار" },
+    { "id": "security", "group": "tech", "icon": "shield-check", "title_fa": "امنیت و حریم خصوصی", "title": "Security and privacy", "description_fa": "مراقبت از حساب‌ها، آگاهی امنیتی و حریم خصوصی" },
+
+    { "id": "writing", "group": "create", "icon": "pen-line", "title_fa": "نوشتن", "title": "Writing", "description_fa": "نامه، مقاله، خلاصه و بازنویسی متن" },
+    { "id": "editing-fa", "group": "create", "icon": "spell-check", "title_fa": "ویرایش فارسی", "title": "Persian editing", "description_fa": "آیین نگارش، نیم‌فاصله، لحن و یکدستی متن فارسی" },
+    { "id": "creative", "group": "create", "icon": "feather", "title_fa": "داستان و شعر", "title": "Fiction and poetry", "description_fa": "داستان، شخصیت‌پردازی، فیلمنامه و شعر" },
+    { "id": "culture", "group": "create", "icon": "landmark", "title_fa": "فرهنگ و ادب ایران", "title": "Iranian culture and literature", "description_fa": "ادبیات فارسی، ضرب‌المثل، تاریخ و فرهنگ" },
+    { "id": "design", "group": "create", "icon": "palette", "title_fa": "طراحی و برند", "title": "Design and branding", "description_fa": "هویت برند، رابط کاربری، پوستر و نقد طراحی" },
+    { "id": "media", "group": "create", "icon": "clapperboard", "title_fa": "ویدیو و صدا", "title": "Video and audio", "description_fa": "سناریو، پادکست، زیرنویس و تدوین" },
+
+    { "id": "productivity", "group": "life", "icon": "zap", "title_fa": "بهره‌وری", "title": "Productivity", "description_fa": "مدیریت زمان، تمرکز، یادداشت‌برداری و عادت‌ها" },
+    { "id": "planning", "group": "life", "icon": "calendar-check", "title_fa": "برنامه‌ریزی", "title": "Planning", "description_fa": "برنامهٔ هفتگی، هدف‌گذاری، سفر و پروژه" },
+    { "id": "health", "group": "life", "icon": "heart-pulse", "title_fa": "سلامت و تندرستی", "title": "Health and wellbeing", "description_fa": "عادت‌های سالم و برنامه؛ جایگزین پزشک نیست" },
+    { "id": "lifestyle", "group": "life", "icon": "sofa", "title_fa": "سبک زندگی", "title": "Lifestyle", "description_fa": "آشپزی، سفر، خانه و خرید هوشمند" },
+    { "id": "family", "group": "life", "icon": "baby", "title_fa": "خانواده و فرزندپروری", "title": "Family and parenting", "description_fa": "بازی و آموزش کودک، گفت‌وگو در خانواده" },
+    { "id": "growth", "group": "life", "icon": "sprout", "title_fa": "رشد فردی", "title": "Personal growth", "description_fa": "هدف، انگیزه، مهارت‌های ارتباطی و تصمیم‌گیری" },
+    { "id": "events", "group": "life", "icon": "party-popper", "title_fa": "مراسم و سخنرانی", "title": "Events and speaking", "description_fa": "سخنرانی، تبریک، مراسم و ارائهٔ شفاهی" },
+    { "id": "daily-life", "group": "life", "icon": "house", "title_fa": "کارهای روزمره", "title": "Daily life", "description_fa": "نامه به ادارات، شکایت، خرید و پیگیری کارهای شخصی" },
+    { "id": "checklist", "group": "life", "icon": "list-checks", "title_fa": "چک‌لیست", "title": "Checklists", "description_fa": "فهرست‌های بررسی آمادهٔ استفاده برای کارهای تکرارشونده" }
+  ]
+}

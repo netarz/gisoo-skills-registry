@@ -1,0 +1,34 @@
+{
+  "id": "wordpress-speed-tips",
+  "title": "WordPress speed improvement plan",
+  "title_fa": "سرعت‌دهی وردپرس",
+  "description": "Build a prioritized action list to speed up a WordPress site, starting from measurement and moving through images, caching, plugins and hosting.",
+  "description_fa": "فهرست اولویت‌دار اقدام‌های سرعت‌دهی وردپرس را می‌سازد؛ از اندازه‌گیری شروع می‌کند و به تصویرها، کش، افزونه‌ها و میزبانی می‌رسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "web"
+  ],
+  "tags": [
+    "سرعت",
+    "وردپرس",
+    "کش",
+    "تصویر",
+    "بهینه‌سازی",
+    "میزبانی"
+  ],
+  "features": [
+    "اندازه‌گیری پیش از هر تغییر",
+    "مرتب‌سازی اقدام‌ها بر پایهٔ اثر و ریسک",
+    "بهینه‌سازی تصویر و فونت",
+    "بررسی افزونه‌های سنگین و میزبانی"
+  ],
+  "example": "سایت وردپرسی‌ام در موبایل خیلی کند باز می‌شود؛ بگو از کجا شروع کنم و چه چیزهایی را عوض کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

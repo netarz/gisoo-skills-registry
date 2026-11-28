@@ -1,0 +1,34 @@
+{
+  "id": "persian-punctuation",
+  "title": "Persian punctuation correction",
+  "title_fa": "نشانه‌گذاری فارسی",
+  "description": "Correct commas, semicolons, colons, quotation marks and spacing around punctuation in Persian text according to common Persian orthography.",
+  "description_fa": "ویرگول، نقطه‌ویرگول، دونقطه و گیومه و فاصله‌های اطراف آن‌ها را در متن فارسی طبق شیوهٔ رایج نگارش اصلاح می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "editing-fa"
+  ],
+  "tags": [
+    "نشانه‌گذاری",
+    "ویرگول",
+    "گیومه",
+    "نقطه‌ویرگول",
+    "آیین نگارش",
+    "ویرایش"
+  ],
+  "features": [
+    "جایگزینی ویرگول و نقطه‌ویرگول لاتین با فارسی",
+    "درست کردن گیومه و پرانتز",
+    "تنظیم فاصله پیش و پس از نشانه",
+    "توضیح دلیل هر اصلاح مهم"
+  ],
+  "example": "این پاراگراف نشانه‌گذاری ندارد و ویرگول‌هایش انگلیسی است؛ درستش کن: او گفت \"میام\" و رفت, ولی برنگشت",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

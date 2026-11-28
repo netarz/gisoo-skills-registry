@@ -1,0 +1,35 @@
+{
+  "id": "birthday-party-plan",
+  "title": "Birthday party plan",
+  "title_fa": "برنامه جشن تولد",
+  "description": "Plan a birthday party with a theme idea, a timed schedule, activities suited to the age group and a simple shopping and task list.",
+  "description_fa": "برای جشن تولد ایده، زمان‌بندی، بازی و فعالیت متناسب با سن مهمان‌ها و فهرست خرید و کارها را برنامه‌ریزی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "events",
+    "family"
+  ],
+  "tags": [
+    "جشن تولد",
+    "برنامهٔ جشن",
+    "بازی گروهی",
+    "کیک",
+    "پذیرایی",
+    "تم تولد"
+  ],
+  "features": [
+    "تم و ایدهٔ تزیین بر پایهٔ علاقهٔ صاحب جشن",
+    "زمان‌بندی دقیقهٔ‌به‌دقیقه",
+    "بازی و فعالیت متناسب با سن",
+    "فهرست خرید و تقسیم کار"
+  ],
+  "example": "برای تولد هفت‌سالگی پسرم که عاشق فضاست، برنامهٔ دوساعتهٔ جشن در خانه با ده بچه بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

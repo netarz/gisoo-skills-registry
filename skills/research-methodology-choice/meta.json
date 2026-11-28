@@ -1,0 +1,35 @@
+{
+  "id": "research-methodology-choice",
+  "title": "Research methodology choice",
+  "title_fa": "انتخاب روش پژوهش",
+  "description": "Match a research question to a quantitative, qualitative or mixed design and explain the choice, data sources and limits.",
+  "description_fa": "سؤال پژوهش را بررسی می‌کند و کمی، کیفی یا ترکیبی بودن طرح را با دلیل پیشنهاد می‌دهد؛ ابزار گردآوری داده و محدودیت‌ها را هم می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "research",
+    "education"
+  ],
+  "tags": [
+    "روش‌شناسی",
+    "پژوهش کمی",
+    "پژوهش کیفی",
+    "روش ترکیبی",
+    "سؤال پژوهش",
+    "پایان‌نامه"
+  ],
+  "features": [
+    "تشخیص نوع سؤال پژوهش و طرح مناسب آن",
+    "مقایسهٔ سه طرح کمی، کیفی و ترکیبی برای موضوع شما",
+    "پیشنهاد ابزار گردآوری داده",
+    "فهرست محدودیت‌ها و تهدیدهای اعتبار"
+  ],
+  "example": "موضوع پایان‌نامه‌ام تأثیر شبکه‌های اجتماعی بر اضطراب دانشجویان است. کمی کار کنم یا کیفی؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "review-reply",
+  "title": "Customer review reply",
+  "title_fa": "پاسخ به نظر خریداران",
+  "description": "Reply to positive, mixed and negative customer reviews in a way that is polite, specific and useful to future readers.",
+  "description_fa": "به نظر مثبت، دوپهلو و منفی خریداران پاسخ مؤدبانه و مشخص می‌دهد، طوری که برای کسانی که بعداً نظرها را می‌خوانند هم مفید باشد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ecommerce",
+    "support"
+  ],
+  "tags": [
+    "نظر مشتری",
+    "پاسخ به نظر",
+    "امتیاز",
+    "اعتبار فروشگاه",
+    "نقد",
+    "بازخورد"
+  ],
+  "features": [
+    "پاسخ ویژهٔ هر نظر نه متن کلیشه‌ای",
+    "الگوی پاسخ به نقد تند بدون دفاع",
+    "پیشنهاد حل مسئله در پاسخ عمومی",
+    "انتقال گفت‌وگو به پیام خصوصی",
+    "جلوگیری از افشای اطلاعات مشتری"
+  ],
+  "example": "این سه نظر مشتری را برایم بخوان و پاسخ مناسب هرکدام را بنویس؛ یکی از آن‌ها از تأخیر ارسال شکایت دارد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

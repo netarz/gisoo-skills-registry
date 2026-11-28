@@ -1,0 +1,35 @@
+{
+  "id": "wedding-guest-list",
+  "title": "Guest list and seating",
+  "title_fa": "فهرست مهمانان",
+  "description": "Organize a guest list for a wedding or large gathering, with categories, headcount limits, invitation tracking and a simple seating approach.",
+  "description_fa": "فهرست مهمانان عروسی یا مراسم بزرگ را با دسته‌بندی، سقف تعداد، پیگیری دعوت و روش ساده‌ی چیدمان میزها مرتب می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "events",
+    "planning"
+  ],
+  "tags": [
+    "فهرست مهمانان",
+    "عروسی",
+    "چیدمان میز",
+    "دعوت",
+    "ظرفیت",
+    "پیگیری پاسخ"
+  ],
+  "features": [
+    "دسته‌بندی مهمان‌ها بر پایهٔ نزدیکی",
+    "حدود ظرفیت و فهرست انتظار",
+    "جدول پیگیری دعوت و پاسخ",
+    "چیدمان میزها با رعایت روابط و نیازها"
+  ],
+  "example": "ظرفیت سالن عروسی ۲۰۰ نفر است ولی فهرست دو خانواده ۲۸۰ نفر شده؛ کمکم کن فهرست را مرتب و کم کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

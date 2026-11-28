@@ -1,0 +1,34 @@
+{
+  "id": "ai-task-picker",
+  "title": "Which tasks to give AI",
+  "title_fa": "کدام کار را به هوش مصنوعی بسپاریم",
+  "description": "Score the tasks of a role or team on suitability for AI assistance, risk and effort, and pick a short list to try first with a review method.",
+  "description_fa": "کارهای یک نقش یا تیم را از نظر مناسب بودن برای کمک هوش مصنوعی، ریسک و تلاش امتیاز می‌دهد و چند کار برای آزمایش اول با روش بازبینی پیشنهاد می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ai",
+    "productivity"
+  ],
+  "tags": [
+    "انتخاب کار",
+    "خودکارسازی",
+    "ریسک",
+    "اولویت‌بندی",
+    "هوش مصنوعی"
+  ],
+  "features": [
+    "جدول امتیازدهی کارها با سه معیار",
+    "شناسایی کارهای ممنوع یا پرریسک",
+    "سه کار آزمایشی با معیار موفقیت",
+    "روش بازبینی انسانی برای هر کار"
+  ],
+  "example": "من مدیر دفتر یک شرکت بازرگانی هستم و می‌خواهم بدانم کدام کارهای روزانه‌ام را می‌شود با هوش مصنوعی سریع‌تر کرد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

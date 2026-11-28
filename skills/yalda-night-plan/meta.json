@@ -1,0 +1,34 @@
+{
+  "id": "yalda-night-plan",
+  "title": "Yalda night evening plan",
+  "title_fa": "برنامه شب یلدا",
+  "description": "Plan a Yalda night gathering with a timeline, simple traditional treats, activities such as Hafez fal and a shopping list for the host.",
+  "description_fa": "برنامهٔ دورهمی شب یلدا را با ساعت‌بندی، پذیرایی سنتی ساده، بازی‌ها و فال حافظ و فهرست خرید برای میزبان می‌چیند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "lifestyle",
+    "events"
+  ],
+  "tags": [
+    "شب یلدا",
+    "پذیرایی",
+    "فال حافظ",
+    "انار",
+    "دورهمی"
+  ],
+  "features": [
+    "ساعت‌بندی از ورود مهمان تا شام",
+    "پذیرایی ساده با انار، هندوانه و آجیل",
+    "بازی‌ها و برنامه برای همهٔ سنین",
+    "فهرست خرید و کارهای روز قبل"
+  ],
+  "example": "شب یلدا بیست نفر مهمان داریم، می‌خواهم برنامه‌ای خوب و ساده برای پذیرایی و سرگرمی بچینم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

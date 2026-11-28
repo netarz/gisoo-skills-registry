@@ -1,0 +1,34 @@
+{
+  "id": "home-decor-ideas",
+  "title": "Room layout and colour ideas",
+  "title_fa": "ایدهٔ چیدمان و رنگ اتاق",
+  "description": "Propose practical layout and colour options for a room from its size, light and budget, with a simple order of changes the user can do themselves.",
+  "description_fa": "بر اساس اندازه، نور و بودجهٔ اتاق، چند گزینهٔ عملی چیدمان و رنگ پیشنهاد می‌دهد و ترتیب تغییرها را برای اجرای خودتان می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "lifestyle",
+    "design"
+  ],
+  "tags": [
+    "دکوراسیون",
+    "چیدمان",
+    "رنگ اتاق",
+    "نورپردازی",
+    "خانهٔ کوچک"
+  ],
+  "features": [
+    "دو یا سه چیدمان بر پایهٔ ابعاد اتاق",
+    "پالت رنگ با قاعدهٔ شصت، سی و ده",
+    "راه‌حل برای اتاق کم‌نور یا کوچک",
+    "ترتیب تغییرها از کم‌هزینه به پرهزینه"
+  ],
+  "example": "اتاق نشیمنم سه در چهار متر است و نور کمی دارد؛ چطور بچینم و چه رنگی بزنم که بزرگ‌تر به نظر بیاید؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

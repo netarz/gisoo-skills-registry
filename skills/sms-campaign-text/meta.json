@@ -1,0 +1,36 @@
+{
+  "id": "sms-campaign-text",
+  "title": "Promotional SMS text",
+  "title_fa": "پیامک تبلیغاتی کوتاه و محترمانه",
+  "description": "Write short promotional SMS texts that fit one message part, carry one clear offer and call to action, and respect opt-out and sending hours.",
+  "description_fa": "پیامک تبلیغاتی کوتاه می‌نویسد که در یک بخش پیامک جا شود، یک پیشنهاد و یک دعوت به اقدام روشن داشته باشد و زمان ارسال و لغو را رعایت کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "marketing",
+    "writing"
+  ],
+  "tags": [
+    "پیامک تبلیغاتی",
+    "پیامک انبوه",
+    "دعوت به اقدام",
+    "لغو دریافت",
+    "یک‌پارت",
+    "مشتری"
+  ],
+  "features": [
+    "سه نسخه با لحن‌های مختلف",
+    "شمارش نویسه برای فارسی",
+    "یک پیشنهاد و یک فراخوان",
+    "گزینهٔ لغو دریافت",
+    "زمان‌بندی مناسب ارسال"
+  ],
+  "example": "فروشگاه پوشاک ما برای مشتریان قدیمی حراج آخر هفته دارد. چند متن پیامک کوتاه و مؤدبانه می‌خواهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

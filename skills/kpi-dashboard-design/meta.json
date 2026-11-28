@@ -1,0 +1,35 @@
+{
+  "id": "kpi-dashboard-design",
+  "title": "KPI dashboard layout design",
+  "title_fa": "طراحی داشبورد",
+  "description": "Design the layout of a KPI dashboard from the decisions it must support, choosing a few metrics, their grouping, comparisons and alert thresholds.",
+  "description_fa": "چینش داشبورد شاخص‌ها را از تصمیم‌هایی که باید پشتیبانی کند طراحی می‌کند؛ انتخاب چند شاخص، گروه‌بندی، مقایسه و آستانهٔ هشدار.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "data",
+    "business"
+  ],
+  "tags": [
+    "داشبورد",
+    "شاخص",
+    "کی‌پی‌آی",
+    "گزارش مدیریتی",
+    "چینش",
+    "هشدار"
+  ],
+  "features": [
+    "شاخص‌ها بر پایهٔ تصمیم‌های مدیر",
+    "سه لایه از خلاصه تا جزئیات",
+    "مقایسه با هدف و دورهٔ قبل",
+    "آستانهٔ هشدار و تعریف دقیق هر شاخص"
+  ],
+  "example": "می‌خواهم برای فروشگاه اینترنتی‌ام یک داشبورد هفتگی بسازم که وضعیت فروش، سفارش و بازگشت را یک‌جا نشان دهد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

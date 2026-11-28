@@ -1,0 +1,35 @@
+{
+  "id": "networking-event-plan",
+  "title": "Networking event planner",
+  "title_fa": "برنامه رویداد شبکه‌سازی",
+  "description": "Design a networking event where attendees actually meet useful people, with a structure, icebreakers, timing and follow-up plan.",
+  "description_fa": "رویداد آشنایی و شبکه‌سازی را طوری طراحی می‌کند که شرکت‌کنندگان واقعاً با آدم‌های مفید آشنا شوند؛ با ساختار، فعالیت یخ‌شکنی، زمان‌بندی و پیگیری.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "events",
+    "business"
+  ],
+  "tags": [
+    "شبکه‌سازی",
+    "رویداد آشنایی",
+    "یخ‌شکنی",
+    "دورهمی کاری",
+    "ارتباطات",
+    "پیگیری"
+  ],
+  "features": [
+    "ساختار شب با زمان‌بندی",
+    "فعالیت‌های یخ‌شکن برای خجالتی‌ها",
+    "گروه‌بندی بر پایهٔ علاقه",
+    "پیام پیگیری بعد از رویداد"
+  ],
+  "example": "می‌خواهم یک دورهمی دوساعته برای ۴۰ نفر از فعالان استارتاپ برگزار کنم؛ ساختار و فعالیت‌هایش را بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

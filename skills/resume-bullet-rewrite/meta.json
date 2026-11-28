@@ -1,0 +1,34 @@
+{
+  "id": "resume-bullet-rewrite",
+  "title": "Resume achievement bullets",
+  "title_fa": "بازنویسی دستاوردهای رزومه",
+  "description": "Convert duty-style resume lines into short achievement statements with action verbs, scale and measurable results.",
+  "description_fa": "جمله‌های وظیفه‌محور رزومه را به دستاوردهای کوتاه با فعل کنشی، مقیاس و نتیجهٔ قابل‌اندازه‌گیری تبدیل می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "career",
+    "editing-fa"
+  ],
+  "tags": [
+    "رزومه",
+    "دستاورد",
+    "بازنویسی",
+    "نتیجه عددی",
+    "تجربه کاری"
+  ],
+  "features": [
+    "تبدیل «مسئول بودم» به دستاورد",
+    "پرسش‌های هدایتی برای پیدا کردن عدد",
+    "چند نسخه برای هر جمله",
+    "حذف جمله‌های کلی و تکراری"
+  ],
+  "example": "در رزومه‌ام نوشته‌ام «مسئول پاسخگویی به مشتریان»، چطور آن را قوی‌تر بنویسم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

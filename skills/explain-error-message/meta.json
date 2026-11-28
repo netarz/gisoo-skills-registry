@@ -1,0 +1,35 @@
+{
+  "id": "explain-error-message",
+  "title": "Explain an error message",
+  "title_fa": "توضیح پیام خطا و پیدا کردن علت",
+  "description": "Read a pasted error or stack trace, explain it in plain Persian, rank the likely causes and give a step-by-step way to confirm and fix each.",
+  "description_fa": "پیام خطا یا stack trace چسبانده‌شده را ساده به فارسی توضیح می‌دهد، علت‌های محتمل را به‌ترتیب احتمال می‌چیند و برای هر کدام راه تأیید و رفع می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "programming",
+    "web"
+  ],
+  "tags": [
+    "پیام خطا",
+    "رفع باگ",
+    "Stack Trace",
+    "اشکال‌یابی",
+    "برنامه‌نویسی",
+    "لاگ"
+  ],
+  "features": [
+    "ترجمهٔ ساده و فارسی پیام خطا",
+    "رتبه‌بندی علت‌های محتمل",
+    "آزمایش سریع برای تأیید هر علت",
+    "راه‌حل با نمونه کد و پیشگیری از تکرار"
+  ],
+  "example": "این خطا را در لاراول گرفته‌ام و نمی‌دانم یعنی چه: SQLSTATE[23000] Integrity constraint violation 1062 Duplicate entry",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

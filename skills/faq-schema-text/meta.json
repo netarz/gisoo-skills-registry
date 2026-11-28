@@ -1,0 +1,36 @@
+{
+  "id": "faq-schema-text",
+  "title": "FAQ section writer for SEO pages",
+  "title_fa": "پرسش‌های متداول برای سئو",
+  "description": "Write a short, useful FAQ section for a page, based on real customer questions, with concise answers suitable for search results.",
+  "description_fa": "برای صفحه، بخش پرسش‌های متداول کوتاه و کاربردی می‌نویسد؛ سؤال‌ها از پرسش‌های واقعی مشتری می‌آید و پاسخ‌ها دقیق و کوتاه است.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "seo",
+    "writing"
+  ],
+  "tags": [
+    "پرسش‌های متداول",
+    "سوالات رایج",
+    "پاسخ کوتاه",
+    "محتوای صفحه",
+    "جستجوی گوگل",
+    "اعتماد مشتری"
+  ],
+  "features": [
+    "سؤال‌هایی بر پایهٔ دغدغه‌های واقعی مشتری",
+    "پاسخ‌های بیست تا شصت واژه‌ای",
+    "ترتیب بر اساس اهمیت برای تصمیم خرید",
+    "یادآوری هماهنگی با متن صفحه",
+    "نکتهٔ فنی برای افزودن داده ساختاریافته"
+  ],
+  "example": "برای صفحهٔ خدمات نظافت منزل شش تا هشت پرسش متداول با پاسخ کوتاه بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

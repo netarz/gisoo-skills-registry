@@ -10,6 +10,7 @@ const BANNED = [/\bporn|\bxxx\b|\badult\b|\bnsfw\b|\bcasino\b|\bgambling\b|\bbet
 const TEXT_EXT = new Set(['.md', '.txt', '.csv', '.json', '.yaml', '.yml']);
 const LIMITS = { skillMd: 32 * 1024, file: 32 * 1024, total: 128 * 1024, files: 10, meta: 4 * 1024 };
 const fa = /[؀-ۿ]/;
+const catIds = new Set(readJson(join(ROOT, 'categories.json')).categories.map((c) => c.id));
 const errors = [];
 const fail = (id, msg) => errors.push(`${id}: ${msg}`);
 
@@ -44,6 +45,9 @@ for (const id of skillIds()) {
     if (meta.id !== id) fail(id, `meta.json id "${meta.id}" must equal the folder name`);
     const pu = meta.publisher?.url;
     if (pu) { try { if (new URL(pu).protocol !== 'https:') fail(id, `not https: ${pu}`); } catch { fail(id, `bad URL: ${pu}`); } }
+    for (const c of meta.categories ?? []) if (!catIds.has(c)) fail(id, `unknown category "${c}" (add it to categories.json)`);
+    for (const f of meta.features ?? []) if (!fa.test(f)) fail(id, `feature must be Persian text: ${f}`);
+    if (meta.example !== undefined && !fa.test(meta.example)) fail(id, 'example must be Persian text');
     if (typeof meta.title_fa === 'string' && !fa.test(meta.title_fa)) fail(id, 'title_fa must contain Persian text');
     if (typeof meta.description_fa === 'string' && !fa.test(meta.description_fa)) fail(id, 'description_fa must contain Persian text');
     if (typeof meta.description === 'string' && !/[A-Za-z]/.test(meta.description)) fail(id, 'description must be English text');

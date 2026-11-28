@@ -1,0 +1,35 @@
+{
+  "id": "business-plan-outline",
+  "title": "Business plan outline",
+  "title_fa": "ساختار طرح کسب‌وکار",
+  "description": "Lay out the sections of a business plan in order, say what each must contain and list the data the user must collect before writing.",
+  "description_fa": "فهرست و محتوای لازم هر بخش طرح کسب‌وکار را مرحله‌ای می‌چیند و داده‌هایی را که پیش از نوشتن باید جمع شوند مشخص می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "business",
+    "finance"
+  ],
+  "tags": [
+    "طرح کسب‌وکار",
+    "بیزینس پلن",
+    "ساختار",
+    "بازار",
+    "پیش‌بینی مالی",
+    "سرمایه‌گذار"
+  ],
+  "features": [
+    "فهرست بخش‌ها با ترتیب منطقی",
+    "محتوای لازم و پرسش‌های هر بخش",
+    "فهرست داده‌ها و مدارک پیش از نوشتن",
+    "نسخهٔ خلاصه برای سرمایه‌گذار یا وام‌دهنده"
+  ],
+  "example": "می‌خواهم برای وام کسب‌وکار طرح بنویسم؛ فهرست بخش‌ها و اینکه هر بخش چه داشته باشد را بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

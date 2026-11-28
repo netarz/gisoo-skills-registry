@@ -1,0 +1,35 @@
+{
+  "id": "ab-result-interpret",
+  "title": "A/B test result interpretation",
+  "title_fa": "تفسیر نتیجه آزمون",
+  "description": "Interpret an A/B test result honestly by checking sample size, duration, effect size and uncertainty before recommending which version to keep.",
+  "description_fa": "نتیجهٔ آزمون A/B را صادقانه تفسیر می‌کند؛ اندازهٔ نمونه، مدت آزمایش، اندازهٔ اثر و عدم‌قطعیت را بررسی می‌کند و بعد پیشنهاد می‌دهد کدام نسخه بماند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "data",
+    "marketing"
+  ],
+  "tags": [
+    "آزمون A/B",
+    "معناداری",
+    "نرخ تبدیل",
+    "نمونه",
+    "تفسیر",
+    "بهینه‌سازی"
+  ],
+  "features": [
+    "بررسی اعتبار آزمایش پیش از نتیجه‌گیری",
+    "محاسبهٔ تفاوت مطلق و نسبی دو نسخه",
+    "توضیح معنادار بودن بدون اصطلاح پیچیده",
+    "پیشنهاد تصمیم و گام بعدی"
+  ],
+  "example": "در آزمون دو نسخهٔ صفحه، نسخهٔ A از ۴۰۰۰ بازدید ۱۲۰ خرید و نسخهٔ B از ۴۰۰۰ بازدید ۱۴۵ خرید داشت؛ نتیجه معنادار است؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

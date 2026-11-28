@@ -1,0 +1,34 @@
+{
+  "id": "explain-like-student",
+  "title": "Explain a concept to a student",
+  "title_fa": "توضیح مفهوم دشوار برای دانش‌آموز",
+  "description": "Explain a hard concept at the learner's age and level with an everyday analogy, a worked example and a quick self-check question.",
+  "description_fa": "مفهوم دشوار را متناسب با سن و پایهٔ مخاطب، با تشبیه روزمره، مثال حل‌شده و یک پرسش خودسنجی توضیح می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "education",
+    "study"
+  ],
+  "tags": [
+    "توضیح مفهوم",
+    "آموزش",
+    "تشبیه",
+    "مثال",
+    "دانش‌آموز"
+  ],
+  "features": [
+    "توضیح در سه سطح: کوتاه، با مثال، با نکته",
+    "تشبیه از زندگی روزمره",
+    "مثال حل‌شده گام‌به‌گام",
+    "پرسش خودسنجی با پاسخ"
+  ],
+  "example": "مفهوم نیروی اصطکاک را برای دانش‌آموز کلاس هفتم طوری توضیح بده که یادش بماند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

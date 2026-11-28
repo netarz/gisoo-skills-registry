@@ -1,0 +1,35 @@
+{
+  "id": "nda-outline",
+  "title": "Non-disclosure agreement outline",
+  "title_fa": "ساختار تعهد محرمانگی",
+  "description": "Outline the usual sections of a non-disclosure agreement in plain Persian, with sample wording to review with a lawyer before use.",
+  "description_fa": "بخش‌های رایج توافق‌نامهٔ محرمانگی را به زبان ساده می‌چیند و جملهٔ نمونه می‌دهد تا پیش از استفاده با وکیل بازبینی شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "legal",
+    "business"
+  ],
+  "tags": [
+    "محرمانگی",
+    "توافق‌نامه",
+    "اطلاعات محرمانه",
+    "استارتاپ",
+    "همکاری",
+    "تعهد"
+  ],
+  "features": [
+    "تعریف روشن اطلاعات محرمانه و استثناها",
+    "مدت تعهد و تکلیف پس از پایان همکاری",
+    "جملهٔ نمونه برای هر بخش",
+    "تفاوت توافق یک‌طرفه و دوطرفه"
+  ],
+  "example": "قرار است با یک شرکت دربارهٔ ایده‌ام صحبت کنم و می‌خواهم قبلش توافق محرمانگی داشته باشیم. ساختارش چیست؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

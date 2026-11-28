@@ -1,0 +1,34 @@
+{
+  "id": "public-speaking-fear",
+  "title": "Public speaking practice plan",
+  "title_fa": "غلبه بر ترس از سخنرانی",
+  "description": "A practice plan to manage speaking fear: structure the talk, rehearse in stages, control breathing and voice, and handle the first minute and blanks.",
+  "description_fa": "برنامهٔ تمرین برای کم‌کردن ترس از سخنرانی؛ ساختاردهی به متن، تمرین مرحله‌ای، کنترل نفس و صدا و راه‌حل برای دقیقهٔ اول و لحظهٔ فراموشی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "growth",
+    "career"
+  ],
+  "tags": [
+    "سخنرانی",
+    "ترس",
+    "ارائه",
+    "تمرین",
+    "نفس"
+  ],
+  "features": [
+    "ساختار سه‌بخشی برای هر سخنرانی",
+    "تمرین در چهار مرحله از تنها تا جمع",
+    "تمرین نفس و گرم‌کردن صدا",
+    "جمله‌های نجات هنگام فراموشی"
+  ],
+  "example": "هفتهٔ آینده باید جلوی بیست نفر ارائه بدهم و از الان دست‌هایم می‌لرزد، یک برنامهٔ تمرینی بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

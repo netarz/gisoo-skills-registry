@@ -1,0 +1,36 @@
+{
+  "id": "sales-script-phone",
+  "title": "Phone sales call script",
+  "title_fa": "سناریوی تماس تلفنی فروش",
+  "description": "Prepare a phone sales call flow with opening, discovery questions, a short pitch, closing step and branches for common replies.",
+  "description_fa": "سناریوی گفت‌وگوی تلفنی فروش را آماده می‌کند: شروع، پرسش‌های کشف نیاز، معرفی کوتاه، قدم بعدی و شاخه‌هایی برای پاسخ‌های رایج مشتری.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "sales",
+    "business"
+  ],
+  "tags": [
+    "تماس فروش",
+    "اسکریپت تلفنی",
+    "کشف نیاز",
+    "تماس اول",
+    "تماس پیگیری",
+    "گفت‌وگوی فروش"
+  ],
+  "features": [
+    "شروع ده‌ثانیه‌ای با اجازهٔ مخاطب",
+    "پنج پرسش کشف نیاز",
+    "معرفی کوتاه بر پایهٔ پاسخ‌های او",
+    "شاخه‌های «بله، شاید، نه»",
+    "خلاصهٔ ثبت تماس برای پیگیری"
+  ],
+  "example": "به مدیران فروشگاه‌های لوازم یدکی زنگ می‌زنم و نرم‌افزار انبارداری معرفی می‌کنم. سناریوی تماس را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

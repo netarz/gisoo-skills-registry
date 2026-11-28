@@ -1,0 +1,33 @@
+{
+  "id": "candidate-rejection-letter",
+  "title": "Candidate rejection message",
+  "title_fa": "پیام عدم پذیرش کاندیدا",
+  "description": "Write a respectful rejection message for a job applicant, adjusted to the stage they reached, with a short honest reason and an open door when appropriate.",
+  "description_fa": "پیام محترمانهٔ رد درخواست استخدام را متناسب با مرحله‌ای که کاندیدا طی کرده می‌نویسد؛ کوتاه، صادقانه و بدون وعدهٔ توخالی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "hr"
+  ],
+  "tags": [
+    "عدم پذیرش",
+    "استخدام",
+    "ایمیل",
+    "کاندیدا",
+    "تجربه متقاضی"
+  ],
+  "features": [
+    "سه نسخه برای مرحلهٔ رزومه، مصاحبه و نهایی",
+    "دلیل کوتاه و صادقانه بدون جزئیات حساس",
+    "جملهٔ نگهداری رابطه برای آینده",
+    "نسخهٔ ایمیل و پیامک یا پیام‌رسان"
+  ],
+  "example": "برای کسی که دو مرحله مصاحبه داده ولی انتخاب نشد یک پیام محترمانهٔ رد بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

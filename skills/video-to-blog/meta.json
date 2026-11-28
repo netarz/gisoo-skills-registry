@@ -1,0 +1,34 @@
+{
+  "id": "video-to-blog",
+  "title": "Video to blog post",
+  "title_fa": "تبدیل ویدیو به مقاله",
+  "description": "Rewrite a video transcript as a readable article with a headline, subheadings, short paragraphs and a clear ending, without copying spoken filler.",
+  "description_fa": "رونوشت ویدیو را به مقاله‌ای خوانا بازنویسی می‌کند؛ با تیتر، سرتیتر، پاراگراف‌های کوتاه و پایان روشن، بدون حشو گفتاری.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "media",
+    "writing"
+  ],
+  "tags": [
+    "ویدیو به مقاله",
+    "بازنویسی",
+    "وبلاگ",
+    "رونوشت",
+    "تیتر"
+  ],
+  "features": [
+    "تیتر و مقدمهٔ مناسب نوشته نه گفتار",
+    "سرتیترهای بخش‌بندی‌شده",
+    "حذف تکرار و عبارت‌های گفتاری",
+    "جملهٔ پایانی و پیشنهاد خواندن بعدی"
+  ],
+  "example": "رونوشت ویدیوی آموزشی‌ام دربارهٔ پخت نان سنگک را دادم، از آن یک مقالهٔ وبلاگی خوانا بساز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

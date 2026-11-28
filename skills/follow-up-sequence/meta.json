@@ -1,0 +1,36 @@
+{
+  "id": "follow-up-sequence",
+  "title": "Customer follow-up sequence",
+  "title_fa": "توالی پیام‌های پیگیری مشتری",
+  "description": "Plan and write a short series of follow-up messages after a quote or meeting, each adding new value, with timing and a respectful stop rule.",
+  "description_fa": "چند پیام پیگیری بعد از پیشنهاد یا جلسه را برنامه‌ریزی و می‌نویسد؛ هر پیام ارزش تازه‌ای دارد و فاصلهٔ زمانی و قاعدهٔ توقف مؤدبانه تعریف شده است.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "sales",
+    "support"
+  ],
+  "tags": [
+    "پیگیری مشتری",
+    "پیام پیگیری",
+    "بعد از جلسه",
+    "بعد از پیشنهاد",
+    "یادآوری",
+    "فروش"
+  ],
+  "features": [
+    "پنج پیام با فاصله‌های مشخص",
+    "ارزش تازه در هر پیام",
+    "تغییر کانال در صورت بی‌پاسخی",
+    "پیام بستن پرونده",
+    "ثبت وضعیت برای پیگیری بعدی"
+  ],
+  "example": "دو هفته پیش پیشنهاد قیمت فرستادم و مشتری جواب نداده. چند پیام پیگیری با فاصلهٔ مناسب بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "content-refresh",
+  "title": "Refresh an old article to regain traffic",
+  "title_fa": "به‌روزرسانی مطلب قدیمی",
+  "description": "Diagnose why an older article lost traffic and rewrite or extend it with updated facts, better structure and a fresh intro.",
+  "description_fa": "دلیل افت بازدید یک مقالهٔ قدیمی را بررسی می‌کند و آن را با اطلاعات تازه، ساختار بهتر و مقدمهٔ جدید بازنویسی و تکمیل می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "seo",
+    "writing"
+  ],
+  "tags": [
+    "به‌روزرسانی محتوا",
+    "مقاله قدیمی",
+    "افت بازدید",
+    "بازنویسی",
+    "سئو",
+    "محتوای سبز"
+  ],
+  "features": [
+    "تشخیص علت افت: قدیمی‌شدن، رقابت، قصد جستجو",
+    "فهرست بخش‌هایی که باید حذف، اصلاح یا اضافه شود",
+    "مقدمه و عنوان تازه",
+    "افزودن مثال و داده‌های جدید با منبع",
+    "پیشنهاد تاریخ آخرین به‌روزرسانی و ثبت تغییرها"
+  ],
+  "example": "مقالهٔ «راهنمای خرید لپ‌تاپ دانشجویی» ما دو سال پیش نوشته شده و بازدیدش خیلی کم شده؛ متنش را می‌دهم، بگو چه تغییری لازم است",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

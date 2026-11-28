@@ -1,0 +1,34 @@
+{
+  "id": "short-video-hooks",
+  "title": "Short video hooks",
+  "title_fa": "قلاب شروع ویدیو",
+  "description": "Write several opening lines for the first three seconds of a short video, each using a different hook type, with the matching on-screen text.",
+  "description_fa": "برای سه ثانیهٔ اول ویدیوی کوتاه چند جملهٔ شروع با نوع‌های مختلف قلاب می‌نویسد و متن روی تصویر هر کدام را هم پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "media",
+    "social"
+  ],
+  "tags": [
+    "قلاب",
+    "ریلز",
+    "ویدیوی کوتاه",
+    "شروع ویدیو",
+    "تیک‌تاک"
+  ],
+  "features": [
+    "شش قلاب از شش نوع متفاوت",
+    "متن کوتاه روی تصویر برای هر قلاب",
+    "پیشنهاد نمای اول هر قلاب",
+    "معیار انتخاب قلاب مناسب مخاطب"
+  ],
+  "example": "ویدیوی ریلزم دربارهٔ اشتباه‌های رایج در خرید لپ‌تاپ است، شش جملهٔ شروع جذاب برایم بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

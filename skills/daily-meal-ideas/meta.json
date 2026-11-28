@@ -1,0 +1,35 @@
+{
+  "id": "daily-meal-ideas",
+  "title": "Tonight's quick dinner ideas",
+  "title_fa": "ایده شام امشب",
+  "description": "Suggest two or three simple dinners from what the user has at home, with time, steps and a shopping gap list, adapted to taste and time limits.",
+  "description_fa": "با مواد موجود در خانه دو یا سه شام ساده پیشنهاد می‌دهد؛ با زمان پخت، مراحل کوتاه و فهرست موادی که کم است؛ متناسب با سلیقه و وقت کاربر.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "daily-life",
+    "lifestyle"
+  ],
+  "tags": [
+    "شام",
+    "آشپزی سریع",
+    "مواد موجود",
+    "منوی روزانه",
+    "غذای ساده",
+    "خانواده"
+  ],
+  "features": [
+    "دو یا سه پیشنهاد از مواد موجود",
+    "زمان آماده‌سازی و مراحل کوتاه",
+    "فهرست موادی که باید خرید",
+    "جایگزین برای حساسیت یا ندانستن مواد"
+  ],
+  "example": "در خانه تخم‌مرغ، سیب‌زمینی، پیاز، برنج و یک کم مرغ دارم. شام امشب چه درست کنم؟ نیم ساعت وقت دارم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

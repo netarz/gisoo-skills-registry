@@ -1,0 +1,35 @@
+{
+  "id": "mc-script",
+  "title": "MC script for ceremonies",
+  "title_fa": "متن اجرای مراسم",
+  "description": "Write a master-of-ceremonies script with opening, transitions, speaker introductions, timing cues and a graceful closing.",
+  "description_fa": "متن مجری مراسم را می‌نویسد؛ افتتاح، جمله‌های گذار، معرفی سخنران‌ها، علامت‌های زمانی و پایان‌بندی مؤدبانه.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "events",
+    "writing"
+  ],
+  "tags": [
+    "مجری",
+    "متن اجرا",
+    "مراسم",
+    "معرفی سخنران",
+    "گذار",
+    "افتتاحیه"
+  ],
+  "features": [
+    "افتتاحیهٔ کوتاه و گرم",
+    "معرفی سخنران در ده تا بیست ثانیه",
+    "جمله‌های گذار میان بخش‌ها",
+    "راه‌حل برای تأخیر یا اتفاق پیش‌بینی‌نشده"
+  ],
+  "example": "برای مراسم تجلیل از معلمان یک متن اجرا بنویس که پانزده دقیقه شود و سه سخنران را معرفی کند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

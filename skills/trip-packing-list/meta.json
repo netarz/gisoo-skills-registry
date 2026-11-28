@@ -1,0 +1,35 @@
+{
+  "id": "trip-packing-list",
+  "title": "Destination-based packing list",
+  "title_fa": "فهرست وسایل سفر",
+  "description": "Produce a packing checklist tailored to the destination, season, length of stay and activities, grouped so nothing essential is forgotten.",
+  "description_fa": "بر پایهٔ مقصد، فصل، مدت اقامت و فعالیت‌ها چک‌لیست بسته‌بندی سفر می‌سازد و آن را دسته‌بندی می‌کند تا چیز مهمی جا نماند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "daily-life",
+    "checklist"
+  ],
+  "tags": [
+    "چمدان",
+    "چک‌لیست سفر",
+    "بسته‌بندی",
+    "مدارک سفر",
+    "آب‌وهوا",
+    "وسایل ضروری"
+  ],
+  "features": [
+    "دسته‌بندی مدارک، پوشاک، بهداشت، دارو و الکترونیک",
+    "تنظیم تعداد لباس بر پایهٔ مدت سفر",
+    "بخش جداگانه برای مقصد و فعالیت",
+    "فهرست ساعت آخر پیش از بستن در"
+  ],
+  "example": "هفتهٔ بعد پنج روز به استانبول می‌روم، هوایش سرد است. فهرست وسایلم را بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

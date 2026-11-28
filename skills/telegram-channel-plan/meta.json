@@ -1,0 +1,36 @@
+{
+  "id": "telegram-channel-plan",
+  "title": "Telegram channel content plan",
+  "title_fa": "برنامه محتوای کانال",
+  "description": "Design fixed content columns and a monthly posting calendar for a Telegram channel, matched to the audience and posting capacity.",
+  "description_fa": "ستون‌های ثابت محتوا و تقویم انتشار یک ماهه را برای کانال تلگرام می‌چیند، متناسب با مخاطب و توان تولید شما.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "social",
+    "planning"
+  ],
+  "tags": [
+    "برنامه محتوا",
+    "تقویم محتوا",
+    "کانال تلگرام",
+    "ستون محتوایی",
+    "انتشار منظم",
+    "مخاطب"
+  ],
+  "features": [
+    "سه تا پنج ستون ثابت با هدف مشخص",
+    "تقویم چهارهفته‌ای با ساعت پیشنهادی",
+    "تعادل میان آموزش، اعتمادسازی و فروش",
+    "فهرست ایدهٔ پست برای هر ستون",
+    "معیار سنجش هفتگی"
+  ],
+  "example": "کانال تلگرام آموزش زبان انگلیسی دارم و هفته‌ای حداکثر پنج پست می‌توانم بگذارم؛ یک برنامهٔ یک‌ماهه برایش بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

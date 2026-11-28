@@ -1,0 +1,35 @@
+{
+  "id": "risk-mitigation-plan",
+  "title": "Project risk mitigation plan",
+  "title_fa": "برنامه کاهش ریسک پروژه",
+  "description": "Build a risk register for a project, score each risk by likelihood and impact, and write a prevention and fallback response for the top ones.",
+  "description_fa": "ریسک‌های پروژه را فهرست و امتیازدهی می‌کند و برای مهم‌ترین‌ها اقدام پیشگیرانه، اقدام جایگزین و مسئول مشخص می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "planning",
+    "business"
+  ],
+  "tags": [
+    "ریسک",
+    "مدیریت پروژه",
+    "پیشگیری",
+    "برنامه‌ریزی",
+    "اولویت‌بندی",
+    "مسئول"
+  ],
+  "features": [
+    "فهرست ریسک‌ها با امتیاز احتمال و اثر",
+    "اقدام پیشگیرانه و اقدام جایگزین برای هر ریسک مهم",
+    "تعیین مسئول و نشانهٔ هشدار برای هر ریسک",
+    "برنامهٔ بازبینی دوره‌ای جدول ریسک"
+  ],
+  "example": "پروژهٔ بازسازی سایت فروشگاه‌مان سه ماه طول می‌کشد و دو نفر تیم دارم. ریسک‌هایش را فهرست کن و برای هر کدام برنامه بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

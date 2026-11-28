@@ -1,0 +1,35 @@
+{
+  "id": "kpi-selection",
+  "title": "Choosing KPIs for a business",
+  "title_fa": "انتخاب شاخص‌های کلیدی عملکرد",
+  "description": "Pick a small set of leading and lagging KPIs that fit the business model, with definitions, formulas, data sources and review rhythm.",
+  "description_fa": "برای نوع کسب‌وکار شما چند شاخص کلیدی (KPI) انتخاب می‌کند و برای هرکدام تعریف دقیق، فرمول، منبع داده و دورهٔ بررسی می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "business",
+    "data"
+  ],
+  "tags": [
+    "شاخص",
+    "KPI",
+    "داشبورد",
+    "سنجش عملکرد",
+    "فرمول",
+    "کسب‌وکار"
+  ],
+  "features": [
+    "جدا کردن شاخص پیش‌نگر و پس‌نگر",
+    "تعریف و فرمول دقیق هر شاخص",
+    "منبع داده و مسئول ثبت هر عدد",
+    "حذف شاخص‌های ظاهری و بی‌تصمیم"
+  ],
+  "example": "یک فروشگاه اینستاگرامی لباس دارم و نمی‌دانم کدام عددها را هر هفته نگاه کنم. شاخص‌هایش را انتخاب کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

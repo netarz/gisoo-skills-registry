@@ -1,0 +1,34 @@
+{
+  "id": "cover-letter",
+  "title": "Tailored cover letter",
+  "title_fa": "انگیزه‌نامه شغلی متناسب با آگهی",
+  "description": "Write a short cover letter matched to a specific job posting, linking three of the applicant's real achievements to the employer's needs.",
+  "description_fa": "نامهٔ همراه رزومه را متناسب با آگهی مشخص می‌نویسد و سه تجربهٔ واقعی شما را به نیاز کارفرما وصل می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "career",
+    "writing"
+  ],
+  "tags": [
+    "انگیزه‌نامه",
+    "نامه همراه رزومه",
+    "درخواست شغل",
+    "آگهی استخدام",
+    "ایمیل"
+  ],
+  "features": [
+    "ساختار چهارپاراگرافی کوتاه",
+    "اتصال تجربه‌های شما به نیازهای آگهی",
+    "جملهٔ آغازین غیرکلیشه‌ای",
+    "نسخهٔ متن ایمیل و نسخهٔ سندی"
+  ],
+  "example": "متن آگهی کارشناس بازاریابی دیجیتال را می‌فرستم، برایم انگیزه‌نامه بنویس؛ سه سال سابقهٔ سئو دارم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

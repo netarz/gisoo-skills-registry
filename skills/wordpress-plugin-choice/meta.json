@@ -1,0 +1,34 @@
+{
+  "id": "wordpress-plugin-choice",
+  "title": "WordPress plugin selection guide",
+  "title_fa": "انتخاب افزونه وردپرس",
+  "description": "Help choose a WordPress plugin for a specific need by listing criteria, red flags, a comparison method and a safe install and test routine.",
+  "description_fa": "برای نیاز مشخص، معیارهای انتخاب افزونه، نشانه‌های خطر، روش مقایسهٔ چند گزینه و مراحل نصب و آزمایش امن را می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "web"
+  ],
+  "tags": [
+    "افزونه",
+    "وردپرس",
+    "انتخاب",
+    "مقایسه",
+    "امنیت",
+    "سرعت"
+  ],
+  "features": [
+    "معیارهای سنجش افزونه پیش از نصب",
+    "نشانه‌های خطر مثل نبود به‌روزرسانی",
+    "روش مقایسهٔ دو یا سه گزینه با جدول کوتاه",
+    "مراحل نصب آزمایشی و بازگشت امن"
+  ],
+  "example": "دنبال افزونهٔ فرم تماس برای وردپرس هستم که سبک باشد و ضدهرزنامه داشته باشد، چطور انتخاب کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

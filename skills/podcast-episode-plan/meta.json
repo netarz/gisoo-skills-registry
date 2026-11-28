@@ -1,0 +1,33 @@
+{
+  "id": "podcast-episode-plan",
+  "title": "Podcast episode plan",
+  "title_fa": "برنامه قسمت پادکست",
+  "description": "Build a timed episode outline for a podcast, with an opening, segments, guest questions and a closing, so recording stays focused.",
+  "description_fa": "ساختار یک قسمت پادکست را با زمان‌بندی هر بخش، سؤال‌های میهمان و جمع‌بندی می‌چیند تا ضبط بدون پرت‌شدن پیش برود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "media"
+  ],
+  "tags": [
+    "پادکست",
+    "برنامه قسمت",
+    "سؤال مصاحبه",
+    "زمان‌بندی",
+    "ضبط"
+  ],
+  "features": [
+    "طرح قسمت با زمان هر بخش",
+    "سؤال‌های باز برای میهمان با ترتیب منطقی",
+    "جملهٔ شروع و پایان آمادهٔ ضبط",
+    "فهرست بخش‌هایی که در ویرایش حذف‌پذیرند"
+  ],
+  "example": "می‌خواهم قسمت چهلم پادکستم را دربارهٔ کار فریلنسری با یک میهمان ضبط کنم، ۴۵ دقیقه. ساختار و سؤال‌ها را بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

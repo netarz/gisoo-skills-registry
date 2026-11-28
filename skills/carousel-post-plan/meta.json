@@ -1,0 +1,36 @@
+{
+  "id": "carousel-post-plan",
+  "title": "Carousel post slide-by-slide plan",
+  "title_fa": "طراحی پست چندتصویری",
+  "description": "Plan and write the content of each slide in a multi-image social post, with a hook cover, one idea per slide and a closing action.",
+  "description_fa": "محتوای هر اسلاید پست چندتصویری (کاروسل) را می‌نویسد؛ کاور قلاب‌دار، یک ایده در هر اسلاید و اسلاید پایانی برای اقدام.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "social",
+    "design"
+  ],
+  "tags": [
+    "کاروسل",
+    "پست چندتصویری",
+    "اسلاید",
+    "آموزش تصویری",
+    "اینستاگرام",
+    "ذخیره پست"
+  ],
+  "features": [
+    "سه عنوان برای اسلاید کاور",
+    "متن هر اسلاید با سقف واژه",
+    "راهنمای چیدمان و اندازهٔ متن",
+    "اسلاید پایانی با دعوت به ذخیره یا ارسال",
+    "کپشن همراه پست"
+  ],
+  "example": "می‌خواهم یک پست چندتصویری دربارهٔ «پنج اشتباه رایج در رنگ‌کردن مو در خانه» برای پیج سالن‌مان بسازم؛ متن اسلایدها را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

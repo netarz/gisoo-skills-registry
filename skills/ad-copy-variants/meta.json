@@ -1,0 +1,36 @@
+{
+  "id": "ad-copy-variants",
+  "title": "Ad copy variants for testing",
+  "title_fa": "متن تبلیغ چندنسخه‌ای برای آزمون",
+  "description": "Write several ad texts around different angles such as benefit, fear of loss, proof and curiosity, labeled so the results of a test are readable.",
+  "description_fa": "چند نسخه متن تبلیغ با زاویه‌های متفاوت مثل فایده، ترس از دست دادن، مدرک و کنجکاوی می‌نویسد و نام‌گذاری می‌کند تا نتیجهٔ آزمون خواندنی باشد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "marketing",
+    "writing"
+  ],
+  "tags": [
+    "متن تبلیغ",
+    "آزمون A/B",
+    "زاویه پیام",
+    "تیتر",
+    "فراخوان اقدام",
+    "کپی‌رایتینگ"
+  ],
+  "features": [
+    "پنج زاویهٔ مختلف برای یک محصول",
+    "دو طول متن، کوتاه و میانه",
+    "نام‌گذاری نسخه‌ها برای ردیابی",
+    "فقط یک متغیر در هر آزمون",
+    "معیار تصمیم برای انتخاب برنده"
+  ],
+  "example": "برای خدمت نظافت منزل در تهران پنج متن تبلیغ با زاویه‌های مختلف می‌خواهم تا در اینستاگرام آزمایششان کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

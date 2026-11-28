@@ -1,0 +1,36 @@
+{
+  "id": "reels-script",
+  "title": "Thirty-second Reels script",
+  "title_fa": "سناریوی ریلز",
+  "description": "Write a 30-second vertical video script with a hook in the first three seconds, scene beats, on-screen text and a call to action.",
+  "description_fa": "سناریوی ریلز سی‌ثانیه‌ای می‌نویسد با قلاب سه ثانیهٔ اول، نمای هر صحنه، متن روی تصویر و دعوت به اقدام پایانی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "social",
+    "media"
+  ],
+  "tags": [
+    "ریلز",
+    "سناریو",
+    "ویدئو کوتاه",
+    "قلاب",
+    "متن روی تصویر",
+    "اینستاگرام"
+  ],
+  "features": [
+    "قلاب سه‌ثانیه‌ای در سه نسخه",
+    "جدول زمان، تصویر، گفتار و متن روی صفحه",
+    "فهرست وسایل و صحنه‌ها برای فیلم‌برداری با گوشی",
+    "دعوت به اقدام پایانی",
+    "پیشنهاد کاور و کپشن کوتاه"
+  ],
+  "example": "برای معرفی دورهٔ آموزش خوشنویسی‌ام یک ریلز سی‌ثانیه‌ای می‌خواهم؛ خودم جلوی دوربین می‌روم و میز کارم هم دیده می‌شود",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

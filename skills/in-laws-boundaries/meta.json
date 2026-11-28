@@ -1,0 +1,34 @@
+{
+  "id": "in-laws-boundaries",
+  "title": "Polite family boundary phrases",
+  "title_fa": "جمله‌های مودبانه تعیین مرز با خانواده",
+  "description": "Write polite, firm sentences for setting boundaries with relatives or in-laws about visits, advice, money and child-rearing, keeping the relationship warm.",
+  "description_fa": "جمله‌های مودبانه و روشن برای تعیین حدود با اقوام و خانوادهٔ همسر می‌نویسد؛ دربارهٔ مهمانی، توصیه، پول و تربیت فرزند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "family",
+    "growth"
+  ],
+  "tags": [
+    "مرز خانوادگی",
+    "خانوادهٔ همسر",
+    "نه گفتن",
+    "مهمانی",
+    "دخالت"
+  ],
+  "features": [
+    "جمله‌های آماده برای چهار موقعیت رایج",
+    "نسخهٔ نرم، متوسط و قاطع هر جمله",
+    "پاسخ به اصرار و فشار دوباره",
+    "هماهنگی با همسر پیش از گفتگو"
+  ],
+  "example": "مادرشوهرم هر روز بی‌خبر می‌آید و در تربیت بچه نظر می‌دهد؛ چطور مؤدبانه حدودمان را بگوییم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

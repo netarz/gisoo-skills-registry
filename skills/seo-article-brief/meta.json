@@ -1,0 +1,36 @@
+{
+  "id": "seo-article-brief",
+  "title": "SEO article brief for a writer",
+  "title_fa": "بریف مقاله سئو",
+  "description": "Produce a complete content brief for a writer with the target keyword, intent, outline, questions to answer and internal links.",
+  "description_fa": "بریف کامل مقاله برای نویسنده می‌سازد، شامل کلیدواژه، قصد جستجو، سرفصل‌ها، سؤال‌های لازم، لینک‌های داخلی و معیار پذیرش متن.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "seo",
+    "writing"
+  ],
+  "tags": [
+    "بریف مقاله",
+    "نویسنده محتوا",
+    "سرفصل",
+    "سئو",
+    "تولید محتوا",
+    "سفارش مقاله"
+  ],
+  "features": [
+    "کلیدواژهٔ اصلی و فرعی با قصد جستجو",
+    "سرفصل‌های پیشنهادی H2 و H3",
+    "سؤال‌هایی که مقاله باید پاسخ دهد",
+    "لینک‌های داخلی و نکتهٔ لحن",
+    "معیار تحویل و بازبینی"
+  ],
+  "example": "برای مقاله‌ای با عنوان «انتخاب پنل خورشیدی برای ویلا» یک بریف کامل بنویس که بدهم به نویسنده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

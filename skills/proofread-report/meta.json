@@ -1,0 +1,35 @@
+{
+  "id": "proofread-report",
+  "title": "Administrative report proofreading",
+  "title_fa": "ویرایش گزارش اداری",
+  "description": "Proofread an office or project report for wording, consistency, structure and clarity, and return a corrected version with a change log.",
+  "description_fa": "گزارش اداری یا پروژه‌ای را از نظر نگارش، یکدستی، ساختار و وضوح بازبینی می‌کند و نسخهٔ اصلاح‌شده را همراه با فهرست تغییرها می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "editing-fa",
+    "office"
+  ],
+  "tags": [
+    "گزارش اداری",
+    "ویرایش",
+    "بازبینی",
+    "نگارش رسمی",
+    "ساختار گزارش",
+    "یکدستی"
+  ],
+  "features": [
+    "بازبینی نگارش و نشانه‌گذاری",
+    "یکدست کردن اصطلاح‌ها، اعداد و تاریخ‌ها",
+    "بررسی ساختار: خلاصه، یافته‌ها، پیشنهادها",
+    "فهرست پرسش‌هایی که نیاز به پاسخ نویسنده دارند"
+  ],
+  "example": "گزارش عملکرد سه‌ماههٔ واحدمان را ویرایش کن؛ جمله‌هایش طولانی است و عنوان‌هایش یکدست نیست",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

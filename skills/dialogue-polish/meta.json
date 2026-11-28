@@ -1,0 +1,34 @@
+{
+  "id": "dialogue-polish",
+  "title": "Dialogue polishing for stories",
+  "title_fa": "پرداخت دیالوگ طبیعی و شخصیت‌محور",
+  "description": "Edit story dialogue so each speaker sounds distinct, lines carry subtext and conflict, and filler, info-dumps and repetitive tags are removed.",
+  "description_fa": "دیالوگ داستان را طوری ویرایش می‌کند که صدای هر شخصیت متمایز باشد، حرف‌ها لایهٔ پنهان و تضاد داشته باشند و حشو و توضیح‌دادن‌های اجباری حذف شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "creative",
+    "editing-fa"
+  ],
+  "tags": [
+    "دیالوگ",
+    "گفت‌وگوی داستان",
+    "زیرمتن",
+    "ویرایش",
+    "لحن شخصیت"
+  ],
+  "features": [
+    "صدای متفاوت برای هر شخصیت",
+    "حذف جمله‌های توضیح‌دهنده",
+    "افزودن زیرمتن و هدف پنهان",
+    "نسخهٔ پیش و پس از ویرایش با توضیح"
+  ],
+  "example": "دیالوگ این صحنه خشک و کتابی است و دو شخصیت شبیه هم حرف می‌زنند، ویرایشش کن تا طبیعی‌تر شود",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

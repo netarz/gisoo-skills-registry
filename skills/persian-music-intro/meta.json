@@ -1,0 +1,35 @@
+{
+  "id": "persian-music-intro",
+  "title": "Introduction to Persian music",
+  "title_fa": "آشنایی با موسیقی ایرانی",
+  "description": "Introduce Persian classical music through its dastgah system, main instruments and listening tips, for curious beginners.",
+  "description_fa": "موسیقی کلاسیک ایرانی را از راه دستگاه‌ها، سازهای اصلی و راهنمای گوش‌دادن به علاقه‌مند تازه‌کار معرفی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "culture",
+    "media"
+  ],
+  "tags": [
+    "موسیقی ایرانی",
+    "دستگاه",
+    "ردیف",
+    "تار و سه‌تار",
+    "آواز",
+    "گوش‌دادن"
+  ],
+  "features": [
+    "توضیح ساده‌ی دستگاه و گوشه",
+    "معرفی سازها و صدای هر کدام",
+    "برنامهٔ گوش‌دادن گام‌به‌گام",
+    "واژه‌نامهٔ کوتاه موسیقی"
+  ],
+  "example": "موسیقی سنتی ایرانی را نمی‌شناسم؛ دستگاه یعنی چه و از کجا شروع به گوش دادن کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

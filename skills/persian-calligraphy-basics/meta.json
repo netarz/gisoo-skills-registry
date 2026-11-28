@@ -1,0 +1,35 @@
+{
+  "id": "persian-calligraphy-basics",
+  "title": "Persian calligraphy basics",
+  "title_fa": "آشنایی با خوشنویسی",
+  "description": "Introduce Persian calligraphy scripts, tools and a first practice plan for beginners who want to start learning at home.",
+  "description_fa": "خطوط رایج خوشنویسی فارسی، ابزارها و برنامهٔ تمرین نخست را برای مبتدی معرفی می‌کند تا یادگیری را از خانه شروع کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "culture",
+    "creative"
+  ],
+  "tags": [
+    "خوشنویسی",
+    "نستعلیق",
+    "خط نسخ",
+    "قلم نی",
+    "تمرین خط",
+    "هنر ایرانی"
+  ],
+  "features": [
+    "معرفی خط‌های نستعلیق، نسخ، ثلث و شکسته",
+    "فهرست ابزار و تهیه‌ی آن",
+    "برنامهٔ تمرین هفتگی",
+    "اشتباه‌های رایج مبتدی"
+  ],
+  "example": "می‌خواهم خوشنویسی را از صفر شروع کنم؛ از کدام خط شروع کنم و چه وسایلی لازم دارم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

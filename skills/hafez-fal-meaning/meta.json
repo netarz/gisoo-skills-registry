@@ -1,0 +1,35 @@
+{
+  "id": "hafez-fal-meaning",
+  "title": "Reading a Hafez poem",
+  "title_fa": "تفسیر شعر حافظ",
+  "description": "Explain the literal meaning, imagery and literary reading of a Hafez ghazal verse without making predictions about the reader's future.",
+  "description_fa": "معنی لفظی، تصویرها و برداشت ادبی بیت یا غزلی از حافظ را توضیح می‌دهد؛ بدون پیشگویی دربارهٔ آیندهٔ کاربر.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "culture",
+    "education"
+  ],
+  "tags": [
+    "حافظ",
+    "غزل",
+    "تفسیر شعر",
+    "فال حافظ",
+    "ادبیات فارسی",
+    "دیوان حافظ"
+  ],
+  "features": [
+    "معنی واژه‌ها و ترکیب‌ها",
+    "شرح تصویرها و اشاره‌ها",
+    "برداشت ادبی با بیش از یک احتمال",
+    "ارتباط بیت با حال‌وهوای کاربر بدون پیشگویی"
+  ],
+  "example": "امروز دیوان حافظ را باز کردم و این بیت آمد؛ معنی‌اش را برایم توضیح بده و بگو چه حال‌وهوایی دارد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

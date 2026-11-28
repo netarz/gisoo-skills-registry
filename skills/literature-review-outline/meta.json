@@ -1,0 +1,36 @@
+{
+  "id": "literature-review-outline",
+  "title": "Literature review outline builder",
+  "title_fa": "ساختار مرور ادبیات",
+  "description": "Organize a set of sources into a literature review outline grouped by theme, with a synthesis table and the gap that justifies the study.",
+  "description_fa": "منابع را بر اساس محور موضوعی در ساختار مرور ادبیات می‌چیند، جدول ترکیب منابع می‌سازد و شکاف پژوهشی را که پژوهش را توجیه می‌کند مشخص می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "research",
+    "education"
+  ],
+  "tags": [
+    "مرور ادبیات",
+    "پیشینه پژوهش",
+    "منابع",
+    "محور موضوعی",
+    "شکاف پژوهش",
+    "پایان‌نامه"
+  ],
+  "features": [
+    "گروه‌بندی منابع بر اساس محور، نه نویسنده",
+    "جدول ترکیب: موضوع، روش، یافته، محدودیت",
+    "ترتیب منطقی محورها از کلی به جزئی",
+    "شکاف پژوهشی و پیوند آن با سؤال",
+    "الگوی پاراگراف ترکیبی به‌جای فهرست خلاصه"
+  ],
+  "example": "بیست مقاله دربارهٔ فرسودگی شغلی پرستاران دارم؛ ساختار فصل پیشینهٔ پایان‌نامه را برایم بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

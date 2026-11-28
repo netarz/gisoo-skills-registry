@@ -1,0 +1,35 @@
+{
+  "id": "conference-agenda",
+  "title": "Conference agenda planner",
+  "title_fa": "برنامه همایش",
+  "description": "Design a conference or seminar schedule with sessions, breaks, speaker slots and buffer time, balanced for audience attention.",
+  "description_fa": "برنامهٔ زمان‌بندی همایش یا سمینار را با نشست‌ها، استراحت‌ها، نوبت سخنرانان و زمان ذخیره می‌چیند تا حواس مخاطب حفظ شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "events",
+    "planning"
+  ],
+  "tags": [
+    "همایش",
+    "برنامهٔ زمان‌بندی",
+    "سمینار",
+    "نشست",
+    "سخنران",
+    "استراحت"
+  ],
+  "features": [
+    "جدول ساعتی نشست‌ها",
+    "استراحت و پذیرایی در جای مناسب",
+    "زمان پرسش و پاسخ برای هر سخنران",
+    "نسخهٔ فشردهٔ یک‌روزه و نسخهٔ دو‌روزه"
+  ],
+  "example": "برای همایش یک‌روزهٔ دانشجویی با شش سخنران و ظرفیت سیصدنفر برنامهٔ ساعتی بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

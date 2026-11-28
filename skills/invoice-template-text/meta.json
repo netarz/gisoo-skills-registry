@@ -1,0 +1,34 @@
+{
+  "id": "invoice-template-text",
+  "title": "Sales invoice fields and layout",
+  "title_fa": "ساختار فاکتور فروش",
+  "description": "List the required and useful fields of a sales invoice, arrange them in a clear layout and check a draft for missing items.",
+  "description_fa": "فیلدهای لازم و مفید فاکتور فروش را فهرست می‌کند، چیدمان روشن می‌دهد و پیش‌نویس کاربر را برای موارد جاافتاده بررسی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "office",
+    "finance"
+  ],
+  "tags": [
+    "فاکتور",
+    "فاکتور فروش",
+    "چیدمان",
+    "اطلاعات خریدار",
+    "جمع کل"
+  ],
+  "features": [
+    "فهرست فیلدهای ضروری و اختیاری",
+    "چیدمان بالا، جدول اقلام و پایین",
+    "فرمول ردیف و جمع کل",
+    "چک‌لیست جاافتادگی‌ها پیش از ارسال"
+  ],
+  "example": "کسب‌وکار کوچک خدماتی دارم و می‌خواهم ساختار یک فاکتور فروش مرتب داشته باشم، چه چیزهایی باید در آن باشد؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

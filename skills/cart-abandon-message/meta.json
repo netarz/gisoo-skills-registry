@@ -1,0 +1,36 @@
+{
+  "id": "cart-abandon-message",
+  "title": "Cart abandonment message",
+  "title_fa": "پیام سبد رهاشده",
+  "description": "Write a sequence of friendly reminder messages for customers who left items in the cart, with reasons, timing and options.",
+  "description_fa": "دنبالهٔ پیام‌های یادآوری دوستانه برای مشتریانی که کالا را در سبد گذاشته و خرید را کامل نکرده‌اند، با زمان‌بندی و پیشنهادهای مناسب می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ecommerce",
+    "marketing"
+  ],
+  "tags": [
+    "سبد رهاشده",
+    "یادآوری خرید",
+    "پیامک",
+    "ایمیل",
+    "بازگرداندن مشتری",
+    "پیام فروش"
+  ],
+  "features": [
+    "سه پیام با فاصلهٔ زمانی مشخص",
+    "نسخهٔ پیامک کوتاه و نسخهٔ ایمیل",
+    "پاسخ به دلیل‌های رایج رها کردن سبد",
+    "پیشنهاد کمک به‌جای فشار",
+    "قاعدهٔ توقف پیام‌ها"
+  ],
+  "example": "مشتری‌هایی که کالا را در سبد می‌گذارند و پرداخت نمی‌کنند را چطور با پیامک و ایمیل برگردانم؟ متن‌هایش را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

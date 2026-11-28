@@ -1,0 +1,35 @@
+{
+  "id": "parent-teacher-note",
+  "title": "Respectful note from teacher to parents",
+  "title_fa": "یادداشت به اولیا",
+  "description": "Draft a clear, respectful message from a teacher to parents about progress, behavior or a concern, with facts, context and a proposed next step.",
+  "description_fa": "پیام روشن و محترمانهٔ معلم به والدین را می‌نویسد؛ واقعیت‌ها را از برداشت جدا می‌کند و در پایان یک همکاری مشخص پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "اولیا",
+    "معلم",
+    "یادداشت",
+    "مدرسه",
+    "رفتار",
+    "پیشرفت تحصیلی"
+  ],
+  "features": [
+    "جدا کردن مشاهدهٔ عینی از تفسیر",
+    "آغاز پیام با یک نکتهٔ مثبت واقعی",
+    "درخواست همکاری مشخص از خانواده",
+    "سه لحن: رسمی، گرم و کوتاه",
+    "پیشنهاد زمان گفت‌وگوی حضوری یا تلفنی"
+  ],
+  "example": "برای مادر علی بنویس که دو هفته است تکالیف ریاضی را نمی‌آورد و حواسش در کلاس پرت است، ولی نمی‌خواهم ناراحت شوند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

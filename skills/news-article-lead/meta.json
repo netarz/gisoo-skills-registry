@@ -1,0 +1,34 @@
+{
+  "id": "news-article-lead",
+  "title": "News lead and headline",
+  "title_fa": "لید خبر",
+  "description": "Write an accurate news lead and headline from supplied facts, answering the key questions in the opening sentences and avoiding claims the facts do not support.",
+  "description_fa": "از واقعیت‌های داده‌شده لید و تیتر خبری دقیق می‌نویسد؛ پرسش‌های اصلی را در جمله‌های اول پاسخ می‌دهد و از ادعای بی‌پشتوانه پرهیز می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "media",
+    "writing"
+  ],
+  "tags": [
+    "لید خبر",
+    "تیتر",
+    "خبرنویسی",
+    "اصل خبر",
+    "هرم وارونه"
+  ],
+  "features": [
+    "لید با پاسخ به چه‌کسی و چه‌چیز و کجا و کی",
+    "سه تیتر با طول و لحن متفاوت",
+    "ترتیب اطلاعات به شیوهٔ هرم وارونه",
+    "بررسی ادعاهای بی‌منبع پیش از انتشار"
+  ],
+  "example": "این اطلاعات را دارم: شهرداری امروز از افتتاح خط جدید مترو خبر داد. لید و تیتر خبر را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

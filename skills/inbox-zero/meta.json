@@ -1,0 +1,34 @@
+{
+  "id": "inbox-zero",
+  "title": "Email inbox triage and reply drafts",
+  "title_fa": "مدیریت ایمیل ورودی",
+  "description": "Sort a batch of emails into act, reply, wait and archive groups and write short draft replies for the ones that need an answer.",
+  "description_fa": "دسته‌ای از ایمیل‌ها را به گروه‌های اقدام، پاسخ، انتظار و بایگانی می‌چیند و برای مواردی که جواب لازم دارند پیش‌نویس کوتاه می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "productivity",
+    "office"
+  ],
+  "tags": [
+    "ایمیل",
+    "صندوق ورودی",
+    "پاسخ سریع",
+    "دسته‌بندی",
+    "بایگانی"
+  ],
+  "features": [
+    "دسته‌بندی هر ایمیل با قاعدهٔ دو دقیقه",
+    "پیش‌نویس پاسخ کوتاه با لحن مناسب",
+    "نشانه‌گذاری فوری‌ها",
+    "برچسب‌ها و قاعده‌های فیلتر پیشنهادی"
+  ],
+  "example": "این بیست ایمیل خوانده‌نشده را دسته‌بندی کن و برای آن‌هایی که جواب می‌خواهند پیش‌نویس بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

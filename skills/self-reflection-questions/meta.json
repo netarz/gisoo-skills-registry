@@ -1,0 +1,34 @@
+{
+  "id": "self-reflection-questions",
+  "title": "Deep self-reflection questions",
+  "title_fa": "پرسش‌های خودشناسی",
+  "description": "Offer a focused set of deep self-reflection questions in themed rounds, with a way to read your own answers and pick one small next step.",
+  "description_fa": "مجموعه‌ای از پرسش‌های عمیق خودشناسی در چند دور موضوعی می‌دهد و روشی برای خواندن پاسخ‌ها و انتخاب یک گام کوچک بعدی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "growth",
+    "lifestyle"
+  ],
+  "tags": [
+    "خودشناسی",
+    "پرسش",
+    "تأمل",
+    "رشد فردی",
+    "خودآگاهی"
+  ],
+  "features": [
+    "پرسش‌ها در سه دور: گذشته، حال، آینده",
+    "سؤال پیگیری برای هر پاسخ سطحی",
+    "روش خواندن الگوهای تکراری در پاسخ‌ها",
+    "یک گام کوچک و قابل‌اجرا در پایان"
+  ],
+  "example": "احساس می‌کنم خودم را درست نمی‌شناسم، چند پرسش عمیق بپرس تا بتوانم دربارهٔ خودم فکر کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

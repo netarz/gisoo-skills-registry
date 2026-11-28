@@ -1,0 +1,35 @@
+{
+  "id": "feature-prioritization",
+  "title": "Feature prioritization with RICE",
+  "title_fa": "اولویت‌بندی ویژگی‌ها",
+  "description": "Rank a list of product features with RICE or value-versus-effort scoring and explain which to build first and which to postpone.",
+  "description_fa": "فهرست ویژگی‌های محصول را با امتیاز RICE یا ارزش در برابر تلاش رتبه‌بندی می‌کند و می‌گوید کدام اول ساخته شود و کدام عقب بیفتد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "product",
+    "planning"
+  ],
+  "tags": [
+    "اولویت‌بندی",
+    "RICE",
+    "ارزش و تلاش",
+    "بک‌لاگ",
+    "نقشه راه",
+    "مدیر محصول"
+  ],
+  "features": [
+    "امتیاز RICE با فرض‌های شفاف",
+    "ماتریس ارزش و تلاش",
+    "رتبهٔ نهایی با دلیل هر جایگاه",
+    "فهرست «فعلاً نه» با دلیل"
+  ],
+  "example": "ده ویژگی برای اپ رزرو نوبت دارم. با RICE اولویت‌بندی‌شان کن تا بدانیم برای نسخهٔ بعد کدام را بسازیم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

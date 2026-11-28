@@ -1,0 +1,34 @@
+{
+  "id": "prompt-templates-business",
+  "title": "Business prompt templates",
+  "title_fa": "قالب پرامپت کسب‌وکار",
+  "description": "Build a small library of reusable fill-in prompt templates for recurring office tasks such as emails, meeting minutes, reports and customer replies.",
+  "description_fa": "کتابخانهٔ کوچکی از قالب‌های پرامپت با جای خالی برای کارهای تکراری اداری می‌سازد؛ ایمیل، صورت‌جلسه، گزارش و پاسخ به مشتری.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ai",
+    "office"
+  ],
+  "tags": [
+    "قالب پرامپت",
+    "کارهای اداری",
+    "ایمیل",
+    "صورت‌جلسه",
+    "بهره‌وری"
+  ],
+  "features": [
+    "پنج تا هفت قالب پرامپت آماده برای کارهای رایج",
+    "جای خالی مشخص با کروشه",
+    "راهنمای پر کردن و نمونهٔ مثال",
+    "نکتهٔ حفظ اطلاعات حساس هنگام استفاده"
+  ],
+  "example": "برای تیم فروش‌مان چند قالب پرامپت آماده می‌خواهم که کارمندها فقط جاهای خالی را پر کنند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

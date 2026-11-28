@@ -1,0 +1,36 @@
+{
+  "id": "outage-status-message",
+  "title": "Outage notice",
+  "title_fa": "اطلاعیه قطعی سرویس",
+  "description": "Write clear status messages for a service outage or degradation: first notice, updates and the final resolution note.",
+  "description_fa": "پیام‌های وضعیت قطعی یا اختلال سرویس را می‌نویسد؛ اطلاعیهٔ اول، به‌روزرسانی‌های میانی و یادداشت پایانی پس از رفع مشکل.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "support",
+    "business"
+  ],
+  "tags": [
+    "قطعی سرویس",
+    "اطلاعیه",
+    "صفحهٔ وضعیت",
+    "اختلال",
+    "ارتباط با مشتری",
+    "رفع مشکل"
+  ],
+  "features": [
+    "اطلاعیهٔ اول در پنج جمله",
+    "قالب ثابت به‌روزرسانی با ساعت",
+    "توضیح تأثیر برای کاربران",
+    "یادداشت پایانی با علت و پیشگیری",
+    "نسخهٔ کوتاه برای شبکه‌های اجتماعی"
+  ],
+  "example": "سرویس ما از ساعت ده صبح اختلال دارد و پرداخت‌ها انجام نمی‌شود، اطلاعیهٔ وضعیت برای کاربران بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "event-promo-post",
+  "title": "Event promotion post",
+  "title_fa": "متن تبلیغ رویداد",
+  "description": "Write a promotional post and short messages that announce an event clearly, with a reason to attend, key details and a call to register.",
+  "description_fa": "پست و پیام کوتاه برای معرفی رویداد می‌نویسد؛ با دلیل شرکت، اطلاعات کلیدی و دعوت روشن به ثبت‌نام.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "events",
+    "marketing"
+  ],
+  "tags": [
+    "تبلیغ رویداد",
+    "فراخوان",
+    "پست اینستاگرام",
+    "پیام تلگرام",
+    "ثبت‌نام",
+    "معرفی همایش"
+  ],
+  "features": [
+    "پست بلند برای صفحهٔ اجتماعی",
+    "پیام کوتاه برای کانال و گروه",
+    "سه عنوان جایگزین",
+    "برنامهٔ یادآوری پیش از رویداد"
+  ],
+  "example": "برای کارگاه یک‌روزهٔ عکاسی موبایل پستی بنویس که مخاطب جوان را به ثبت‌نام ترغیب کند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

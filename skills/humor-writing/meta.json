@@ -1,0 +1,35 @@
+{
+  "id": "humor-writing",
+  "title": "Humor and satire writing",
+  "title_fa": "نوشتن طنز",
+  "description": "Develop a humorous piece or headline by finding an exaggeration or contrast in a situation, aiming at behavior and ideas rather than at people.",
+  "description_fa": "برای متن طنز یا تیتر خنده‌دار، تضاد یا اغراق را در موقعیت پیدا می‌کند و شوخی را به رفتار و ایده می‌زند، نه به آدم‌ها.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "creative",
+    "writing"
+  ],
+  "tags": [
+    "طنز",
+    "شوخی",
+    "تیتر طنز",
+    "اغراق",
+    "طنزنویسی",
+    "متن خنده‌دار"
+  ],
+  "features": [
+    "چند ایدهٔ طنز از یک موقعیت روزمره",
+    "تیترهای کوتاه با ساختار شوخی",
+    "بازنویسی برای ضرب‌آهنگ بهتر",
+    "مرز روشن میان نقد و تمسخر"
+  ],
+  "example": "برای خبرنامهٔ شرکت یک متن طنز دربارهٔ جلسه‌های بی‌پایان روزهای کاری بنویس، بدون اینکه کسی ناراحت شود",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

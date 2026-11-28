@@ -1,0 +1,34 @@
+{
+  "id": "structured-output-format",
+  "title": "Structured output request",
+  "title_fa": "قالب خروجی ساخت‌یافته",
+  "description": "Phrase a request so an AI assistant returns a table, list or fixed-field record that can be pasted into a sheet or document without cleanup.",
+  "description_fa": "درخواست را طوری می‌نویسد که دستیار هوشمند خروجی را در جدول، فهرست یا رکورد با فیلد ثابت بدهد و بتوان بی‌اصلاح در صفحه‌گسترده یا سند گذاشت.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ai",
+    "data"
+  ],
+  "tags": [
+    "خروجی ساخت‌یافته",
+    "جدول",
+    "قالب پاسخ",
+    "فیلد",
+    "صفحه‌گسترده"
+  ],
+  "features": [
+    "تعریف ستون‌ها و نوع هر ستون",
+    "نمونهٔ یک سطر برای تثبیت قالب",
+    "قاعدهٔ مقدار خالی و نامعلوم",
+    "قالب‌های جدول، فهرست و فیلد کلید و مقدار"
+  ],
+  "example": "می‌خواهم از متن چند آگهی استخدام، عنوان شغل و شهر و حقوق را در جدول دربیاورم، درخواست را طوری بنویس که خروجی مرتب بیاید",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

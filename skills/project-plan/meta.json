@@ -1,0 +1,34 @@
+{
+  "id": "project-plan",
+  "title": "Project plan with phases and deliverables",
+  "title_fa": "برنامهٔ پروژه با فاز و تحویل",
+  "description": "Build a project plan with goal, scope, phases, tasks, owners, deliverables, risks and milestones that a small team can follow.",
+  "description_fa": "برنامهٔ پروژه را با هدف، دامنه، فازها، وظایف، مسئول‌ها، تحویل‌ها، ریسک‌ها و نقاط عطف می‌سازد تا یک تیم کوچک بتواند دنبالش کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "planning",
+    "business"
+  ],
+  "tags": [
+    "برنامهٔ پروژه",
+    "فاز",
+    "تحویل",
+    "ریسک",
+    "نقطهٔ عطف"
+  ],
+  "features": [
+    "بیان هدف و دامنه در یک صفحه",
+    "فازبندی با تحویل مشخص",
+    "مسئول و مهلت برای هر وظیفه",
+    "فهرست ریسک‌ها با واکنش"
+  ],
+  "example": "می‌خواهیم در سه ماه فروشگاه اینترنتی راه بیندازیم؛ تیم ما چهار نفر است. یک برنامهٔ پروژه بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

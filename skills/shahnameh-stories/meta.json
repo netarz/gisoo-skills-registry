@@ -1,0 +1,35 @@
+{
+  "id": "shahnameh-stories",
+  "title": "Shahnameh stories retold",
+  "title_fa": "داستان‌های شاهنامه",
+  "description": "Retell a story from the Shahnameh in simple modern Persian with its characters, turning points and meaning, for readers of different ages.",
+  "description_fa": "یکی از داستان‌های شاهنامه را به فارسی روان بازمی‌گوید و شخصیت‌ها، نقطهٔ عطف‌ها و پیام آن را متناسب با سن خواننده می‌آورد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "culture",
+    "creative"
+  ],
+  "tags": [
+    "شاهنامه",
+    "فردوسی",
+    "رستم و سهراب",
+    "داستان‌های ایرانی",
+    "بازگویی",
+    "اسطوره"
+  ],
+  "features": [
+    "بازگویی ساده و پیوسته",
+    "معرفی شخصیت‌ها در چند خط",
+    "نقطه‌های عطف داستان",
+    "نسخهٔ کوتاه و نسخهٔ مناسب کودک"
+  ],
+  "example": "داستان رستم و سهراب را برای بچهٔ ده‌ساله ساده تعریف کن و بگو چرا این‌قدر غم‌انگیز است",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "formal-written-persian",
+  "title": "Colloquial to standard written Persian",
+  "title_fa": "تبدیل محاوره به نوشتاری",
+  "description": "Rewrite spoken-style Persian into standard written Persian, with consistent verb forms and vocabulary, preserving the meaning and the author's voice.",
+  "description_fa": "متن محاوره‌ای را به فارسی معیار نوشتاری بازمی‌گرداند؛ فعل‌ها و واژه‌ها یکدست می‌شوند و معنا و صدای نویسنده حفظ می‌شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "editing-fa",
+    "writing"
+  ],
+  "tags": [
+    "محاوره",
+    "نوشتاری",
+    "فارسی معیار",
+    "ویرایش",
+    "گفتار به نوشتار",
+    "رسمی"
+  ],
+  "features": [
+    "تبدیل فعل‌های گفتاری مثل «میره» به «می‌رود»",
+    "واژه‌های محاوره‌ای و جایگزین‌هایشان",
+    "حفظ معنا و احساس متن",
+    "فهرست تغییرهای عمده برای بازبینی"
+  ],
+  "example": "این پیام صوتی را که پیاده کرده‌ام به متن نوشتاری مرتب تبدیل کن: «بچه‌ها میگم فردا جلسه رو بندازیم عصر چون نمیرسم»",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

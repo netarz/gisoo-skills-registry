@@ -1,0 +1,35 @@
+{
+  "id": "competitor-analysis",
+  "title": "Competitor analysis table",
+  "title_fa": "تحلیل رقبا و جدول مقایسه",
+  "description": "Build a structured comparison of direct and indirect competitors across offer, price position, channels and weaknesses, then find openings.",
+  "description_fa": "رقبای مستقیم و غیرمستقیم را بر پایهٔ محصول، جایگاه قیمتی، کانال فروش و ضعف‌ها مقایسه می‌کند و فرصت‌های بازمانده را نشان می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "business",
+    "marketing"
+  ],
+  "tags": [
+    "رقبا",
+    "تحلیل رقابتی",
+    "جدول مقایسه",
+    "جایگاه‌یابی",
+    "SWOT",
+    "فرصت بازار"
+  ],
+  "features": [
+    "تفکیک رقیب مستقیم، جایگزین و رقیب بالقوه",
+    "جدول مقایسهٔ هم‌معیار",
+    "شناسایی شکاف‌های بازار",
+    "فهرست اقدام‌های پیشنهادی برای تمایز"
+  ],
+  "example": "کلاس آنلاین زبان انگلیسی برای کودکان راه می‌اندازم. پنج رقیب را با هم مقایسه کن و بگو چه جای خالی‌ای هست",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

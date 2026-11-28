@@ -1,0 +1,34 @@
+{
+  "id": "habit-builder",
+  "title": "Tiny habit design",
+  "title_fa": "ساخت عادت کوچک",
+  "description": "Design one small habit with a clear trigger, a tiny version of the action, an immediate reward and a plan for missed days.",
+  "description_fa": "یک عادت کوچک را با نشانهٔ روشن، نسخهٔ بسیار کوچک کار، پاداش فوری و برنامه برای روزهای ازدست‌رفته طراحی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "productivity",
+    "growth"
+  ],
+  "tags": [
+    "عادت",
+    "نشانه",
+    "پاداش",
+    "عادت کوچک",
+    "پیگیری"
+  ],
+  "features": [
+    "چسباندن عادت به یک رفتار موجود",
+    "نسخهٔ دو دقیقه‌ای عادت",
+    "طراحی محیط برای آسان‌شدن شروع",
+    "قاعدهٔ «هرگز دو روز پشت‌سرهم از دست ندهید»"
+  ],
+  "example": "می‌خواهم هر روز بیست دقیقه کتاب بخوانم ولی همیشه ول می‌کنم. یک برنامهٔ عادت‌سازی برایم بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

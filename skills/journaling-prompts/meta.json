@@ -1,0 +1,34 @@
+{
+  "id": "journaling-prompts",
+  "title": "Daily journaling prompts",
+  "title_fa": "پرسش‌های روزانهٔ دفتر خاطرات",
+  "description": "Give daily journaling prompts by mood and time available, with a five-minute structure and a weekly review question to turn writing into a habit.",
+  "description_fa": "بر اساس حال و زمان کاربر پرسش‌های روزانهٔ نوشتن می‌دهد؛ ساختار پنج‌دقیقه‌ای و پرسش مرور هفتگی تا نوشتن به عادت تبدیل شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "growth",
+    "lifestyle"
+  ],
+  "tags": [
+    "دفتر خاطرات",
+    "نوشتن روزانه",
+    "عادت",
+    "پرسش",
+    "مرور هفتگی"
+  ],
+  "features": [
+    "ساختار پنج‌دقیقه‌ای برای روزهای شلوغ",
+    "پرسش‌های مخصوص صبح و شب",
+    "پرسش‌های ویژه برای روزهای سخت",
+    "مرور هفتگی و یافتن الگو"
+  ],
+  "example": "می‌خواهم هر شب چند دقیقه در دفتر بنویسم ولی نمی‌دانم از کجا شروع کنم، پرسش‌های روزانه بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

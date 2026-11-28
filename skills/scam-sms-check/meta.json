@@ -1,0 +1,34 @@
+{
+  "id": "scam-sms-check",
+  "title": "Suspicious SMS and link checklist",
+  "title_fa": "بررسی پیامک مشکوک",
+  "description": "Run a short checklist on a received SMS and its link, covering sender, wording, link shape and requested action, and return a clear verdict.",
+  "description_fa": "پیامک و لینک آن را با چک‌لیست کوتاه بررسی می‌کند؛ فرستنده، لحن، شکل آدرس و کاری که از شما می‌خواهند؛ و نتیجه را روشن می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "security"
+  ],
+  "tags": [
+    "پیامک مشکوک",
+    "لینک کوتاه",
+    "سرشماره",
+    "کلاهبرداری",
+    "چک‌لیست",
+    "امنیت"
+  ],
+  "features": [
+    "چک‌لیست هفت‌سؤالی برای هر پیامک",
+    "بررسی سرشمارهٔ فرستنده و شکل لینک",
+    "تشخیص لینک کوتاه‌شده و دامنهٔ ناآشنا",
+    "پاسخ آماده برای پیامک‌های رایج جعلی"
+  ],
+  "example": "پیامکی رسیده با یک لینک کوتاه که می‌گوید بستهٔ پستی‌ام برگشت خورده، باید روی لینک بزنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

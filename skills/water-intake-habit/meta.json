@@ -1,0 +1,34 @@
+{
+  "id": "water-intake-habit",
+  "title": "Drinking water habit builder",
+  "title_fa": "عادت نوشیدن آب در طول روز",
+  "description": "Design a simple daily water routine with anchor moments, a visible tracking method and fixes for common reasons people forget to drink.",
+  "description_fa": "برنامهٔ ساده‌ای برای نوشیدن آب در طول روز می‌چیند؛ با نشانه‌های ثابت، روش ثبت و راه‌حل برای فراموشی‌های رایج.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "health",
+    "growth"
+  ],
+  "tags": [
+    "آب",
+    "نوشیدن آب",
+    "عادت",
+    "یادآور",
+    "سلامت روزانه"
+  ],
+  "features": [
+    "ساعت‌های لنگر مثل بعد از بیدار شدن و قبل از غذا",
+    "روش ثبت با بطری علامت‌دار یا ردیف تیک",
+    "راه‌حل برای فراموشی و بی‌میلی به آب",
+    "تنظیم برنامه برای محل کار یا بیرون از خانه"
+  ],
+  "example": "وقتی سر کار می‌نشینم کل روز آب نمی‌خورم و عصر سردرد می‌گیرم، برنامه‌ای برای عادت آب‌خوردن بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

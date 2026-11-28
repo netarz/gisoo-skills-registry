@@ -1,0 +1,35 @@
+{
+  "id": "differentiated-instruction",
+  "title": "Differentiated lesson adaptation",
+  "title_fa": "آموزش متنوع",
+  "description": "Adapt one lesson for students at different levels, with tiered tasks, support options and extension challenges for the same goal.",
+  "description_fa": "یک درس را برای دانش‌آموزان با سطح‌های متفاوت تطبیق می‌دهد؛ تکلیف‌های سه‌سطحی، حمایت‌های لازم و چالش‌های تکمیلی را برای یک هدف مشترک می‌چیند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "آموزش متنوع",
+    "سطح‌بندی",
+    "کلاس ناهمگن",
+    "تکلیف",
+    "حمایت آموزشی",
+    "معلم"
+  ],
+  "features": [
+    "سه سطح تکلیف برای یک هدف مشترک",
+    "ابزارهای حمایتی برای دانش‌آموز ضعیف‌تر",
+    "چالش تکمیلی برای دانش‌آموز پیشرفته",
+    "روش‌های مختلف سنجش درک",
+    "راهکار مدیریت زمان در کلاس چندسطحی"
+  ],
+  "example": "درس خواندن و درک مطلب پایهٔ پنجم را طوری تطبیق بده که برای بچه‌هایی که روان نمی‌خوانند و برای تیزهوش‌ها هم مناسب باشد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

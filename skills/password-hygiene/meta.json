@@ -1,0 +1,35 @@
+{
+  "id": "password-hygiene",
+  "title": "Password hygiene guide",
+  "title_fa": "رمز عبور امن",
+  "description": "Teach safe habits for choosing, storing and protecting passwords and accounts, including passphrases, password managers and two-step verification.",
+  "description_fa": "عادت‌های درست انتخاب، نگهداری و محافظت از رمز عبور و حساب‌ها را آموزش می‌دهد: عبارت عبور، مدیر رمز و تأیید دومرحله‌ای.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "security",
+    "daily-life"
+  ],
+  "tags": [
+    "رمز عبور",
+    "امنیت حساب",
+    "تأیید دومرحله‌ای",
+    "مدیر رمز",
+    "فیشینگ",
+    "حساب کاربری"
+  ],
+  "features": [
+    "ساخت عبارت عبور قوی و قابل‌حفظ",
+    "معرفی مدیر رمز و روش استفاده",
+    "راه‌اندازی تأیید دومرحله‌ای",
+    "چک‌لیست بررسی و تمیزکاری حساب‌ها"
+  ],
+  "example": "رمز تمام حساب‌هایم تقریباً یکی است؛ بگو چطور رمزهایم را امن و قابل‌حفظ کنم و از کجا شروع کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

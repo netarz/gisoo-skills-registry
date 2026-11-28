@@ -1,0 +1,36 @@
+{
+  "id": "delay-apology-customer",
+  "title": "Delay notice",
+  "title_fa": "اطلاع‌رسانی تأخیر",
+  "description": "Write an honest notice to a customer about a delayed order or delivery, with apology, cause, new time and options.",
+  "description_fa": "پیام صادقانهٔ تأخیر سفارش یا تحویل را می‌نویسد؛ با عذرخواهی، علت، زمان جدید و گزینه‌هایی که مشتری می‌تواند انتخاب کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "support",
+    "ecommerce"
+  ],
+  "tags": [
+    "تأخیر سفارش",
+    "عذرخواهی",
+    "اطلاع‌رسانی",
+    "تحویل",
+    "پیام مشتری",
+    "زمان جدید"
+  ],
+  "features": [
+    "پیام کوتاه برای پیامک و نسخهٔ کامل ایمیل",
+    "علت واقعی بدون بهانه‌تراشی",
+    "زمان جدید با شرط روشن",
+    "گزینه‌های مشتری مانند لغو یا ادامه",
+    "پیام پیگیری بعد از تحویل"
+  ],
+  "example": "سفارش‌های این هفته به‌خاطر کمبود موجودی انبار سه روز دیر می‌رسند، پیام اطلاع‌رسانی به مشتری‌ها را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

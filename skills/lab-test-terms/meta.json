@@ -1,0 +1,34 @@
+{
+  "id": "lab-test-terms",
+  "title": "Lab report terms explainer",
+  "title_fa": "معنی اصطلاحات برگهٔ آزمایش",
+  "description": "Explain in plain Persian what the terms and columns on a lab report mean in general, and prepare questions for the doctor, without interpreting the results.",
+  "description_fa": "معنی عمومی واژه‌ها و ستون‌های برگهٔ آزمایش را ساده توضیح می‌دهد و پرسش‌هایی برای پزشک آماده می‌کند؛ نتیجهٔ شما را تفسیر نمی‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "health",
+    "education"
+  ],
+  "tags": [
+    "آزمایش خون",
+    "اصطلاحات",
+    "برگه آزمایش",
+    "پزشک",
+    "واحد اندازه‌گیری"
+  ],
+  "features": [
+    "توضیح ساده هر واژه با مثال روزمره",
+    "شرح ستون‌های نتیجه، واحد و بازهٔ مرجع",
+    "فرق «خارج از بازهٔ مرجع» با «بیماری»",
+    "فهرست پرسش برای پرسیدن از پزشک"
+  ],
+  "example": "روی برگهٔ آزمایشم نوشته CBC و ESR و بغلش H، یعنی چه؟ فقط معنی کلمه‌ها را بگو",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

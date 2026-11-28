@@ -1,0 +1,35 @@
+{
+  "id": "woocommerce-setup",
+  "title": "WooCommerce store setup checklist",
+  "title_fa": "راه‌اندازی ووکامرس",
+  "description": "Provide an ordered checklist for launching a WooCommerce store: settings, products, shipping, payment, legal pages and a pre-launch test order.",
+  "description_fa": "چک‌لیست مرتب راه‌اندازی فروشگاه ووکامرس را می‌دهد؛ از تنظیمات پایه، محصول، ارسال و پرداخت تا صفحه‌های قانونی و سفارش آزمایشی پیش از افتتاح.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "web",
+    "ecommerce"
+  ],
+  "tags": [
+    "ووکامرس",
+    "فروشگاه",
+    "راه‌اندازی",
+    "پرداخت",
+    "ارسال",
+    "چک‌لیست"
+  ],
+  "features": [
+    "ترتیب درست کارها از تنظیم پایه تا افتتاح",
+    "الگوی ثبت محصول ساده و متغیر",
+    "تنظیم مناطق ارسال و روش‌های پرداخت",
+    "سفارش آزمایشی و چک‌لیست پیش از انتشار"
+  ],
+  "example": "می‌خواهم با ووکامرس فروشگاه لوازم دستباف راه بیندازم؛ یک چک‌لیست مرتب از صفر تا اولین سفارش بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

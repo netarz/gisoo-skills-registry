@@ -1,0 +1,36 @@
+{
+  "id": "objection-handling",
+  "title": "Handling price and timing objections",
+  "title_fa": "پاسخ به اعتراض‌های «گرانه» و «بعداً»",
+  "description": "Practice principled responses to common sales objections by finding the real reason behind them, then acknowledging, exploring and answering honestly.",
+  "description_fa": "پاسخ‌های اصولی به اعتراض‌های رایج مشتری مثل «گرانه» و «بعداً خبر می‌دهم» را با پیدا کردن دلیل واقعی، تأیید، پرسش و پاسخ صادقانه تمرین می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "sales",
+    "business"
+  ],
+  "tags": [
+    "اعتراض مشتری",
+    "گرانه",
+    "بعداً",
+    "چانه‌زنی",
+    "مذاکره فروش",
+    "تمرین فروش"
+  ],
+  "features": [
+    "چهارقدم تأیید، پرسش، پاسخ، قدم بعدی",
+    "تفکیک اعتراض واقعی از بهانه",
+    "پاسخ‌های آماده برای شش اعتراض رایج",
+    "تمرین نقش‌آفرینی",
+    "هشدار به ادعاهای نادرست"
+  ],
+  "example": "مشتری‌ها می‌گویند «گرانه» یا «بعداً خبرتون می‌کنم». چطور محترمانه پاسخ بدهم که بی‌صداقتی هم نکنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

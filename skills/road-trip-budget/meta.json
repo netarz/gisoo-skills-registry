@@ -1,0 +1,35 @@
+{
+  "id": "road-trip-budget",
+  "title": "Road trip cost estimate",
+  "title_fa": "هزینه سفر جاده‌ای",
+  "description": "Estimate the cost of a road trip by breaking it into fuel, lodging, food, tolls and a buffer, using the user's own prices and the route length.",
+  "description_fa": "هزینهٔ سفر جاده‌ای را به سوخت، اقامت، غذا، عوارض و ذخیرهٔ اضطراری تقسیم می‌کند و با قیمت‌ها و طول مسیری که کاربر می‌دهد جمع می‌زند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "daily-life",
+    "finance"
+  ],
+  "tags": [
+    "بودجهٔ سفر",
+    "سوخت",
+    "عوارض",
+    "اقامت",
+    "سفر جاده‌ای",
+    "تقسیم هزینه"
+  ],
+  "features": [
+    "فرمول مصرف سوخت بر پایهٔ طول مسیر",
+    "برآورد اقامت و غذا برای هر نفر",
+    "جدا کردن ذخیرهٔ اضطراری",
+    "سهم هر نفر در سفر گروهی"
+  ],
+  "example": "تهران تا شیراز و برگشت با سه دوستم می‌روم. بنزین، اقامت و غذا چقدر خرج دارد؟ کمک کن بودجه ببندم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

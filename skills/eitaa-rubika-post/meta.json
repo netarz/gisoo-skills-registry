@@ -1,0 +1,36 @@
+{
+  "id": "eitaa-rubika-post",
+  "title": "Posts for Eitaa and Rubika",
+  "title_fa": "پست ایتا و روبیکا",
+  "description": "Adapt a message for Iranian messengers Eitaa and Rubika, matching audience habits, format limits and a clear action.",
+  "description_fa": "متن را برای پیام‌رسان‌های داخلی ایتا و روبیکا تطبیق می‌دهد؛ با لحن مخاطب، قالب مناسب و دعوت به اقدام روشن.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "social",
+    "marketing"
+  ],
+  "tags": [
+    "ایتا",
+    "روبیکا",
+    "پیام‌رسان داخلی",
+    "پست کانال",
+    "بازنویسی",
+    "مخاطب ایرانی"
+  ],
+  "features": [
+    "بازنویسی یک پیام برای دو پیام‌رسان",
+    "تطبیق لحن با مخاطب هر پلتفرم",
+    "قالب‌بندی ساده و سازگار",
+    "دعوت به اقدام بدون وابستگی به قابلیت خاص",
+    "یادآوری بررسی ویژگی‌های روز پلتفرم"
+  ],
+  "example": "متن آگهی دورهٔ آموزش خیاطی‌ام را برای کانال ایتا و روبیکا مناسب‌سازی کن؛ مخاطب‌ها بیشتر خانم‌های شهرستانی هستند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

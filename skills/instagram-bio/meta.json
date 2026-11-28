@@ -1,0 +1,36 @@
+{
+  "id": "instagram-bio",
+  "title": "Instagram bio for a business page",
+  "title_fa": "بیوگرافی پیج",
+  "description": "Write a short, clear Instagram bio that states what the page offers, for whom, with a proof point and a next step.",
+  "description_fa": "بیوی کوتاه و گویا برای صفحهٔ کسب‌وکار می‌نویسد که بگوید چه می‌کنید، برای چه کسی، چه نشانهٔ اعتباری دارید و مخاطب چه کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "social",
+    "marketing"
+  ],
+  "tags": [
+    "بیو",
+    "بیوگرافی",
+    "اینستاگرام",
+    "صفحه کسب‌وکار",
+    "معرفی پیج",
+    "لینک بیو"
+  ],
+  "features": [
+    "سه گزینه با فرمول روشن",
+    "جای نام و فیلد نام برای جستجو",
+    "یک نشانهٔ اعتبار واقعی",
+    "دعوت به اقدام و لینک",
+    "پیشنهاد هایلایت‌های ثابت"
+  ],
+  "example": "صفحهٔ من لوازم آرایشی ارگانیک را از تهران ارسال می‌کند؛ بیوی کوتاه برایش بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "survey-analysis",
+  "title": "Survey results analysis",
+  "title_fa": "تحلیل نتایج نظرسنجی",
+  "description": "Turn raw survey responses into clear findings by cleaning answers, summarizing closed questions, coding open text and reporting with caveats.",
+  "description_fa": "پاسخ‌های خام نظرسنجی را به یافته‌های روشن تبدیل می‌کند؛ پاسخ‌ها را مرتب می‌کند، پرسش‌های بسته را خلاصه می‌کند، پاسخ‌های بازِ متنی را دسته‌بندی می‌کند و محدودیت‌ها را می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "data",
+    "research"
+  ],
+  "tags": [
+    "نظرسنجی",
+    "تحلیل",
+    "پرسشنامه",
+    "یافته",
+    "دسته‌بندی",
+    "گزارش"
+  ],
+  "features": [
+    "بررسی کیفیت پاسخ‌ها پیش از تحلیل",
+    "خلاصهٔ پرسش‌های بسته با درصد و تعداد",
+    "دسته‌بندی پاسخ‌های متنی باز",
+    "یافته‌ها همراه با محدودیت و پیشنهاد اقدام"
+  ],
+  "example": "۸۰ پاسخ نظرسنجی رضایت مشتریان دارم؛ کمک کن یافته‌های اصلی و پیشنهادهایش را دربیاورم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

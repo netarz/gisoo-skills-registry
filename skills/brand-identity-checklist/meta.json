@@ -1,0 +1,35 @@
+{
+  "id": "brand-identity-checklist",
+  "title": "Visual brand identity checklist",
+  "title_fa": "چک‌لیست هویت بصری",
+  "description": "Audit or plan a brand's visual identity with a checklist covering logo, color, type, imagery, layout, templates and usage rules.",
+  "description_fa": "هویت بصری برند را با فهرستی از لوگو، رنگ، فونت، تصویر، قالب‌ها و قوانین استفاده بررسی یا برنامه‌ریزی می‌کند و کمبودها را می‌یابد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "design",
+    "business"
+  ],
+  "tags": [
+    "هویت بصری",
+    "راهنمای برند",
+    "چک‌لیست",
+    "یکپارچگی برند",
+    "قالب‌ها",
+    "استایل گاید"
+  ],
+  "features": [
+    "چک‌لیست هشت‌بخشی هویت بصری",
+    "امتیاز کامل، ناقص یا ندارد برای هر مورد",
+    "اولویت‌بندی کمبودها",
+    "قالب سند راهنمای برند یک‌صفحه‌ای"
+  ],
+  "example": "برند ما لوگو و رنگ دارد ولی هر کسی چیزی می‌سازد. چک‌لیست هویت بصری بده تا ببینیم چه کم داریم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

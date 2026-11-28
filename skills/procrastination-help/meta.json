@@ -1,0 +1,33 @@
+{
+  "id": "procrastination-help",
+  "title": "Overcoming procrastination",
+  "title_fa": "غلبه بر اهمال‌کاری",
+  "description": "Find why the user keeps postponing a task, remove the specific obstacle and define a tiny first step to start within ten minutes.",
+  "description_fa": "دلیل عقب‌انداختن یک کار را پیدا می‌کند، مانع مشخص را برمی‌دارد و یک قدم بسیار کوچک برای شروع در ده دقیقهٔ آینده می‌سازد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "اهمال‌کاری",
+    "شروع کار",
+    "قدم کوچک",
+    "مانع",
+    "تمرکز"
+  ],
+  "features": [
+    "تشخیص علت: ابهام، ترس، خستگی یا بی‌ارزشی",
+    "کوچک‌کردن کار تا قدم دو دقیقه‌ای",
+    "طراحی محیط و زمان شروع",
+    "برنامهٔ جبران بدون سرزنش"
+  ],
+  "example": "دو هفته است باید گزارش پایان‌نامه را شروع کنم و هر بار طفره می‌روم. کمکم کن امروز شروعش کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

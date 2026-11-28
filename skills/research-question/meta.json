@@ -1,0 +1,35 @@
+{
+  "id": "research-question",
+  "title": "Research question and hypothesis refiner",
+  "title_fa": "فرمول‌بندی سؤال پژوهش",
+  "description": "Turn a vague topic into a focused, testable research question and hypothesis, checking scope, variables and feasibility.",
+  "description_fa": "موضوع کلی را به سؤال پژوهشی دقیق و فرضیهٔ آزمون‌پذیر تبدیل می‌کند و دامنه، متغیرها و امکان‌پذیری آن را می‌سنجد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "research"
+  ],
+  "tags": [
+    "سؤال پژوهش",
+    "فرضیه",
+    "متغیر",
+    "بیان مسئله",
+    "پایان‌نامه",
+    "روش پژوهش"
+  ],
+  "features": [
+    "تبدیل موضوع کلی به سؤال دقیق",
+    "تعریف متغیرها و جامعه",
+    "فرضیهٔ قابل آزمون با جهت مشخص",
+    "بررسی امکان‌پذیری: داده، زمان، ابزار",
+    "سه گزینهٔ جایگزین با دامنهٔ کوچک‌تر"
+  ],
+  "example": "می‌خواهم دربارهٔ تأثیر شبکه‌های اجتماعی بر دانش‌آموزان پژوهش کنم ولی موضوعم کلی است؛ کمک کن سؤال دقیق بسازم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

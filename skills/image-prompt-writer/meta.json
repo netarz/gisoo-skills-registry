@@ -1,0 +1,35 @@
+{
+  "id": "image-prompt-writer",
+  "title": "Image generation prompt writer",
+  "title_fa": "نوشتن پرامپت تصویر",
+  "description": "Write precise prompts for AI image tools by specifying subject, setting, style, composition, light and constraints, with variants and a revision loop.",
+  "description_fa": "برای ابزارهای تولید تصویر پرامپت دقیق می‌نویسد؛ سوژه، محیط، سبک، ترکیب‌بندی، نور و محدودیت‌ها را می‌گوید و نسخه‌های جایگزین و راه اصلاح می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "design",
+    "ai"
+  ],
+  "tags": [
+    "پرامپت تصویر",
+    "تولید تصویر",
+    "هوش مصنوعی",
+    "سبک بصری",
+    "ترکیب‌بندی",
+    "اصلاح تصویر"
+  ],
+  "features": [
+    "ساختار شش‌قسمتی پرامپت",
+    "سه نسخه با درجهٔ متفاوت واقع‌گرایی",
+    "فهرست «نباید» برای جلوگیری از خطاهای رایج",
+    "حلقهٔ اصلاح بر پایهٔ نتیجهٔ اول"
+  ],
+  "example": "می‌خواهم برای کاور پادکست آموزش آشپزی یک تصویر بسازم. پرامپت دقیق بنویس که با ابزار تولید تصویر کار کند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

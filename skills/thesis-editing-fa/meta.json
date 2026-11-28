@@ -1,0 +1,35 @@
+{
+  "id": "thesis-editing-fa",
+  "title": "Thesis chapter editing",
+  "title_fa": "ویرایش فصل پایان‌نامه",
+  "description": "Edit a thesis chapter for scientific Persian style, consistent terms, citation format and logical flow, and flag gaps for the author.",
+  "description_fa": "فصل پایان‌نامه را از نظر نگارش علمی، یکدستی اصطلاح‌ها، قالب ارجاع و پیوستگی استدلال ویرایش می‌کند و کمبودها را به نویسنده گوشزد می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "editing-fa",
+    "research"
+  ],
+  "tags": [
+    "پایان‌نامه",
+    "ویرایش علمی",
+    "ارجاع‌دهی",
+    "نگارش علمی",
+    "فصل",
+    "دانشگاه"
+  ],
+  "features": [
+    "ویرایش لحن علمی و مجهول‌های نابه‌جا",
+    "یکدستی اصطلاح‌ها و اختصارها",
+    "کنترل قالب ارجاع‌ها و منبع‌ها",
+    "فهرست شکاف‌های استدلالی برای نویسنده"
+  ],
+  "example": "فصل دوم پایان‌نامه‌ام را ویرایش کن؛ نگارش علمی‌اش ضعیف است و اصطلاح‌هایش یکدست نیست",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

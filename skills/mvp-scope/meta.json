@@ -1,0 +1,35 @@
+{
+  "id": "mvp-scope",
+  "title": "MVP scope definition",
+  "title_fa": "دامنه محصول اولیه",
+  "description": "Define the smallest shippable version of a product by cutting features against one core promise and a testable learning goal.",
+  "description_fa": "کوچک‌ترین نسخهٔ قابل‌ارائهٔ محصول را با یک وعدهٔ اصلی و هدف یادگیری قابل‌آزمون تعریف می‌کند و مشخص می‌کند چه چیزی عمداً حذف شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "product",
+    "business"
+  ],
+  "tags": [
+    "MVP",
+    "محصول حداقلی",
+    "دامنه",
+    "حذف ویژگی",
+    "فرضیه",
+    "استارتاپ"
+  ],
+  "features": [
+    "وعدهٔ اصلی محصول در یک جمله",
+    "فهرست ضروری، بعداً و هرگز",
+    "فرضیه و معیار قبول یا رد آزمایش",
+    "برنامهٔ هفته‌به‌هفتهٔ ساخت نسخهٔ اول"
+  ],
+  "example": "می‌خواهم اپ سفارش غذای خانگی بسازم. فهرست ویژگی‌هایم ۲۰ تاست؛ MVP را چطور تعریف کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

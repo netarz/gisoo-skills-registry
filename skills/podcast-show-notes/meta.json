@@ -1,0 +1,34 @@
+{
+  "id": "podcast-show-notes",
+  "title": "Podcast show notes",
+  "title_fa": "یادداشت‌های قسمت پادکست",
+  "description": "Turn an episode transcript or outline into show notes with a summary, timestamps, key takeaways and a list of mentioned resources.",
+  "description_fa": "از رونوشت یا طرح قسمت، یادداشت‌های قسمت می‌سازد: خلاصه، فهرست زمانی، نکته‌های کلیدی و منابعی که در قسمت آمده است.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "media",
+    "writing"
+  ],
+  "tags": [
+    "پادکست",
+    "یادداشت قسمت",
+    "فهرست زمانی",
+    "خلاصه",
+    "منابع"
+  ],
+  "features": [
+    "خلاصهٔ دو تا سه خطی برای صفحهٔ قسمت",
+    "فهرست زمانی با عنوان کوتاه هر بخش",
+    "پنج نکتهٔ کلیدی قابل نقل",
+    "فهرست کتاب‌ها و ابزارهایی که در قسمت آمده"
+  ],
+  "example": "رونوشت قسمت ۱۲ پادکستم را می‌دهم، یادداشت قسمت با فهرست زمانی و منابعی که میهمان نام برد بساز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

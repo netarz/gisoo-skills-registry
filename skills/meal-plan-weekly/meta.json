@@ -1,0 +1,34 @@
+{
+  "id": "meal-plan-weekly",
+  "title": "Weekly meal plan",
+  "title_fa": "برنامه غذایی هفتگی",
+  "description": "Plan seven days of home meals with a matching shopping list, using the household's tastes, budget and cooking time, without medical diets.",
+  "description_fa": "برنامهٔ غذایی هفت‌روزه برای خانه با فهرست خرید هماهنگ می‌چیند، بر اساس سلیقه، بودجه و وقت آشپزی؛ بدون رژیم درمانی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "health",
+    "lifestyle"
+  ],
+  "tags": [
+    "برنامه غذایی",
+    "فهرست خرید",
+    "آشپزی خانگی",
+    "هفتگی",
+    "مواد غذایی"
+  ],
+  "features": [
+    "منوی صبحانه، ناهار و شام برای هفت روز",
+    "فهرست خرید مرتب بر اساس بخش‌های فروشگاه",
+    "استفادهٔ دوباره از مواد برای کم‌شدن دورریز",
+    "نسخهٔ سریع برای شب‌های پرکار"
+  ],
+  "example": "خانواده‌ای چهارنفره‌ایم، یکی‌مان گوشت قرمز نمی‌خورد؛ برای هفتهٔ آینده منوی ناهار و شام و لیست خرید بساز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

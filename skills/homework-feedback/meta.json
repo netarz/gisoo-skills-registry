@@ -1,0 +1,35 @@
+{
+  "id": "homework-feedback",
+  "title": "Homework feedback for students",
+  "title_fa": "بازخورد تکلیف",
+  "description": "Write specific, kind and actionable feedback on a student's homework that names strengths, the main gaps and one next step.",
+  "description_fa": "بازخوردی مشخص و محترمانه روی تکلیف دانش‌آموز می‌نویسد؛ نقاط قوت، مهم‌ترین ضعف‌ها و یک قدم بعدی روشن را جدا می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "بازخورد",
+    "تکلیف",
+    "دانش‌آموز",
+    "معلم",
+    "ارزشیابی",
+    "نمره"
+  ],
+  "features": [
+    "جدا کردن خطای مفهومی از خطای بی‌دقتی",
+    "یک نقطهٔ قوت مشخص با ذکر دلیل",
+    "فقط یک تا سه اولویت اصلاحی",
+    "جملهٔ پایانی با قدم عملی بعدی",
+    "نسخهٔ کوتاه برای نوشتن کنار برگه"
+  ],
+  "example": "این انشای کلاس هفتم را بخوان و برای دانش‌آموز بازخورد بنویس، من وقت ندارم؛ نمره‌اش ۱۴ از ۲۰ است",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

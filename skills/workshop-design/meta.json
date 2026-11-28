@@ -1,0 +1,36 @@
+{
+  "id": "workshop-design",
+  "title": "One-day workshop designer",
+  "title_fa": "طراحی کارگاه آموزشی",
+  "description": "Plan a one-day training workshop with a timed agenda, hands-on activities, breaks, materials list and a feedback step at the end.",
+  "description_fa": "برنامهٔ کارگاه یک‌روزه را با زمان‌بندی دقیق، فعالیت‌های عملی، استراحت‌ها، فهرست وسایل و ارزیابی پایانی می‌چیند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "education",
+    "events"
+  ],
+  "tags": [
+    "کارگاه",
+    "زمان‌بندی",
+    "فعالیت گروهی",
+    "مربی",
+    "آموزش بزرگسالان",
+    "برنامه روز"
+  ],
+  "features": [
+    "برنامهٔ ساعت‌به‌ساعت با استراحت",
+    "تعادل ارائه، تمرین و بحث",
+    "فهرست وسایل و چیدمان سالن",
+    "برنامهٔ جایگزین برای عقب‌افتادن زمان",
+    "فرم کوتاه بازخورد پایان کارگاه"
+  ],
+  "example": "یک کارگاه هشت‌ساعتهٔ مذاکره برای بیست مدیر میانی طراحی کن؛ از نه صبح تا پنج عصر در سالن همایش",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

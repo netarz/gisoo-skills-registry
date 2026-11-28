@@ -1,0 +1,35 @@
+{
+  "id": "ceremony-religious-info",
+  "title": "Religious ceremony planner",
+  "title_fa": "برنامه مراسم مذهبی",
+  "description": "Plan a religious gathering such as a memorial, mourning or celebration ceremony, with a respectful schedule, logistics and a checklist.",
+  "description_fa": "مراسم مذهبی مانند ختم، عزاداری یا جشن را با برنامهٔ محترمانه، هماهنگی‌های اجرایی و چک‌لیست برنامه‌ریزی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "events",
+    "family"
+  ],
+  "tags": [
+    "مراسم ختم",
+    "مراسم مذهبی",
+    "عزاداری",
+    "جشن مذهبی",
+    "برنامهٔ مراسم",
+    "هماهنگی"
+  ],
+  "features": [
+    "ترتیب پیشنهادی برنامه با توجه به آیین خانواده",
+    "هماهنگی مکان، پذیرایی و صدا",
+    "متن اطلاع‌رسانی محترمانه",
+    "فهرست کارهای روز مراسم"
+  ],
+  "example": "برای مراسم هفتم پدرم در مسجد محله برنامه و کارهای هماهنگی را بنویس؛ می‌خواهم آرام و منظم باشد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

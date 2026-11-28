@@ -1,0 +1,36 @@
+{
+  "id": "buyer-persona",
+  "title": "Buyer persona builder",
+  "title_fa": "ساخت پرسونای مشتری",
+  "description": "Build one or two evidence-based buyer personas with goals, frustrations, buying triggers, objections and the words customers use.",
+  "description_fa": "یک یا دو پرسونای مشتری بر پایهٔ شواهد می‌سازد؛ با هدف، دغدغه، محرک خرید، اعتراض‌ها و کلماتی که خود مشتری به کار می‌برد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "marketing",
+    "product"
+  ],
+  "tags": [
+    "پرسونا",
+    "مشتری هدف",
+    "مصاحبه با مشتری",
+    "نیاز مشتری",
+    "بخش‌بندی",
+    "پیام بازاریابی"
+  ],
+  "features": [
+    "پرسونا از روی داده نه از حدس",
+    "محرک‌ها و مانع‌های خرید",
+    "زبان واقعی مشتری برای متن‌ها",
+    "پرسش‌های مصاحبهٔ ده‌دقیقه‌ای",
+    "کاربرد پرسونا در تبلیغ و محصول"
+  ],
+  "example": "برای اپلیکیشن مدیریت مالی شخصی دو پرسونای مشتری بساز. نظرهای کاربران فعلی را هم دارم و می‌فرستم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

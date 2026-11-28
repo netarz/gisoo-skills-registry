@@ -1,0 +1,35 @@
+{
+  "id": "children-story-writing",
+  "title": "Children's story writer",
+  "title_fa": "قصه برای کودکان",
+  "description": "Write a short children's story with a repeating pattern, a gentle problem and a clear, kind message suited to the child's age.",
+  "description_fa": "قصهٔ کوتاه کودکانه با الگوی تکرار، مشکل کوچک و پیام روشن می‌نویسد؛ زبان و طول قصه را با سن کودک هماهنگ می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "creative",
+    "family"
+  ],
+  "tags": [
+    "قصه کودک",
+    "داستان کوتاه",
+    "قصهٔ شب",
+    "تکرار",
+    "پیام اخلاقی",
+    "کودکانه"
+  ],
+  "features": [
+    "قصه‌ای هماهنگ با سن کودک",
+    "الگوی تکرار برای خنده و یادسپاری",
+    "پیام ساده بدون موعظهٔ مستقیم",
+    "پیشنهاد سؤال‌های گفت‌وگو بعد از قصه"
+  ],
+  "example": "برای دختر پنج‌ساله‌ام یک قصهٔ شب دربارهٔ ترس از تاریکی بنویس که توش یک خرگوش کوچولو باشه",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

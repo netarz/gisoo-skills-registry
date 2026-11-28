@@ -1,0 +1,36 @@
+{
+  "id": "citation-format-apa",
+  "title": "APA citation formatter",
+  "title_fa": "ارجاع‌دهی به سبک APA",
+  "description": "Format references and in-text citations in APA style from the details the user gives, flagging missing fields instead of guessing them.",
+  "description_fa": "منابع و ارجاع‌های درون‌متنی را از اطلاعاتی که کاربر می‌دهد به سبک APA درمی‌آورد و فیلدهای ناقص را علامت می‌زند، بدون حدس زدن.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "research",
+    "writing"
+  ],
+  "tags": [
+    "ارجاع‌دهی",
+    "APA",
+    "فهرست منابع",
+    "ارجاع درون‌متنی",
+    "مقاله",
+    "پایان‌نامه"
+  ],
+  "features": [
+    "فهرست منابع مرتب‌شده بر اساس نام نویسنده",
+    "قالب کتاب، مقاله، فصل کتاب و صفحهٔ وب",
+    "ارجاع درون‌متنی با نمونه",
+    "علامت‌گذاری اطلاعات ناقص",
+    "توضیح تفاوت قالب فارسی و لاتین"
+  ],
+  "example": "این پنج منبع را به سبک APA برایم مرتب کن؛ دو تا فارسی‌اند و سه تا انگلیسی، ارجاع درون‌متنی هم لازم دارم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

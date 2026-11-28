@@ -1,0 +1,35 @@
+{
+  "id": "vat-basics-info",
+  "title": "VAT basics for small businesses",
+  "title_fa": "آشنایی با مالیات بر ارزش افزوده",
+  "description": "Explain in general terms how value added tax works along a supply chain, with a simple worked example and questions for an accountant.",
+  "description_fa": "به‌طور عمومی توضیح می‌دهد مالیات بر ارزش افزوده در زنجیرهٔ فروش چگونه کار می‌کند؛ با مثال عددی ساده و پرسش‌هایی برای حسابدار.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "finance",
+    "business"
+  ],
+  "tags": [
+    "مالیات بر ارزش افزوده",
+    "VAT",
+    "فاکتور",
+    "فروش",
+    "حسابدار",
+    "مالیات"
+  ],
+  "features": [
+    "توضیح ساده ایدهٔ ارزش افزوده",
+    "مثال عددی از تولیدکننده تا مصرف‌کننده",
+    "تفاوت مالیات دریافتی و پرداختی",
+    "پرسش‌هایی برای حسابدار دربارهٔ وضعیت کسب‌وکار"
+  ],
+  "example": "فروشگاه کوچک اینترنتی دارم و می‌شنوم باید ارزش افزوده بگیرم. اصلاً این مالیات چطور کار می‌کند؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

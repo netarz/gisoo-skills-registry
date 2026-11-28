@@ -1,0 +1,35 @@
+{
+  "id": "laravel-validation-rules",
+  "title": "Laravel validation rules and Persian messages",
+  "title_fa": "قواعد اعتبارسنجی لاراول با پیام فارسی",
+  "description": "Write Laravel form validation rules, Form Request classes and clear Persian error messages for common fields such as mobile, national ID and passwords.",
+  "description_fa": "قواعد اعتبارسنجی فرم لاراول، کلاس Form Request و پیام‌های خطای فارسی روشن را برای فیلدهایی مثل موبایل، کد ملی و رمز عبور می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "programming",
+    "web"
+  ],
+  "tags": [
+    "اعتبارسنجی",
+    "لاراول",
+    "Form Request",
+    "پیام فارسی",
+    "فرم",
+    "ورودی کاربر"
+  ],
+  "features": [
+    "قواعد دقیق برای هر فیلد فرم",
+    "کلاس Form Request آماده",
+    "پیام خطای فارسی روشن و مؤدب",
+    "قاعدهٔ سفارشی برای موبایل و کد ملی"
+  ],
+  "example": "فرم ثبت‌نام با نام، موبایل ایرانی، کد ملی، ایمیل و رمز عبور دارم. قواعد اعتبارسنجی و پیام‌های فارسی‌اش را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

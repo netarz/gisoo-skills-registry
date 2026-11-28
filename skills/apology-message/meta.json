@@ -1,0 +1,35 @@
+{
+  "id": "apology-message",
+  "title": "Apology message writer",
+  "title_fa": "پیام عذرخواهی",
+  "description": "Write an honest apology to a customer, colleague or friend that names the mistake, takes responsibility, repairs the damage and avoids excuses.",
+  "description_fa": "عذرخواهی صادقانه برای مشتری، همکار یا دوست می‌نویسد؛ خطا را نام می‌برد، مسئولیت را می‌پذیرد و راه جبران می‌گذارد، بدون بهانه.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "writing",
+    "support"
+  ],
+  "tags": [
+    "عذرخواهی",
+    "پیام",
+    "مشتری",
+    "مسئولیت",
+    "جبران",
+    "ایمیل"
+  ],
+  "features": [
+    "ساختار چهارجزئی عذرخواهی",
+    "نسخهٔ رسمی برای مشتری و صمیمی برای دوست",
+    "پیشنهاد جبران مشخص",
+    "فهرست جمله‌های بهانه‌ساز که باید حذف شوند"
+  ],
+  "example": "سفارش مشتری سه روز دیرتر رسید و ناراحت است؛ یک پیام عذرخواهی محترمانه و صادقانه برایش بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

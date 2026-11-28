@@ -1,0 +1,35 @@
+{
+  "id": "lead-research-brief",
+  "title": "Lead research brief for a sales meeting",
+  "title_fa": "پروفایل مشتری سازمانی",
+  "description": "Summarize public information about a target company into a one-page brief a salesperson can read before a first meeting.",
+  "description_fa": "اطلاعات عمومی یک شرکت را در یک صفحه خلاصه می‌کند تا پیش از جلسهٔ فروش بدانید با چه سازمانی و چه نیازی روبه‌رو هستید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "sales",
+    "business"
+  ],
+  "tags": [
+    "پروفایل مشتری",
+    "تحقیق مشتری",
+    "فروش سازمانی",
+    "جلسه فروش",
+    "تصمیم‌گیرنده",
+    "سرنخ"
+  ],
+  "features": [
+    "خلاصهٔ یک‌صفحه‌ای از کسب‌وکار و مشتریان شرکت",
+    "نقشهٔ تصمیم‌گیرنده، تأثیرگذار و کاربر نهایی",
+    "فرضیهٔ نیاز بر پایهٔ نشانه‌های عمومی",
+    "سه سؤال باز برای شروع جلسه"
+  ],
+  "example": "فردا با مدیر خرید یک شرکت پخش مواد غذایی جلسه دارم و می‌خواهم نرم‌افزار انبارداری معرفی کنم؛ یک پروفایل از شرکت‌شان آماده کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

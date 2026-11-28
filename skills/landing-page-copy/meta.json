@@ -1,0 +1,36 @@
+{
+  "id": "landing-page-copy",
+  "title": "Landing page copy and structure",
+  "title_fa": "ساختار و متن صفحهٔ فرود",
+  "description": "Write a landing page from hero to final call to action with benefit-led sections, proof, objection answers and a single conversion goal.",
+  "description_fa": "صفحهٔ فرود را از بخش اول تا دعوت پایانی می‌نویسد: مزیت‌محور، همراه مدرک، پاسخ به اعتراض‌ها و با یک هدف تبدیل مشخص.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "marketing",
+    "web"
+  ],
+  "tags": [
+    "صفحه فرود",
+    "متن سایت",
+    "دکمه",
+    "نرخ تبدیل",
+    "تیتر",
+    "ساختار صفحه"
+  ],
+  "features": [
+    "بخش اول با تیتر و دکمهٔ روشن",
+    "مزیت‌ها به‌جای فهرست ویژگی",
+    "بخش مدرک و پرسش‌های پرتکرار",
+    "چند دعوت به اقدام هم‌جهت",
+    "نسخهٔ موبایل و ترتیب اسکرول"
+  ],
+  "example": "صفحهٔ فرود برای ثبت‌نام آزمایشی نرم‌افزار حسابداری فروشگاهی می‌خواهم. مشتری‌ها مغازه‌دارهای کوچک هستند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

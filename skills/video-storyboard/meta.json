@@ -1,0 +1,34 @@
+{
+  "id": "video-storyboard",
+  "title": "Video storyboard",
+  "title_fa": "استوری‌برد ویدیو",
+  "description": "Break a video idea into numbered shots with framing, action, dialogue or narration, duration and notes for the camera and editor.",
+  "description_fa": "ایدهٔ ویدیو را به نمای شماره‌دار تبدیل می‌کند؛ برای هر نما قاب، اتفاق، گفتار، مدت و نکتهٔ فیلمبرداری و تدوین می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "media",
+    "creative"
+  ],
+  "tags": [
+    "استوری‌برد",
+    "فیلم‌برداری",
+    "نما",
+    "سناریو",
+    "ویدیو"
+  ],
+  "features": [
+    "جدول نما به نما با شمارهٔ نما",
+    "نوع قاب و حرکت دوربین برای هر نما",
+    "مدت هر نما و جمع کل ویدیو",
+    "فهرست لوکیشن و وسایل لازم برای فیلم‌برداری"
+  ],
+  "example": "یک ویدیوی ۶۰ ثانیه‌ای معرفی کافه‌مان برای اینستاگرام می‌خواهم، استوری‌برد نما به نما بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

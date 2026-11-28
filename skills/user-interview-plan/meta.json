@@ -1,0 +1,34 @@
+{
+  "id": "user-interview-plan",
+  "title": "User interview plan",
+  "title_fa": "طرح مصاحبه کاربر",
+  "description": "Plan a user interview with unbiased past-behavior questions, a time-boxed script and a note-taking sheet.",
+  "description_fa": "طرح مصاحبهٔ کاربری با پرسش‌های بی‌سوگیری دربارهٔ رفتار گذشته، سناریوی زمان‌بندی‌شده و برگهٔ یادداشت‌برداری می‌سازد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "product",
+    "research"
+  ],
+  "tags": [
+    "مصاحبه کاربر",
+    "پرسش بی‌سوگیری",
+    "تحقیق کاربر",
+    "سناریو مصاحبه",
+    "کشف نیاز"
+  ],
+  "features": [
+    "سناریوی مصاحبه با زمان هر بخش",
+    "پرسش‌های رفتار گذشته به‌جای نظر",
+    "پرسش‌های پیگیری برای عمیق‌شدن",
+    "برگهٔ یادداشت و فهرست خطاهای مصاحبه‌گر"
+  ],
+  "example": "می‌خواهم با ده صاحب کافه مصاحبه کنم تا بفهمم مدیریت سفارش را چطور انجام می‌دهند. طرح مصاحبه بساز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

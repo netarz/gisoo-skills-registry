@@ -1,0 +1,34 @@
+{
+  "id": "worldbuilding-notes",
+  "title": "Story world-building notes",
+  "title_fa": "جهان‌سازی برای داستان",
+  "description": "Create consistent rules, culture, daily life and conflicts for an invented story world, with a short bible and tests to catch contradictions.",
+  "description_fa": "برای جهان ساختگی داستان قواعد، فرهنگ، زندگی روزمره و تضادها را منسجم طراحی می‌کند و یک «کتاب جهان» کوتاه با آزمون‌های کشف تناقض می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "creative",
+    "writing"
+  ],
+  "tags": [
+    "جهان‌سازی",
+    "فانتزی",
+    "علمی‌تخیلی",
+    "قواعد جهان",
+    "فرهنگ"
+  ],
+  "features": [
+    "قاعدهٔ اصلی جهان و هزینهٔ آن",
+    "فرهنگ، اقتصاد و باورها در یک صفحه",
+    "زندگی یک روز عادی ساکنان",
+    "آزمون «اگر… آنگاه» برای یافتن تناقض"
+  ],
+  "example": "دارم داستانی در جهانی می‌سازم که آب کمیاب است و شهرها دور چاه‌ها شکل گرفته‌اند، قواعد و فرهنگش را مرتب کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "sampling-method",
+  "title": "Sampling method and sample size",
+  "title_fa": "انتخاب روش نمونه‌گیری و حجم نمونه",
+  "description": "Choose a sampling method and a defensible sample size for a survey or study, with the reasoning written out for a thesis or report.",
+  "description_fa": "بر اساس جامعهٔ آماری و هدف پژوهش، روش نمونه‌گیری و حجم نمونهٔ مناسب را انتخاب می‌کند و دلیل انتخاب را برای پایان‌نامه یا گزارش می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "research",
+    "data"
+  ],
+  "tags": [
+    "نمونه‌گیری",
+    "حجم نمونه",
+    "جامعهٔ آماری",
+    "پایان‌نامه",
+    "پرسش‌نامه",
+    "پژوهش"
+  ],
+  "features": [
+    "مقایسهٔ روش‌های تصادفی و غیرتصادفی برای وضعیت شما",
+    "محاسبهٔ حجم نمونه با فرمول کوکران",
+    "تعدیل حجم نمونه برای ریزش پاسخ‌دهندگان",
+    "متن آمادهٔ بخش «جامعه و نمونه» پایان‌نامه"
+  ],
+  "example": "جامعهٔ من ۱۲۰۰ دانش‌آموز دبیرستانی است و می‌خواهم پرسش‌نامه بدهم. چند نفر نمونه لازم دارم و چطور انتخابشان کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

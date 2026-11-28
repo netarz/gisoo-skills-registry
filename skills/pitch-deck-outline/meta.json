@@ -1,0 +1,36 @@
+{
+  "id": "pitch-deck-outline",
+  "title": "Investor pitch deck outline",
+  "title_fa": "ساختار اسلایدهای ارائهٔ جذب سرمایه",
+  "description": "Lay out an investor pitch deck slide by slide, with the one message each slide must deliver, the evidence behind it and a speaking time.",
+  "description_fa": "اسلایدهای ارائهٔ سرمایه‌گذار را یکی‌یکی می‌چیند و برای هر اسلاید پیام اصلی، مدرک پشتیبان و زمان سخنرانی مشخص می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "business",
+    "finance"
+  ],
+  "tags": [
+    "سرمایه‌گذار",
+    "ارائه",
+    "اسلاید",
+    "استارتاپ",
+    "جذب سرمایه",
+    "پیچ"
+  ],
+  "features": [
+    "ترتیب اسلایدها با داستان منطقی",
+    "یک پیام اصلی برای هر اسلاید",
+    "فهرست مدرک و عددهای لازم هر بخش",
+    "زمان‌بندی ارائهٔ ده‌دقیقه‌ای",
+    "پرسش‌هایی که سرمایه‌گذار می‌پرسد"
+  ],
+  "example": "استارتاپ ما نرم‌افزار انبارداری برای مغازه‌هاست و می‌خواهیم برای یک شتاب‌دهنده ارائه بدهیم. اسلایدها را طراحی کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "exam-stress-tips",
+  "title": "Exam anxiety management tips",
+  "title_fa": "مدیریت اضطراب امتحان",
+  "description": "Share practical, general techniques for calming pre-exam and in-exam anxiety, with a short routine, and point to a counselor when anxiety is severe.",
+  "description_fa": "تکنیک‌های عمومی و عملی برای کم کردن اضطراب پیش از امتحان و سر جلسه را ارائه می‌دهد؛ در اضطراب شدید به مراجعه به مشاور اشاره می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "study",
+    "health"
+  ],
+  "tags": [
+    "اضطراب امتحان",
+    "آرام‌سازی",
+    "تنفس",
+    "آمادگی ذهنی",
+    "کنکور",
+    "تمرکز"
+  ],
+  "features": [
+    "برنامهٔ سه‌مرحله‌ای: شب قبل، صبح، سر جلسه",
+    "تمرین تنفس کوتاه قابل انجام روی صندلی",
+    "بازنویسی افکار فاجعه‌آمیز به جملهٔ واقع‌بینانه",
+    "قاعدهٔ شروع از سؤال آسان",
+    "نشانه‌های لزوم مراجعه به مشاور"
+  ],
+  "example": "هر بار سر جلسهٔ امتحان ذهنم خالی می‌شود و دست‌هایم می‌لرزد؛ چه کار کنم؟ فردا امتحان ریاضی دارم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

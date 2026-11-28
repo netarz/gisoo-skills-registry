@@ -1,0 +1,35 @@
+{
+  "id": "legal-doc-checklist",
+  "title": "Legal documents checklist for a lawyer visit",
+  "title_fa": "فهرست مدارک پرونده",
+  "description": "Build an organized checklist of documents and copies to bring to a lawyer meeting, grouped by type, with missing items marked.",
+  "description_fa": "فهرست منظم مدارکی را که باید به جلسهٔ وکیل برد تهیه می‌کند؛ دسته‌بندی‌شده و با مشخص‌کردن موارد ناموجود و راه تهیهٔ آن‌ها.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "legal",
+    "checklist"
+  ],
+  "tags": [
+    "مدارک",
+    "وکیل",
+    "پرونده",
+    "چک‌لیست",
+    "مشاوره",
+    "سند"
+  ],
+  "features": [
+    "دسته‌بندی مدارک: هویتی، مالی، قراردادی، مکاتبات",
+    "علامت‌گذاری مدارک موجود و ناموجود",
+    "پیشنهاد روش تهیهٔ مدرک گم‌شده",
+    "نکتهٔ نگهداری نسخهٔ اصلی و کپی"
+  ],
+  "example": "می‌خواهم برای یک اختلاف مالی با شریک سابقم پیش وکیل بروم. چه مدارکی را آماده کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

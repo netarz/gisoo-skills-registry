@@ -1,0 +1,35 @@
+{
+  "id": "iranian-festivals",
+  "title": "Iranian festivals and rituals",
+  "title_fa": "جشن‌ها و آیین‌های ایرانی",
+  "description": "Introduce Iranian festivals and customs with their meaning, usual practices and variations, for learners, teachers or event planners.",
+  "description_fa": "جشن‌ها و آیین‌های ایرانی را با معنی، کارهای رایج و تفاوت‌های منطقه‌ای معرفی می‌کند؛ برای زبان‌آموز، معلم یا برگزارکنندهٔ مراسم.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "culture",
+    "events"
+  ],
+  "tags": [
+    "جشن‌های ایرانی",
+    "نوروز",
+    "شب یلدا",
+    "چهارشنبه‌سوری",
+    "آیین‌ها",
+    "سنت"
+  ],
+  "features": [
+    "معنی و پیشینهٔ هر جشن",
+    "کارها و خوراک‌های رایج",
+    "تفاوت آیین‌ها در شهرها",
+    "متن کوتاه برای کلاس یا کانال"
+  ],
+  "example": "شب یلدا چیست و چه رسم‌هایی دارد؟ یک متن کوتاه برای بچه‌های مدرسه بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

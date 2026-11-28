@@ -1,0 +1,34 @@
+{
+  "id": "onboarding-plan-30-60-90",
+  "title": "30-60-90 day onboarding plan",
+  "title_fa": "برنامه ۳۰-۶۰-۹۰ روز ورود نیروی جدید",
+  "description": "Build a three-phase onboarding plan for a new hire with goals, people to meet, training and check-ins at 30, 60 and 90 days.",
+  "description_fa": "برنامهٔ سه‌مرحله‌ای ورود همکار جدید را با هدف، آموزش، آشنایی با افراد و جلسه‌های بازبینی در روزهای سی، شصت و نود می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "hr",
+    "productivity"
+  ],
+  "tags": [
+    "ورود نیروی جدید",
+    "آشناسازی",
+    "برنامه نود روزه",
+    "آموزش",
+    "مدیر تیم"
+  ],
+  "features": [
+    "هدف و خروجی هر مرحله",
+    "هفتهٔ اول با فهرست دسترسی‌ها و آشنایی‌ها",
+    "شاخص‌های سنجش پیشرفت",
+    "جلسه‌های بازبینی با مدیر"
+  ],
+  "example": "فردا یک کارشناس پشتیبانی جدید به تیم ما می‌پیوندد، برنامه سی‌وشصت‌ونود روزه‌اش را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

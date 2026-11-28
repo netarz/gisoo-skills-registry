@@ -1,0 +1,36 @@
+{
+  "id": "youtube-script",
+  "title": "YouTube script",
+  "title_fa": "سناریوی ویدیوی یوتیوب",
+  "description": "Build a full video script with a hook, structure, spoken lines, retention beats and an ending, ready to record.",
+  "description_fa": "سناریوی کامل ویدیو را از قلاب شروع تا جمع‌بندی می‌نویسد؛ با متن گفتاری، تصویرهای پیشنهادی و نقطه‌های نگه‌داشتن بیننده.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "social",
+    "writing"
+  ],
+  "tags": [
+    "یوتیوب",
+    "سناریو",
+    "ویدیو",
+    "قلاب",
+    "گفتار",
+    "تولید محتوا"
+  ],
+  "features": [
+    "قلاب سی‌ثانیه‌ای برای شروع",
+    "ساختار بخش‌بندی‌شده با زمان‌بندی",
+    "متن گفتاری ساده و قابل خواندن",
+    "پیشنهاد تصویر و نمایش در کنار هر بخش",
+    "جمع‌بندی با یک دعوت به اقدام"
+  ],
+  "example": "می‌خواهم ویدیوی هشت‌دقیقه‌ای دربارهٔ اشتباه‌های رایج در خرید لپ‌تاپ بسازم، سناریویش را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

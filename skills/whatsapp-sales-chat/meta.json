@@ -1,0 +1,36 @@
+{
+  "id": "whatsapp-sales-chat",
+  "title": "Step-by-step sales chat on messengers",
+  "title_fa": "فروش در پیام‌رسان",
+  "description": "Guide a sales conversation on Telegram, WhatsApp or similar apps through short stages from first message to payment, with ready replies.",
+  "description_fa": "گفتگوی فروش در تلگرام، واتس‌اپ و ایتا را مرحله‌به‌مرحله از سلام اول تا پرداخت پیش می‌برد و برای هر مرحله پیام کوتاه آماده می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "sales",
+    "social"
+  ],
+  "tags": [
+    "فروش در پیام‌رسان",
+    "تلگرام",
+    "واتساپ",
+    "پاسخ آماده",
+    "نیازسنجی",
+    "پیگیری مشتری"
+  ],
+  "features": [
+    "پیام اول کوتاه با یک سؤال نیازسنجی",
+    "قالب معرفی محصول در سه خط",
+    "پاسخ آماده به «قیمت؟» و «بعداً خبر می‌دهم»",
+    "پیام پیگیری با فاصلهٔ زمانی مشخص",
+    "جمع‌بندی سفارش پیش از پرداخت"
+  ],
+  "example": "مشتری‌ها در تلگرام فقط می‌پرسند «قیمت؟» و بعد غیب می‌شوند؛ یک روند گفتگو و پیام آماده برایم بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

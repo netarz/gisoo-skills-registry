@@ -1,0 +1,36 @@
+{
+  "id": "unit-economics",
+  "title": "Unit economics calculator",
+  "title_fa": "اقتصاد واحد: هزینهٔ جذب و ارزش مشتری",
+  "description": "Calculate CAC, customer lifetime value, contribution margin and break-even for a business and explain whether each customer makes money.",
+  "description_fa": "هزینهٔ جذب مشتری، ارزش طول عمر مشتری، حاشیهٔ مشارکت و نقطهٔ سربه‌سر را حساب می‌کند و می‌گوید هر مشتری برای شما سود دارد یا زیان.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "business",
+    "finance"
+  ],
+  "tags": [
+    "اقتصاد واحد",
+    "هزینه جذب مشتری",
+    "ارزش طول عمر",
+    "سربه‌سر",
+    "حاشیه سود",
+    "CAC"
+  ],
+  "features": [
+    "محاسبهٔ هزینهٔ جذب هر مشتری",
+    "برآورد ارزش طول عمر از رفتار خرید",
+    "نسبت ارزش به هزینه و دورهٔ بازگشت",
+    "نقطهٔ سربه‌سر ماهانه",
+    "سه راه اصلاح عدد ضعیف"
+  ],
+  "example": "ماهی ۳۰ میلیون تومان تبلیغ می‌کنم و ۱۵۰ مشتری می‌گیرم، میانگین سفارش ۸۰۰ هزار تومان است. اقتصاد واحدم را حساب کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

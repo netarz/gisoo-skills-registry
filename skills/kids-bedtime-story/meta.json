@@ -1,0 +1,34 @@
+{
+  "id": "kids-bedtime-story",
+  "title": "Personalised bedtime story",
+  "title_fa": "قصهٔ شب برای کودک",
+  "description": "Write a short, calm bedtime story starring the child, built around their interests and a gentle lesson, with a slow ending that helps them settle.",
+  "description_fa": "قصهٔ کوتاه و آرام شب را با نام و علاقهٔ کودک می‌نویسد؛ با یک پیام ملایم و پایانی که کم‌کم به خواب می‌برد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "family",
+    "creative"
+  ],
+  "tags": [
+    "قصهٔ شب",
+    "کودک",
+    "خواب",
+    "داستان کوتاه",
+    "قصه‌گویی"
+  ],
+  "features": [
+    "قهرمان قصه نام و علاقهٔ خود کودک",
+    "لحن آرام با جمله‌های کوتاه و تکرار",
+    "پیام ملایم مثل شجاعت یا مهربانی",
+    "پایان آهسته مناسب خوابیدن"
+  ],
+  "example": "برای پسر پنج‌ساله‌ام آرین که عاشق دایناسور است و از تاریکی می‌ترسد، قصهٔ شب بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

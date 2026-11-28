@@ -1,0 +1,34 @@
+{
+  "id": "medication-reminder-list",
+  "title": "Medication list for your doctor",
+  "title_fa": "فهرست داروهای مصرفی برای پزشک",
+  "description": "Organize the medicines, supplements and schedules a user already takes into one clear list to show a doctor or pharmacist, without changing any dose.",
+  "description_fa": "داروها، مکمل‌ها و ساعت مصرفی را که از قبل مصرف می‌کنید در یک فهرست مرتب می‌چیند تا به پزشک یا داروساز نشان بدهید؛ دوز را تغییر نمی‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "health",
+    "checklist"
+  ],
+  "tags": [
+    "دارو",
+    "فهرست دارو",
+    "داروساز",
+    "مکمل",
+    "یادآوری"
+  ],
+  "features": [
+    "جدول نام، دوز، ساعت و دلیل مصرف",
+    "جدا کردن داروی دائمی از موقت",
+    "ثبت حساسیت‌ها و عوارض تجربه‌شده",
+    "نسخهٔ کوتاه برای کیف یا گوشی"
+  ],
+  "example": "چند قرص فشار و دیابت و ویتامین مصرف می‌کنم، یک فهرست مرتب برای نشان دادن به دکتر جدیدم درست کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

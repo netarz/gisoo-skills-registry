@@ -1,0 +1,36 @@
+{
+  "id": "slide-outline-teaching",
+  "title": "Teaching slides outline with speaker notes",
+  "title_fa": "اسلایدهای آموزشی",
+  "description": "Build a slide-by-slide outline for a lesson, with one idea per slide, suggested visuals and short speaker notes for the teacher.",
+  "description_fa": "ساختار اسلایدهای یک درس را می‌سازد؛ هر اسلاید یک پیام، پیشنهاد تصویر و نکتهٔ گفتاری کوتاه برای مدرس دارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "education",
+    "office"
+  ],
+  "tags": [
+    "اسلاید",
+    "ارائه",
+    "درس",
+    "نکته گفتاری",
+    "پاورپوینت",
+    "تدریس"
+  ],
+  "features": [
+    "یک پیام اصلی برای هر اسلاید",
+    "عنوان‌های خبری به‌جای عنوان کلی",
+    "پیشنهاد تصویر یا نمودار برای هر اسلاید",
+    "نکتهٔ گفتاری کوتاه زیر هر اسلاید",
+    "اسلاید سؤال و مرور بین بخش‌ها"
+  ],
+  "example": "برای درس ساعت فتوسنتز پایهٔ هفتم یک ارائهٔ بیست‌دقیقه‌ای طراحی کن، با نکته‌های گفتاری",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

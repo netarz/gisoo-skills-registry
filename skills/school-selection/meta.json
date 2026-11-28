@@ -1,0 +1,34 @@
+{
+  "id": "school-selection",
+  "title": "School selection question list",
+  "title_fa": "معیار انتخاب مدرسه",
+  "description": "Build a weighted comparison sheet and visit questions to help parents choose a school, covering teaching, safety, cost and fit with the child.",
+  "description_fa": "برگهٔ مقایسهٔ وزن‌دار و پرسش‌های بازدید برای انتخاب مدرسه می‌سازد؛ روش تدریس، ایمنی، هزینه، رفت‌وآمد و تناسب با کودک.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "family",
+    "education"
+  ],
+  "tags": [
+    "انتخاب مدرسه",
+    "بازدید مدرسه",
+    "والدین",
+    "مقایسه",
+    "آموزش"
+  ],
+  "features": [
+    "معیارهای وزن‌دار مخصوص خانوادهٔ شما",
+    "بیست پرسش برای بازدید و جلسه با مدیر",
+    "جدول مقایسهٔ دو یا سه مدرسه",
+    "نشانه‌های هشدار هنگام بازدید"
+  ],
+  "example": "دو مدرسه را برای دخترم که کلاس اول می‌رود در نظر گرفته‌ام، چه چیزهایی بپرسم و چطور مقایسه کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

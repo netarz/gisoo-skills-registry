@@ -1,0 +1,34 @@
+{
+  "id": "career-change-plan",
+  "title": "Career change plan",
+  "title_fa": "برنامهٔ تغییر مسیر شغلی",
+  "description": "Build a staged plan for moving into a new field, covering transferable skills, gaps, small experiments, learning steps and a timeline.",
+  "description_fa": "برنامهٔ مرحله‌ای ورود به حوزهٔ شغلی جدید را می‌سازد؛ مهارت‌های قابل‌انتقال، شکاف‌ها، آزمایش‌های کوچک، مسیر یادگیری و زمان‌بندی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "career",
+    "planning"
+  ],
+  "tags": [
+    "تغییر شغل",
+    "مسیر شغلی",
+    "مهارت قابل‌انتقال",
+    "برنامه",
+    "حوزهٔ جدید"
+  ],
+  "features": [
+    "فهرست مهارت‌های قابل‌انتقال از شغل فعلی",
+    "آزمایش‌های کم‌هزینه پیش از ترک کار",
+    "نقشهٔ سه مرحله‌ای شش‌ماهه",
+    "معیار تصمیم برای ادامه یا بازگشت"
+  ],
+  "example": "چهار سال حسابدار بوده‌ام و می‌خواهم وارد تحلیل داده شوم، یک برنامهٔ تغییر مسیر واقع‌بینانه می‌خواهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

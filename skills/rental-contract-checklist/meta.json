@@ -1,0 +1,35 @@
+{
+  "id": "rental-contract-checklist",
+  "title": "Rental agreement checklist",
+  "title_fa": "چک‌لیست اجاره‌نامه",
+  "description": "A checklist of items to verify before signing a rental agreement, for tenants and landlords, with questions to confirm with an official source.",
+  "description_fa": "فهرست مواردی که پیش از امضای اجاره‌نامه باید بررسی شود؛ برای مستأجر و مالک، همراه با پرسش‌هایی که باید با مرجع رسمی تطبیق داده شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "legal",
+    "daily-life"
+  ],
+  "tags": [
+    "اجاره‌نامه",
+    "مستأجر",
+    "مالک",
+    "چک‌لیست",
+    "رهن",
+    "تحویل ملک"
+  ],
+  "features": [
+    "بررسی هویت و مالکیت طرف مقابل",
+    "فهرست بندهای مالی: رهن، اجاره، شارژ، تمدید",
+    "چک‌لیست تحویل و عکس‌برداری از وضعیت ملک",
+    "نکته‌هایی که باید با مشاور املاک یا وکیل تطبیق داد"
+  ],
+  "example": "می‌خواهم یک آپارتمان اجاره کنم و قرارداد را فردا امضا می‌کنم. چه چیزهایی را باید چک کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

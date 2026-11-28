@@ -1,0 +1,34 @@
+{
+  "id": "feedback-sbi",
+  "title": "SBI feedback writer",
+  "title_fa": "بازخورد ساختاریافته به روش موقعیت، رفتار، اثر",
+  "description": "Write clear workplace feedback using the Situation, Behavior, Impact pattern, for praise or for correction, without judging the person.",
+  "description_fa": "بازخورد کاری را با الگوی «موقعیت، رفتار، اثر» می‌نویسد، چه برای تشویق و چه برای اصلاح، بدون قضاوت دربارهٔ شخصیت فرد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "hr",
+    "growth"
+  ],
+  "tags": [
+    "بازخورد",
+    "ارتباط مؤثر",
+    "مدیریت",
+    "گفتگوی دشوار",
+    "الگوی SBI"
+  ],
+  "features": [
+    "متن آمادهٔ بازخورد در سه بخش موقعیت، رفتار و اثر",
+    "تبدیل جمله‌های قضاوتی به رفتار قابل‌مشاهده",
+    "نسخهٔ حضوری و نسخهٔ پیام کتبی",
+    "پرسش پایانی برای شنیدن نگاه طرف مقابل"
+  ],
+  "example": "همکارم در جلسهٔ دیروز وسط حرف مشتری پرید و جلسه خراب شد؛ می‌خواهم بازخوردش را درست بدهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

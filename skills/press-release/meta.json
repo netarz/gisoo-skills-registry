@@ -1,0 +1,35 @@
+{
+  "id": "press-release",
+  "title": "Press release writer",
+  "title_fa": "خبر و اطلاعیهٔ رسمی",
+  "description": "Write a news release in inverted-pyramid order with a headline, lead, quotes, background and contact line that an editor can publish quickly.",
+  "description_fa": "اطلاعیهٔ خبری با ساختار هرم وارونه، نقل‌قول و بخش تماس می‌نویسد تا سردبیر بتواند بدون بازنویسی زیاد از آن استفاده کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "writing",
+    "marketing"
+  ],
+  "tags": [
+    "اطلاعیه",
+    "خبر",
+    "رسانه",
+    "هرم وارونه",
+    "نقل‌قول",
+    "روابط عمومی"
+  ],
+  "features": [
+    "تیتر خبری و لید پنج‌ پرسشی",
+    "نقل‌قول‌های قابل‌استفاده با نام و سمت",
+    "پیشینهٔ کوتاه و بخش دربارهٔ سازمان",
+    "اطلاعات تماس و تاریخ انتشار"
+  ],
+  "example": "شرکت ما یک فروشگاه آنلاین جدید راه انداخته؛ یک اطلاعیهٔ خبری برای ارسال به سایت‌های خبری بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

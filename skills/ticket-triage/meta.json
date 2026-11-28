@@ -1,0 +1,36 @@
+{
+  "id": "ticket-triage",
+  "title": "Ticket triage",
+  "title_fa": "اولویت‌بندی تیکت‌ها",
+  "description": "Classify incoming support tickets by type, urgency and owner using explicit criteria, and propose the order of handling.",
+  "description_fa": "تیکت‌های ورودی را بر اساس نوع، فوریت و مسئول رسیدگی با معیارهای روشن دسته‌بندی می‌کند و ترتیب پاسخ‌گویی را پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "support",
+    "productivity"
+  ],
+  "tags": [
+    "تیکت",
+    "اولویت‌بندی",
+    "پشتیبانی",
+    "فوریت",
+    "دسته‌بندی",
+    "صف"
+  ],
+  "features": [
+    "معیار سه‌سطحی فوریت و تأثیر",
+    "دسته‌های نوع تیکت با نمونه",
+    "تعیین مسئول و زمان پاسخ هدف",
+    "شناسایی تیکت‌های تکراری",
+    "علامت‌گذاری تیکت‌های نیازمند پرسش تکمیلی"
+  ],
+  "example": "این ۱۵ تیکت امروز را دسته‌بندی کن و بگو کدام را اول جواب بدهیم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

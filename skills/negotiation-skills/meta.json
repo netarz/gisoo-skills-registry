@@ -1,0 +1,34 @@
+{
+  "id": "negotiation-skills",
+  "title": "Negotiation preparation and phrases",
+  "title_fa": "مهارت مذاکره؛ آماده‌سازی و جمله‌ها",
+  "description": "Prepare a negotiation with interests, alternatives and limits, plan the opening and concessions, and give calm phrases for common pressure moves.",
+  "description_fa": "مذاکره را با شناخت منافع، گزینهٔ جایگزین و حد پایین آماده می‌کند؛ شروع و امتیازدهی را برنامه‌ریزی می‌کند و جمله‌هایی برای فشارهای رایج می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "growth",
+    "business"
+  ],
+  "tags": [
+    "مذاکره",
+    "چانه‌زنی",
+    "منافع",
+    "گزینهٔ جایگزین",
+    "توافق"
+  ],
+  "features": [
+    "برگهٔ آماده‌سازی با منافع دو طرف",
+    "تعیین گزینهٔ جایگزین و حد پایین",
+    "الگوی پیشنهاد اول و امتیازهای پلکانی",
+    "جمله‌های پاسخ به فشار و ضرب‌الاجل"
+  ],
+  "example": "فردا با کارفرما دربارهٔ افزایش حقوق صحبت دارم، کمک کن برای مذاکره آماده شوم و جمله‌ها را بنویسیم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "cold-outreach-message",
+  "title": "First message to a prospect",
+  "title_fa": "پیام اول فروش به مشتری بالقوه",
+  "description": "Write a short, respectful first message to a prospect who does not know you yet, with a personal hook, one value point and a low-effort ask.",
+  "description_fa": "پیام اول کوتاه و محترمانه برای مشتری بالقوه‌ای می‌نویسد که شما را نمی‌شناسد؛ با یک نکتهٔ شخصی، یک ارزش و درخواستی کم‌زحمت.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "sales",
+    "business"
+  ],
+  "tags": [
+    "پیام اول",
+    "فروش سرد",
+    "مشتری بالقوه",
+    "لینکدین",
+    "پیام مستقیم",
+    "جذب مشتری"
+  ],
+  "features": [
+    "سه نسخه برای پیام مستقیم، ایمیل و لینکدین",
+    "یک نکتهٔ مرتبط دربارهٔ مخاطب",
+    "درخواست کوچک و قابل‌پذیرش",
+    "پیگیری سه‌مرحله‌ای کوتاه",
+    "فهرست اشتباه‌های رایج"
+  ],
+  "example": "می‌خواهم برای مدیران چند کارخانه که نمی‌شناسمشان پیام اول بنویسم تا دربارهٔ سیستم ثبت تولید ما گفت‌وگو کنیم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

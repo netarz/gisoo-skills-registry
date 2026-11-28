@@ -1,0 +1,36 @@
+{
+  "id": "torob-listing",
+  "title": "Torob listing",
+  "title_fa": "ثبت کالا در ترب",
+  "description": "Prepare product name, specification set and feed fields for price-comparison sites so that listings match the right product page.",
+  "description_fa": "عنوان، مشخصات و فیلدهای لازم را برای سایت‌های مقایسهٔ قیمت آماده می‌کند تا کالای شما با صفحهٔ درست محصول تطبیق پیدا کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ecommerce",
+    "seo"
+  ],
+  "tags": [
+    "ترب",
+    "مقایسه قیمت",
+    "فید محصول",
+    "مشخصات کالا",
+    "شناسهٔ کالا",
+    "فروشگاه"
+  ],
+  "features": [
+    "عنوان استاندارد بدون واژه‌های تبلیغی",
+    "مشخصات یکدست برای تطبیق خودکار",
+    "فهرست فیلدهای فید با مثال",
+    "بررسی ناسازگاری قیمت و موجودی",
+    "فهرست خطاهای رایج رد شدن"
+  ],
+  "example": "۴۰ محصول لوازم آشپزخانه دارم و می‌خواهم در ترب ثبت شوند، عنوان و مشخصاتشان را استاندارد کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "status-report-weekly",
+  "title": "Weekly project status report",
+  "title_fa": "گزارش وضعیت پروژه",
+  "description": "Turn rough notes into a short weekly project status report covering progress, blockers, next steps and decisions needed from the reader.",
+  "description_fa": "یادداشت‌های پراکندهٔ هفته را به گزارش کوتاه و منظم وضعیت پروژه تبدیل می‌کند؛ پیشرفت، موانع، کارهای هفتهٔ بعد و تصمیم‌های لازم.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "planning",
+    "business"
+  ],
+  "tags": [
+    "گزارش هفتگی",
+    "وضعیت پروژه",
+    "پیشرفت",
+    "موانع",
+    "مدیر",
+    "به‌روزرسانی"
+  ],
+  "features": [
+    "خلاصهٔ یک‌خطی وضعیت با رنگ سبز، زرد یا قرمز",
+    "فهرست کارهای انجام‌شده و درصد پیشرفت",
+    "موانع همراه با کمکی که لازم است",
+    "تصمیم‌هایی که از خوانندهٔ گزارش لازم است"
+  ],
+  "example": "یادداشت‌های این هفته را می‌دهم، از آن‌ها یک گزارش وضعیت یک‌صفحه‌ای برای مدیرعامل بساز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

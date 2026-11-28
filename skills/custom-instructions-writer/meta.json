@@ -1,0 +1,34 @@
+{
+  "id": "custom-instructions-writer",
+  "title": "Custom instructions for an assistant",
+  "title_fa": "دستورالعمل شخصی دستیار",
+  "description": "Write a standing set of custom instructions that tells an AI assistant about the user, their preferences, tone, format and rules to follow in every reply.",
+  "description_fa": "مجموعهٔ دستورهای ثابتی می‌نویسد که به دستیار هوشمند می‌گوید کاربر کیست، چه لحن و قالبی می‌خواهد و در هر پاسخ چه قاعده‌هایی را رعایت کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ai",
+    "productivity"
+  ],
+  "tags": [
+    "دستورالعمل شخصی",
+    "تنظیم دستیار",
+    "لحن",
+    "ترجیحات",
+    "پرامپت سیستمی"
+  ],
+  "features": [
+    "بخش معرفی کاربر و زمینهٔ کار",
+    "قاعده‌های لحن، طول و قالب پاسخ",
+    "رفتار هنگام ناقص بودن اطلاعات",
+    "نسخهٔ کوتاه‌شده برای کادرهای محدود"
+  ],
+  "example": "می‌خواهم دستیارم همیشه فارسی ساده جواب بدهد، کوتاه بنویسد و قبل از حدس‌زدن سؤال کند، متن تنظیمات را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

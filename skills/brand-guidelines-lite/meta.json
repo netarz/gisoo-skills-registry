@@ -1,0 +1,36 @@
+{
+  "id": "brand-guidelines-lite",
+  "title": "Lightweight brand guidelines",
+  "title_fa": "راهنمای هویت برند، نسخهٔ سبک",
+  "description": "Document a small brand's voice, naming, colors, typography use and message rules in a two-page guide that freelancers and staff can follow.",
+  "description_fa": "لحن، قواعد نام‌گذاری، رنگ، کاربرد حروف و پیام‌های برند کوچک را در یک راهنمای دو‌صفحه‌ای مستند می‌کند تا همه یک‌دست بنویسند و طراحی کنند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "marketing",
+    "design"
+  ],
+  "tags": [
+    "هویت برند",
+    "لحن برند",
+    "راهنمای برند",
+    "رنگ",
+    "پیام",
+    "یک‌دستی"
+  ],
+  "features": [
+    "سه ویژگی شخصیتی برند با نمونهٔ بگو و نگو",
+    "قواعد نوشتن اسم و اصطلاح‌ها",
+    "رنگ و فونت با کاربرد هر کدام",
+    "الگوی جملهٔ معرفی و پاسخ به مشتری",
+    "چک‌لیست بازبینی پیش از انتشار"
+  ],
+  "example": "برند کوچک عسل ما می‌خواهد لحن و رنگ و قواعد پیام را مکتوب کند تا طراح و نویسنده یک‌دست کار کنند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

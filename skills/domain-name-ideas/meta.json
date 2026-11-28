@@ -1,0 +1,35 @@
+{
+  "id": "domain-name-ideas",
+  "title": "Domain name idea generator",
+  "title_fa": "ایده نام دامنه",
+  "description": "Generate a shortlist of short, pronounceable domain name candidates for a brand, with a scoring method and availability checks left to the user.",
+  "description_fa": "فهرست کوتاهی از نام دامنهٔ کوتاه، خوش‌خوان و مناسب برند پیشنهاد می‌دهد و با معیار مشخص امتیاز می‌دهد؛ بررسی آزاد بودن نام با خود کاربر است.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "web",
+    "business"
+  ],
+  "tags": [
+    "دامنه",
+    "نام برند",
+    "نام‌گذاری",
+    "آدرس سایت",
+    "پسوند",
+    "ایده"
+  ],
+  "features": [
+    "چند الگوی نام‌سازی با نمونه",
+    "امتیازدهی بر پایهٔ طول، املا و تلفظ",
+    "پیشنهاد پسوند مناسب مخاطب",
+    "چک‌لیست بررسی تداخل با برندهای دیگر"
+  ],
+  "example": "برای فروشگاه آنلاین چای ارگانیک شمال یک نام دامنهٔ کوتاه و قابل‌حفظ پیشنهاد بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

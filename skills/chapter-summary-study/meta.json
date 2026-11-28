@@ -1,0 +1,35 @@
+{
+  "id": "chapter-summary-study",
+  "title": "Exam-focused chapter summary",
+  "title_fa": "خلاصه‌برداری فصل کتاب",
+  "description": "Condense a textbook chapter into an exam-ready summary with definitions, key points, examples, likely questions and common confusions.",
+  "description_fa": "فصل کتاب را به خلاصهٔ امتحانی تبدیل می‌کند: تعریف‌ها، نکته‌های اصلی، مثال‌ها، سؤال‌های محتمل و جاهایی که معمولاً با هم اشتباه گرفته می‌شوند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "study"
+  ],
+  "tags": [
+    "خلاصه‌برداری",
+    "فصل کتاب",
+    "شب امتحان",
+    "نکته‌های کلیدی",
+    "سؤال امتحانی",
+    "درسنامه"
+  ],
+  "features": [
+    "ساختار سه‌لایه: ایدهٔ کلی، نکته‌های اصلی، جزئیات",
+    "فهرست تعریف‌ها و فرمول‌ها",
+    "مثال‌های نمونه برای مباحث کاربردی",
+    "سؤال‌های محتمل امتحان",
+    "جدول مقایسه برای مفاهیم شبیه هم"
+  ],
+  "example": "فصل هفتم تاریخ معاصر را برای امتحان فردا خلاصه کن؛ فقط نکته‌هایی که احتمال سؤال دارند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

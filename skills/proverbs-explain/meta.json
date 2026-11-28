@@ -1,0 +1,35 @@
+{
+  "id": "proverbs-explain",
+  "title": "Persian proverbs explained",
+  "title_fa": "ضرب‌المثل‌ها",
+  "description": "Explain a Persian proverb's meaning, situations where it fits, a similar proverb and the care needed when using it.",
+  "description_fa": "معنی ضرب‌المثل، موقعیت‌های مناسب برای استفاده، مثل‌های هم‌خانواده و نکته‌های احتیاط در کاربرد آن را توضیح می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "culture",
+    "language"
+  ],
+  "tags": [
+    "ضرب‌المثل",
+    "مثل فارسی",
+    "کنایه",
+    "زبان فارسی",
+    "معنی مثل",
+    "فرهنگ عامه"
+  ],
+  "features": [
+    "معنی ساده و معنی کنایی",
+    "مثال از موقعیت واقعی استفاده",
+    "مثل‌های هم‌معنی و متضاد",
+    "هشدار دربارهٔ جاهایی که مثل نیش دارد"
+  ],
+  "example": "معنی مثل «نه سر دارد نه ته» چیست و کجا می‌شود گفتش؟ یک مثل نزدیک به آن هم بگو",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

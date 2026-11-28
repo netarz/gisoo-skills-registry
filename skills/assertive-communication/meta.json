@@ -1,0 +1,34 @@
+{
+  "id": "assertive-communication",
+  "title": "Assertive communication",
+  "title_fa": "ارتباط قاطعانه بدون پرخاشگری",
+  "description": "Express a need or complaint clearly and respectfully using the observation-feeling-request pattern, with examples contrasting passive, aggressive and assertive replies.",
+  "description_fa": "بیان نیاز یا گلایه را با الگوی «مشاهده، احساس، درخواست» می‌آموزد و مثال‌هایی از پاسخ منفعل، پرخاشگرانه و قاطعانه کنار هم می‌گذارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "growth",
+    "business"
+  ],
+  "tags": [
+    "قاطعیت",
+    "ارتباط",
+    "گلایه",
+    "بیان نیاز",
+    "ارتباط مؤثر"
+  ],
+  "features": [
+    "الگوی سه‌جزئی مشاهده، احساس، درخواست",
+    "مقایسهٔ سه سبک منفعل، پرخاشگر و قاطع",
+    "بازنویسی پیام واقعی کاربر",
+    "تمرین لحن و جملهٔ تکراری"
+  ],
+  "example": "همکارم مرتب کارش را روی دوش من می‌اندازد و نمی‌دانم چطور بدون دعوا بگویم، جمله‌های قاطعانه بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "before-you-build-check",
+  "title": "Pre-build risk check",
+  "title_fa": "بررسی ریسک قبل از ساخت",
+  "description": "Review a product idea before building for demand, differentiation, trust, distribution and retention risks, and propose cheap tests.",
+  "description_fa": "ایدهٔ محصول را پیش از ساخت از نظر تقاضا، تمایز، اعتماد، کانال جذب و ماندگاری می‌سنجد و برای هر ریسک یک آزمایش ارزان پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "product",
+    "business"
+  ],
+  "tags": [
+    "ریسک محصول",
+    "اعتبارسنجی ایده",
+    "تقاضا",
+    "تمایز",
+    "کانال جذب",
+    "آزمایش ارزان"
+  ],
+  "features": [
+    "امتیاز ریسک در شش محور",
+    "پرسش‌های سخت پیش از شروع ساخت",
+    "آزمایش ارزان برای هر ریسک",
+    "تصمیم: بساز، آزمایش کن یا کنار بگذار"
+  ],
+  "example": "می‌خواهم یک سایت مقایسه قیمت لوازم‌یدکی بسازم. پیش از شروع، ریسک‌هایش را بررسی کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "blog-post-outline",
+  "title": "Blog post outline builder",
+  "title_fa": "طرح کلی مقالهٔ وبلاگ",
+  "description": "Build a heading and subheading structure for a blog post from the topic, the reader and the one question the post must answer.",
+  "description_fa": "از موضوع و مخاطب، ساختار تیتر و زیرتیتر مقاله را می‌سازد تا پیش از نوشتن بدانید هر بخش چه می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "writing",
+    "marketing"
+  ],
+  "tags": [
+    "مقاله",
+    "وبلاگ",
+    "طرح کلی",
+    "تیتر",
+    "زیرتیتر",
+    "ساختار"
+  ],
+  "features": [
+    "تیتر اصلی در سه گزینه",
+    "فهرست زیرتیترها با هدف هر بخش",
+    "تعیین طول تقریبی هر بخش",
+    "پیشنهاد جای مثال، عدد و تصویر"
+  ],
+  "example": "می‌خواهم دربارهٔ انتخاب لپ‌تاپ برای دانشجوها یک مقاله بنویسم، طرح کلی و تیترهایش را بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

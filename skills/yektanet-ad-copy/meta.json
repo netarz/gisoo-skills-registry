@@ -1,0 +1,36 @@
+{
+  "id": "yektanet-ad-copy",
+  "title": "Native and banner ad copy",
+  "title_fa": "متن تبلیغ بومی و بنری",
+  "description": "Write headlines, short descriptions and image text for native ad networks and banners, tuned to a cold audience that is not searching.",
+  "description_fa": "تیتر، توضیح کوتاه و متن روی تصویر را برای شبکه‌های تبلیغ بومی و بنر می‌نویسد؛ برای مخاطب سردی که در جست‌وجوی محصول نیست.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "marketing",
+    "writing"
+  ],
+  "tags": [
+    "تبلیغ بومی",
+    "بنر",
+    "تیتر",
+    "مخاطب سرد",
+    "شبکهٔ تبلیغاتی",
+    "کلیک"
+  ],
+  "features": [
+    "تیترهای کنجکاوی‌برانگیز و صادقانه",
+    "هماهنگی تیتر با صفحهٔ مقصد",
+    "متن کوتاه روی تصویر بنر",
+    "پنج تیتر در دو لحن",
+    "فهرست عبارت‌های پرخطر که باید حذف شوند"
+  ],
+  "example": "برای یک مجلهٔ آنلاین پزشکی و دورهٔ آموزشی تغذیه در شبکهٔ تبلیغات بومی تیتر و توضیح کوتاه می‌خواهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

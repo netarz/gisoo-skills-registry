@@ -1,0 +1,35 @@
+{
+  "id": "shopping-price-compare",
+  "title": "Two-product purchase comparison",
+  "title_fa": "مقایسه خرید",
+  "description": "Compare two products or offers on needs, real cost over time and risks before the user buys, ending in a clear recommendation or the questions that would settle it.",
+  "description_fa": "پیش از خرید، دو کالا یا پیشنهاد را بر پایهٔ نیاز، هزینهٔ واقعی در طول زمان و ریسک‌ها مقایسه می‌کند و به توصیهٔ روشن یا پرسش تعیین‌کننده می‌رسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "daily-life",
+    "ecommerce"
+  ],
+  "tags": [
+    "مقایسهٔ کالا",
+    "تصمیم خرید",
+    "هزینهٔ کل",
+    "گارانتی",
+    "ترب",
+    "دیجی‌کالا"
+  ],
+  "features": [
+    "جدول مقایسهٔ مشخصات مرتبط با نیاز",
+    "حساب هزینهٔ مالکیت فراتر از قیمت روز",
+    "بررسی گارانتی، خدمات و فروشنده",
+    "پیشنهاد نهایی یا یک پرسش تصمیم‌ساز"
+  ],
+  "example": "بین دو یخچال از دو برند مانده‌ام، مشخصاتشان را می‌فرستم. کدام را بخرم؟ مصرف برق و گارانتی هم مهم است",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

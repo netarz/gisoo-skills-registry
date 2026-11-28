@@ -1,0 +1,33 @@
+{
+  "id": "star-answers",
+  "title": "STAR method answers",
+  "title_fa": "پاسخ به روش STAR برای مصاحبه",
+  "description": "Turn the user's real work experiences into structured STAR answers with situation, task, action and result, ready for behavioral interview questions.",
+  "description_fa": "تجربه‌های واقعی کاری شما را به پاسخ ساختاریافتهٔ موقعیت، وظیفه، اقدام و نتیجه تبدیل می‌کند تا برای پرسش‌های رفتاری مصاحبه آماده باشید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "career"
+  ],
+  "tags": [
+    "روش STAR",
+    "مصاحبه رفتاری",
+    "پاسخ آماده",
+    "تجربه کاری",
+    "داستان حرفه‌ای"
+  ],
+  "features": [
+    "پاسخ چهاربخشی از تجربه‌های واقعی",
+    "بانک پنج داستان برای پرسش‌های متفاوت",
+    "پرسش‌های هدایتی برای پیدا کردن نتیجهٔ عددی",
+    "نسخهٔ نود ثانیه‌ای برای گفتن"
+  ],
+  "example": "سابقه‌ام را برایت تعریف می‌کنم، کمکم کن برای سؤال «از یک اختلاف با همکار بگو» جواب STAR بنویسم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

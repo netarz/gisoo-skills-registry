@@ -1,0 +1,34 @@
+{
+  "id": "chain-of-steps-prompt",
+  "title": "Prompt chaining plan",
+  "title_fa": "زنجیره پرامپت",
+  "description": "Split a big task into a sequence of smaller prompts, where each step has its own input, output and check, so quality stays under control.",
+  "description_fa": "کار بزرگ را به چند پرامپت کوچک پشت‌سرهم تقسیم می‌کند که هرکدام ورودی، خروجی و کنترل خودش را دارد تا کیفیت در دست بماند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ai",
+    "productivity"
+  ],
+  "tags": [
+    "زنجیره پرامپت",
+    "تقسیم کار",
+    "گام‌به‌گام",
+    "کنترل کیفیت",
+    "دستیار هوشمند"
+  ],
+  "features": [
+    "شکستن کار به گام‌های مستقل",
+    "ورودی و خروجی مشخص برای هر گام",
+    "نقطهٔ تأیید کاربر بین گام‌ها",
+    "متن آمادهٔ هر پرامپت در زنجیره"
+  ],
+  "example": "می‌خواهم یک گزارش ۲۰ صفحه‌ای دربارهٔ بازار لوازم خانگی بنویسم، چطور آن را در چند مرحله با دستیار پیش ببرم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

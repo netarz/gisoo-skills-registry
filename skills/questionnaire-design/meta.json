@@ -1,0 +1,35 @@
+{
+  "id": "questionnaire-design",
+  "title": "Research questionnaire design",
+  "title_fa": "طراحی پرسشنامه",
+  "description": "Design a neutral, well-ordered research questionnaire with suitable scales, clear wording and a pilot checklist before data collection.",
+  "description_fa": "پرسشنامهٔ پژوهشی بی‌طرف و منظم طراحی می‌کند، مقیاس مناسب هر پرسش را انتخاب می‌کند و پیش از جمع‌آوری داده فهرست آزمون اولیه می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "research"
+  ],
+  "tags": [
+    "پرسشنامه",
+    "مقیاس لیکرت",
+    "نمونه‌گیری",
+    "پرسش بی‌طرف",
+    "آزمون مقدماتی",
+    "جمع‌آوری داده"
+  ],
+  "features": [
+    "پرسش‌های ساده و بدون سوگیری",
+    "انتخاب مقیاس: لیکرت، چندگزینه‌ای، باز",
+    "ترتیب منطقی بخش‌ها",
+    "حذف پرسش‌های دوبخشی و جهت‌دار",
+    "چک‌لیست آزمون مقدماتی با ده نفر"
+  ],
+  "example": "پرسشنامه‌ای برای سنجش رضایت دانشجویان از خدمات کتابخانهٔ دانشگاه بساز، حدود بیست پرسش و پنج‌گزینه‌ای",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

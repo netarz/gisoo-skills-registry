@@ -1,0 +1,34 @@
+{
+  "id": "plant-care-guide",
+  "title": "Houseplant care schedule",
+  "title_fa": "برنامهٔ مراقبت از گیاه آپارتمانی",
+  "description": "Make a watering, light and feeding schedule for a user's houseplants based on species, window direction and season, with signs of common problems.",
+  "description_fa": "برای گیاه‌های آپارتمانی شما برنامهٔ آبیاری، نور و کوددهی می‌سازد و نشانه‌های مشکلات رایج مثل زرد شدن یا پوسیدگی ریشه را توضیح می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "lifestyle",
+    "daily-life"
+  ],
+  "tags": [
+    "گیاه آپارتمانی",
+    "آبیاری",
+    "نور",
+    "گلدان",
+    "کود"
+  ],
+  "features": [
+    "برنامهٔ آبیاری بر پایهٔ خشکی خاک نه تقویم ثابت",
+    "جای مناسب بر اساس جهت پنجره",
+    "راهنمای تشخیص زردی، لک و پژمردگی",
+    "برنامهٔ فصلی برای زمستان و تابستان"
+  ],
+  "example": "سه گیاه دارم، پوتوس، سانسوریا و یک گیاه نامعلوم؛ پنجرهٔ اتاقم رو به شمال است، برنامهٔ مراقبت بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

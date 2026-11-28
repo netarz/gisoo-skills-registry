@@ -1,0 +1,35 @@
+{
+  "id": "flashcard-maker",
+  "title": "Flashcard maker from lesson text",
+  "title_fa": "ساخت فلش‌کارت",
+  "description": "Turn lesson text into clear question-and-answer flashcards, with one fact per card, grouped by topic and tagged by difficulty.",
+  "description_fa": "متن درس را به فلش‌کارت پرسش و پاسخ تبدیل می‌کند؛ هر کارت یک نکته دارد و کارت‌ها بر اساس مبحث و میزان دشواری دسته‌بندی می‌شوند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "study"
+  ],
+  "tags": [
+    "فلش‌کارت",
+    "حفظ کردن",
+    "مرور",
+    "پرسش و پاسخ",
+    "درس",
+    "مطالعه"
+  ],
+  "features": [
+    "هر کارت فقط یک نکته",
+    "پرسش‌های متنوع: تعریف، علت، مقایسه، مثال",
+    "کارت‌های جای خالی برای واژه‌ها و فرمول‌ها",
+    "دسته‌بندی بر اساس مبحث",
+    "برچسب دشواری برای مرور هوشمند"
+  ],
+  "example": "این فصل سوم زیست‌شناسی را بخوان و از آن حدود سی فلش‌کارت بساز که برای امتحان پایان‌ترم کافی باشد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

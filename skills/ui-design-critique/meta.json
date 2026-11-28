@@ -1,0 +1,35 @@
+{
+  "id": "ui-design-critique",
+  "title": "UI design critique",
+  "title_fa": "نقد طراحی رابط",
+  "description": "Review a screen or app flow with structured heuristics for clarity, hierarchy, consistency, accessibility and errors, and rank the fixes.",
+  "description_fa": "صفحه یا مسیر کاربری اپ را با معیارهای روشنی، سلسله‌مراتب، یکدستی، دسترس‌پذیری و خطاها نقد می‌کند و اصلاح‌ها را اولویت‌بندی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "design",
+    "web"
+  ],
+  "tags": [
+    "نقد رابط کاربری",
+    "UI",
+    "UX",
+    "دسترس‌پذیری",
+    "سلسله‌مراتب بصری",
+    "طراحی صفحه"
+  ],
+  "features": [
+    "نقد بر اساس ده معیار قابل‌استفاده",
+    "جدا کردن مشکل کاربردی از سلیقه",
+    "اولویت P0 تا P3",
+    "پیشنهاد اصلاح مشخص برای هر ایراد"
+  ],
+  "example": "توضیح صفحهٔ پرداخت اپ ما را می‌فرستم و می‌خواهم ایرادهای رابط کاربری را با اولویت فهرست کنی",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

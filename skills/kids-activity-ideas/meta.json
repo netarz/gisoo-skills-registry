@@ -1,0 +1,34 @@
+{
+  "id": "kids-activity-ideas",
+  "title": "Home activities for kids by age",
+  "title_fa": "ایدهٔ بازی خانگی برای کودک",
+  "description": "Suggest indoor and low-cost play activities matched to the child's age, energy level and available materials, with setup steps and a time estimate.",
+  "description_fa": "بازی‌های خانگی کم‌هزینه را بر اساس سن، انرژی و وسایل موجود پیشنهاد می‌دهد، همراه با روش آماده‌سازی و زمان تقریبی هر بازی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "family",
+    "education"
+  ],
+  "tags": [
+    "بازی کودک",
+    "فعالیت خانگی",
+    "بازی با وسایل خانه",
+    "کودک پنج‌ساله",
+    "آخر هفته"
+  ],
+  "features": [
+    "بازی‌های متناسب با گروه سنی",
+    "فقط با وسایل خانه و لوازم دورریختنی",
+    "بازی آرام و بازی پرانرژی جدا",
+    "نکتهٔ ایمنی برای هر بازی"
+  ],
+  "example": "دختر چهار ساله‌ام در تعطیلات خانه است و حوصله‌اش سر رفته، چند بازی با وسایل خانه پیشنهاد بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

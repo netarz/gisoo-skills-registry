@@ -1,0 +1,34 @@
+{
+  "id": "eisenhower-matrix",
+  "title": "Eisenhower priority matrix",
+  "title_fa": "ماتریس آیزنهاور",
+  "description": "Sort a task list into the four urgent-important quadrants and suggest what to do, schedule, delegate or drop.",
+  "description_fa": "فهرست کارها را در چهار خانهٔ فوری و مهم می‌چیند و برای هر کدام تصمیم پیشنهاد می‌دهد: انجام فوری، زمان‌بندی، واگذاری یا حذف.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "productivity",
+    "planning"
+  ],
+  "tags": [
+    "ماتریس آیزنهاور",
+    "اولویت‌بندی",
+    "فوری و مهم",
+    "واگذاری",
+    "حذف کار"
+  ],
+  "features": [
+    "دسته‌بندی هر کار با دو پرسش ساده",
+    "تصمیم متفاوت برای هر خانه",
+    "شناسایی کارهای فوری اما کم‌اهمیت",
+    "پیشنهاد واگذاری با متن کوتاه"
+  ],
+  "example": "بیست کار روی میزم ریخته، آن‌ها را بر اساس فوری و مهم دسته‌بندی کن تا بفهمم کدام را اول انجام بدهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

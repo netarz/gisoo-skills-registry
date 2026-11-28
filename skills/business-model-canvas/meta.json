@@ -1,0 +1,35 @@
+{
+  "id": "business-model-canvas",
+  "title": "Business model canvas coach",
+  "title_fa": "بوم مدل کسب‌وکار",
+  "description": "Fill the nine blocks of the business model canvas with guiding questions, then check the links between segments, value, channels and revenue.",
+  "description_fa": "نه بخش بوم مدل کسب‌وکار را با پرسش‌های هدایتی تکمیل می‌کند و سازگاری بخش‌ها را می‌سنجد تا مدل کسب‌وکار روشن شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "business",
+    "planning"
+  ],
+  "tags": [
+    "بوم مدل کسب‌وکار",
+    "مدل درآمدی",
+    "بخش مشتریان",
+    "ارزش پیشنهادی",
+    "کانال",
+    "هزینه"
+  ],
+  "features": [
+    "نه بخش بوم با پرسش هدایتی",
+    "تفکیک چند بخش مشتری",
+    "بررسی سازگاری ارزش، کانال و درآمد",
+    "فهرست فرض‌های نیازمند آزمون"
+  ],
+  "example": "می‌خواهم یک آموزشگاه آنلاین زبان راه بیندازم؛ بوم مدل کسب‌وکارش را با هم پر کنیم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

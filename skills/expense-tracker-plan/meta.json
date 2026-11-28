@@ -1,0 +1,35 @@
+{
+  "id": "expense-tracker-plan",
+  "title": "Simple expense tracking system",
+  "title_fa": "ثبت هزینه‌ها",
+  "description": "Set up a simple, sustainable way to record and categorize daily spending, with categories, a template and a weekly review habit.",
+  "description_fa": "روش ساده و ماندگار برای ثبت و دسته‌بندی هزینه‌های روزانه می‌سازد؛ با دسته‌ها، قالب ثبت و عادت مرور هفتگی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "finance",
+    "productivity"
+  ],
+  "tags": [
+    "ثبت هزینه",
+    "دسته‌بندی",
+    "خرج‌کرد",
+    "جدول",
+    "عادت مالی",
+    "مرور هفتگی"
+  ],
+  "features": [
+    "فهرست دسته‌های هزینه متناسب با زندگی کاربر",
+    "قالب سادهٔ ثبت در جدول یا دفتر",
+    "قاعدهٔ ثبت فوری یا شبانه",
+    "مرور هفتگی با سه پرسش کلیدی"
+  ],
+  "example": "هر ماه نمی‌دانم پولم کجا خرج شده. یک روش ساده برای ثبت هزینه‌ها بده که واقعاً بتوانم ادامه دهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

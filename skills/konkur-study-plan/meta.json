@@ -1,0 +1,36 @@
+{
+  "id": "konkur-study-plan",
+  "title": "Konkur weekly study plan",
+  "title_fa": "برنامه مطالعه کنکور",
+  "description": "Build a realistic weekly study plan for the Iranian university entrance exam from the days left, daily hours, weak subjects and mock test dates.",
+  "description_fa": "برنامهٔ هفتگی واقع‌بینانه برای کنکور می‌سازد؛ بر پایهٔ زمان باقی‌مانده، ساعت مطالعهٔ روزانه، دروس ضعیف و زمان آزمون‌های آزمایشی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "study",
+    "education"
+  ],
+  "tags": [
+    "کنکور",
+    "برنامه مطالعه",
+    "برنامه هفتگی",
+    "دروس ضعیف",
+    "آزمون آزمایشی",
+    "مرور"
+  ],
+  "features": [
+    "تقسیم ساعت‌ها بر اساس وزن و ضعف دروس",
+    "بلوک‌های مطالعه، تست و مرور",
+    "یک روز سبک در هفته برای جبران",
+    "هفتهٔ آزمون آزمایشی با تحلیل نتیجه",
+    "قاعدهٔ تعدیل برنامه وقتی عقب افتادید"
+  ],
+  "example": "سه ماه تا کنکور مانده، رشتهٔ تجربی، روزی هفت ساعت وقت دارم و زیست و شیمی را ضعیف هستم؛ برنامهٔ هفتگی بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

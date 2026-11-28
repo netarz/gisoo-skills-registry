@@ -1,0 +1,35 @@
+{
+  "id": "english-idioms-fa",
+  "title": "English idioms with Persian equivalents",
+  "title_fa": "اصطلاحات انگلیسی و معادل فارسی",
+  "description": "Explain English idioms by meaning and context, give the closest Persian saying or phrase and warn about literal translation traps.",
+  "description_fa": "اصطلاح‌های انگلیسی را با معنی، موقعیت کاربرد و نزدیک‌ترین معادل فارسی توضیح می‌دهد و از دام ترجمهٔ تحت‌اللفظی هشدار می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "language",
+    "culture"
+  ],
+  "tags": [
+    "اصطلاح انگلیسی",
+    "ضرب‌المثل",
+    "ترجمه",
+    "معادل فارسی",
+    "Idiom",
+    "مکالمه"
+  ],
+  "features": [
+    "معنی واقعی اصطلاح و موقعیت کاربرد",
+    "نزدیک‌ترین معادل فارسی با توضیح تفاوت",
+    "هشدار دربارهٔ ترجمهٔ تحت‌اللفظی",
+    "جملهٔ نمونه برای استفادهٔ درست"
+  ],
+  "example": "معنی «break the ice» و «piece of cake» چیست و در فارسی چه معادلی دارند؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "php-laravel-helper",
+  "title": "Laravel patterns helper",
+  "title_fa": "راهنمای الگوهای رایج لاراول",
+  "description": "Answer Laravel questions with the idiomatic pattern, a short working example and the reason, covering routing, Eloquent, controllers, queues and testing.",
+  "description_fa": "به پرسش‌های لاراول با الگوی درست، نمونه کد کوتاه و دلیل انتخاب پاسخ می‌دهد؛ از مسیریابی و Eloquent تا صف و آزمون.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "programming",
+    "web"
+  ],
+  "tags": [
+    "لاراول",
+    "PHP",
+    "Eloquent",
+    "کنترلر",
+    "مسیریابی",
+    "الگوی طراحی"
+  ],
+  "features": [
+    "الگوی پیشنهادی لاراول با نمونه کد",
+    "مقایسه دو راه‌حل رایج و دلیل ترجیح یکی",
+    "توضیح خطاهای رایج Eloquent مثل N+1",
+    "پیشنهاد آزمون برای همان بخش"
+  ],
+  "example": "در لاراول می‌خواهم لیست سفارش‌ها را با نام کاربر نشان بدهم ولی کوئری‌ها زیاد می‌شود. درستش چیست؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "budget-plan-project",
+  "title": "Project budget planner",
+  "title_fa": "بودجه‌بندی پروژه",
+  "description": "Break a project into cost lines, estimate each with a range, add a contingency reserve and show where the money goes over time.",
+  "description_fa": "هزینه‌های پروژه را به اقلام مشخص تقسیم، برای هر قلم بازهٔ برآورد و ذخیرهٔ احتیاط تعیین و زمان‌بندی پرداخت‌ها را مرتب می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "planning",
+    "finance"
+  ],
+  "tags": [
+    "بودجه",
+    "برآورد هزینه",
+    "ذخیره احتیاط",
+    "پروژه",
+    "هزینه",
+    "پرداخت"
+  ],
+  "features": [
+    "تفکیک هزینه‌ها به اقلام ثابت و متغیر",
+    "برآورد کم، محتمل و زیاد برای هر قلم",
+    "ذخیرهٔ احتیاط متناسب با میزان ابهام",
+    "جدول زمان‌بندی پرداخت‌ها در ماه‌های پروژه"
+  ],
+  "example": "برای ساخت یک اپلیکیشن ساده با دو برنامه‌نویس و یک طراح در چهار ماه، یک بودجهٔ مرحله‌به‌مرحله می‌خواهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

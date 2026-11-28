@@ -1,0 +1,35 @@
+{
+  "id": "loan-installment-explain",
+  "title": "Loan installment explainer",
+  "title_fa": "بررسی اقساط وام",
+  "description": "Calculate and compare loan installments for different amounts and terms, and list the questions to confirm with the bank.",
+  "description_fa": "قسط وام را برای مبلغ و مدت‌های مختلف حساب و مقایسه می‌کند و پرسش‌هایی را که باید با بانک قطعی کرد فهرست می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "finance",
+    "daily-life"
+  ],
+  "tags": [
+    "وام",
+    "قسط",
+    "نرخ سود",
+    "مقایسه",
+    "بانک",
+    "بازپرداخت"
+  ],
+  "features": [
+    "محاسبهٔ قسط ماهانه با فرمول مشخص",
+    "مقایسهٔ مدت‌های مختلف بازپرداخت",
+    "نمایش مجموع پرداختی و سود کل",
+    "پرسش‌هایی برای بانک دربارهٔ کارمزد و جریمه"
+  ],
+  "example": "وام ۲۰۰ میلیون تومانی با سود ۲۳ درصد در ۳۶ ماه یا ۴۸ ماه، قسطش چقدر می‌شود و کدام برایم بهتر است؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

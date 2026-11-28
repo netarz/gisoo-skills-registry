@@ -1,0 +1,33 @@
+{
+  "id": "gantt-text",
+  "title": "Text-based Gantt schedule",
+  "title_fa": "زمان‌بندی گانت متنی",
+  "description": "Create a schedule table with start and end dates, dependencies and a critical path for a project, drawn as plain text rows.",
+  "description_fa": "جدول زمان‌بندی پروژه را با تاریخ شروع و پایان، وابستگی‌ها و مسیر بحرانی می‌سازد، به‌صورت سطرهای متنی که در هر ابزاری می‌چسبد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "planning"
+  ],
+  "tags": [
+    "گانت",
+    "زمان‌بندی",
+    "وابستگی",
+    "مسیر بحرانی",
+    "تاریخ شروع"
+  ],
+  "features": [
+    "جدول شروع، مدت و پایان",
+    "وابستگی‌های پیش‌نیاز",
+    "شناسایی مسیر بحرانی",
+    "نمودار متنی با علامت برای هر هفته"
+  ],
+  "example": "ده کار دارم با وابستگی‌هایی که توضیح می‌دهم؛ یک جدول گانت متنی با تاریخ‌های شمسی از اول آذر بساز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

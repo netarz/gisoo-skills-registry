@@ -1,0 +1,34 @@
+{
+  "id": "user-story-writing",
+  "title": "User stories with acceptance criteria",
+  "title_fa": "نوشتن داستان کاربر با معیار پذیرش",
+  "description": "Write clear user stories with roles, goals and acceptance criteria in a testable form, and split large stories into smaller ones.",
+  "description_fa": "داستان‌های کاربر را با نقش، هدف و معیار پذیرش قابل‌آزمون می‌نویسد و داستان‌های بزرگ را به قطعه‌های کوچک‌تر می‌شکند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "planning",
+    "product"
+  ],
+  "tags": [
+    "داستان کاربر",
+    "معیار پذیرش",
+    "نیازمندی",
+    "محصول",
+    "بک‌لاگ"
+  ],
+  "features": [
+    "قالب «به‌عنوان، می‌خواهم، تا»",
+    "معیار پذیرش به قالب «اگر، وقتی، آنگاه»",
+    "شکستن داستان بزرگ",
+    "فهرست پرسش برای ابهام‌ها"
+  ],
+  "example": "اپ سفارش غذا دارم؛ برای قابلیت «پیگیری سفارش» چند داستان کاربر با معیار پذیرش بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

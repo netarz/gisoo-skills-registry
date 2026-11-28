@@ -1,0 +1,35 @@
+{
+  "id": "alt-text-writing",
+  "title": "Image alt text writer",
+  "title_fa": "متن جایگزین تصویر",
+  "description": "Write short descriptive alt text for images, useful for screen readers and search, following simple rules for different image types.",
+  "description_fa": "برای تصویرها متن جایگزین توصیفی و کوتاه می‌نویسد که هم برای کاربر نابینا و هم برای موتور جستجو مفید باشد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "seo",
+    "web"
+  ],
+  "tags": [
+    "متن جایگزین",
+    "alt",
+    "دسترس‌پذیری",
+    "تصویر",
+    "سئوی تصویر",
+    "صفحه‌خوان"
+  ],
+  "features": [
+    "قاعدهٔ متفاوت برای عکس محصول، نمودار، لوگو و تصویر تزئینی",
+    "متن کوتاه و دقیق بدون پر کردن کلیدواژه",
+    "نام‌گذاری مناسب فایل تصویر",
+    "بررسی دسته‌ای تصویرهای یک صفحه"
+  ],
+  "example": "برای هشت عکس صفحهٔ محصول کیف چرمی‌مان متن جایگزین بنویس؛ عکس‌ها از زاویه‌های مختلف و یک عکس تبلیغاتی با نوشته است",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

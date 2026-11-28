@@ -1,0 +1,36 @@
+{
+  "id": "lead-qualification",
+  "title": "Lead qualification scoring",
+  "title_fa": "ارزیابی و امتیازدهی کیفیت سرنخ",
+  "description": "Score sales leads with a structured question set covering need, authority, budget, timing and fit, then decide the next action for each lead.",
+  "description_fa": "سرنخ‌های فروش را با پرسش‌های ساختارمند دربارهٔ نیاز، اختیار، بودجه، زمان و تناسب امتیاز می‌دهد و برای هر کدام اقدام بعدی را مشخص می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "sales",
+    "productivity"
+  ],
+  "tags": [
+    "سرنخ فروش",
+    "امتیازدهی",
+    "BANT",
+    "اولویت‌بندی مشتری",
+    "قیف فروش",
+    "ارزیابی"
+  ],
+  "features": [
+    "چهار پرسش اصلی نیاز، اختیار، بودجه و زمان",
+    "امتیاز عددی با وزن",
+    "سه دستهٔ سرد، گرم و داغ",
+    "اقدام بعدی برای هر دسته",
+    "الگوی ثبت در جدول"
+  ],
+  "example": "چهل سرنخ از نمایشگاه گرفته‌ام و وقتم محدود است. بگو کدام‌ها را اول تماس بگیرم و چه بپرسم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

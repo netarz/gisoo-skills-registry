@@ -1,0 +1,33 @@
+{
+  "id": "brain-dump-sort",
+  "title": "Brain dump sorting into actions",
+  "title_fa": "مرتب‌سازی ذهن",
+  "description": "Take a messy list of everything on the user's mind and sort it into actions, projects, waiting items, ideas and things to drop.",
+  "description_fa": "فهرست پراکنده‌ای از هرچه در ذهن کاربر است را به کار قابل‌انجام، پروژه، انتظار، ایده و چیزهای قابل‌حذف دسته‌بندی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "مرتب‌سازی ذهن",
+    "فهرست کار",
+    "قدم بعدی",
+    "پروژه",
+    "ایده"
+  ],
+  "features": [
+    "دسته‌بندی در پنج گروه",
+    "تبدیل هر مورد مبهم به قدم بعدی مشخص",
+    "جدا کردن نگرانی از کار",
+    "فهرست کوتاه برای شروع همین امروز"
+  ],
+  "example": "ذهنم شلوغ است. این چیزهایی که یادم آمد را مرتب کن: قبض برق، پروژهٔ سایت، زنگ به عمو، ایدهٔ کتاب، تعمیر کولر",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

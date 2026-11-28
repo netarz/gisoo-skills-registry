@@ -1,0 +1,36 @@
+{
+  "id": "divar-ad",
+  "title": "Divar ad",
+  "title_fa": "آگهی دیوار",
+  "description": "Write a clear, honest and attractive classified ad for selling goods or services on Divar, with title, details and ready replies to buyers.",
+  "description_fa": "آگهی شفاف و جذاب برای فروش کالا یا خدمات در دیوار می‌نویسد؛ با عنوان، توضیح، نکته‌های عکس و پاسخ آمادهٔ پیام‌های خریدار.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ecommerce",
+    "daily-life"
+  ],
+  "tags": [
+    "دیوار",
+    "آگهی",
+    "فروش",
+    "عنوان آگهی",
+    "پیام خریدار",
+    "نیازمندی"
+  ],
+  "features": [
+    "دو عنوان کوتاه با مشخصات اصلی",
+    "شرح روشن وضعیت و شرایط معامله",
+    "فهرست عکس‌هایی که باید گرفت",
+    "سه پاسخ آماده برای پیام‌های رایج",
+    "نکتهٔ ایمنی برای معامله حضوری"
+  ],
+  "example": "ماشین لباسشویی دوقلوی دوساله‌ام را می‌فروشم، برایم آگهی دیوار بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

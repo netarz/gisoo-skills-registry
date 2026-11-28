@@ -1,0 +1,35 @@
+{
+  "id": "packaging-design-brief",
+  "title": "Packaging design brief",
+  "title_fa": "بریف طراحی بسته‌بندی",
+  "description": "Prepare a packaging design brief with product facts, structure, mandatory text, shelf context, materials and print constraints for the designer.",
+  "description_fa": "بریف طراحی بسته‌بندی را با مشخصات محصول، ساختار جعبه یا بسته، متن‌های اجباری، جایگاه قفسه، جنس و محدودیت‌های چاپ برای طراح تنظیم می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "design",
+    "ecommerce"
+  ],
+  "tags": [
+    "بسته‌بندی",
+    "طراحی جعبه",
+    "برچسب",
+    "قفسه فروش",
+    "چاپ",
+    "بریف"
+  ],
+  "features": [
+    "مشخصات محصول و ابعاد بسته",
+    "فهرست متن‌های اجباری روی بسته",
+    "تحلیل جایگاه در قفسه یا ارسال پستی",
+    "محدودیت‌های جنس، رنگ و چاپ"
+  ],
+  "example": "برای چای ارگانیک جعبه‌ای ۱۰۰ گرمی طراحی می‌کنیم. بریف بسته‌بندی را برای طراح بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

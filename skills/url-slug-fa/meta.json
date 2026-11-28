@@ -1,0 +1,35 @@
+{
+  "id": "url-slug-fa",
+  "title": "Clean URL slug builder",
+  "title_fa": "ساخت نشانی صفحه",
+  "description": "Create short, readable, stable URL slugs for pages and posts, with rules for Persian words, dates and redirects.",
+  "description_fa": "برای صفحه‌ها و مقاله‌ها نشانی کوتاه، خوانا و پایدار پیشنهاد می‌دهد و دربارهٔ واژهٔ فارسی، تاریخ و تغییر نشانی تکلیف را روشن می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "seo",
+    "web"
+  ],
+  "tags": [
+    "نشانی صفحه",
+    "اسلاگ",
+    "URL",
+    "ساختار سایت",
+    "ریدایرکت",
+    "پیوند یکتا"
+  ],
+  "features": [
+    "سه گزینهٔ نشانی برای هر صفحه",
+    "قواعد حذف واژه‌های زائد",
+    "تصمیم دربارهٔ نشانی فارسی یا حروف لاتین",
+    "قاعدهٔ تغییر نشانی صفحهٔ منتشرشده با ریدایرکت"
+  ],
+  "example": "برای مقاله‌ای با عنوان «چطور برای اولین بار زعفران بکاریم؟» یک نشانی کوتاه و خوب پیشنهاد بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

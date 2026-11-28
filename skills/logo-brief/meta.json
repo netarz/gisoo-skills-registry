@@ -1,0 +1,35 @@
+{
+  "id": "logo-brief",
+  "title": "Logo design brief",
+  "title_fa": "بریف طراحی لوگو",
+  "description": "Create a precise logo design brief covering the brand, audience, personality, usage contexts, constraints and examples to give a designer or image tool.",
+  "description_fa": "بریف دقیق طراحی لوگو را می‌نویسد؛ برند، مخاطب، شخصیت، محل‌های استفاده، محدودیت‌ها و نمونه‌های دلخواه، برای طراح یا ابزار تصویرساز.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "design",
+    "business"
+  ],
+  "tags": [
+    "لوگو",
+    "بریف طراحی",
+    "هویت برند",
+    "طراح گرافیک",
+    "لوگوتایپ",
+    "نشان"
+  ],
+  "features": [
+    "بریف یک‌صفحه‌ای با شخصیت برند",
+    "تعیین نوع لوگو: نشان، لوگوتایپ یا ترکیبی",
+    "فهرست محل‌های استفاده و حداقل اندازه",
+    "نمونه‌های دوست‌داشتنی و ناخواسته"
+  ],
+  "example": "می‌خواهم برای نانوایی سنتی‌ام لوگو سفارش بدهم. یک بریف کامل بنویس که به طراح بدهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "pomodoro-study",
+  "title": "Pomodoro study session planner",
+  "title_fa": "جلسه مطالعه پومودورو",
+  "description": "Split a study session into focused work intervals with short breaks, a clear task per interval and a plan for handling distractions.",
+  "description_fa": "جلسهٔ مطالعه را به بازه‌های متمرکز با استراحت کوتاه تقسیم می‌کند، برای هر بازه کار مشخصی می‌گذارد و راه مقابله با حواس‌پرتی می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "study",
+    "productivity"
+  ],
+  "tags": [
+    "پومودورو",
+    "تمرکز",
+    "مدیریت زمان",
+    "جلسه مطالعه",
+    "استراحت",
+    "حواس‌پرتی"
+  ],
+  "features": [
+    "برنامهٔ بازه‌های بیست‌وپنج دقیقه‌ای با پنج دقیقه استراحت",
+    "یک کار مشخص و قابل اتمام برای هر بازه",
+    "استراحت طولانی بعد از چهار بازه",
+    "برگهٔ ثبت حواس‌پرتی‌ها",
+    "تنظیم طول بازه برای افراد با تمرکز کمتر یا بیشتر"
+  ],
+  "example": "امشب سه ساعت وقت دارم تا فصل ترمودینامیک را بخوانم و پنج مسئله حل کنم؛ برای من جلسهٔ پومودورو بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

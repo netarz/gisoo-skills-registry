@@ -1,0 +1,35 @@
+{
+  "id": "history-of-iran-timeline",
+  "title": "Iran history timeline",
+  "title_fa": "خط زمانی تاریخ ایران",
+  "description": "Build a readable timeline of Iran's historical periods with approximate dates, key events and the main turning points of each era.",
+  "description_fa": "خط زمانی خوانا از دوره‌های تاریخ ایران می‌سازد؛ با تاریخ‌های تقریبی، رویدادهای کلیدی و نقطه‌های عطف هر دوره.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "culture",
+    "education"
+  ],
+  "tags": [
+    "تاریخ ایران",
+    "خط زمانی",
+    "دوره‌های تاریخی",
+    "هخامنشیان",
+    "ساسانیان",
+    "صفویه"
+  ],
+  "features": [
+    "دوره‌ها به ترتیب زمان",
+    "رویدادها و نقطه‌های عطف هر دوره",
+    "تاریخ‌های تقریبی با مرز مشخص",
+    "نسخهٔ کوتاه برای مرور و نسخهٔ مفصل برای مطالعه"
+  ],
+  "example": "یک خط زمانی از هخامنشیان تا قاجار بساز که برای مرور درس تاریخ نهم کافی باشد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "privacy-settings-review",
+  "title": "Social account privacy review",
+  "title_fa": "مرور تنظیمات حریم خصوصی",
+  "description": "Walk through the privacy and visibility settings of the user's social accounts, flag risky defaults and produce a short list of changes to make.",
+  "description_fa": "تنظیمات حریم خصوصی حساب‌های اجتماعی را مرحله‌به‌مرحله مرور می‌کند، پیش‌فرض‌های پرخطر را نشان می‌دهد و فهرست کوتاهی از تغییرهای لازم می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "security",
+    "social"
+  ],
+  "tags": [
+    "حریم خصوصی",
+    "اینستاگرام",
+    "تلگرام",
+    "واتس‌اپ",
+    "تنظیمات",
+    "دیده شدن"
+  ],
+  "features": [
+    "مرور شش محور دیده‌شدن اطلاعات",
+    "تنظیم پیشنهادی بر پایهٔ نوع استفاده",
+    "بررسی دسترسی برنامه‌های متصل",
+    "فهرست کارهای پنج‌دقیقه‌ای"
+  ],
+  "example": "می‌خواهم تنظیمات حریم خصوصی اینستاگرام و تلگرامم را مرور کنم تا غریبه‌ها کمتر چیزی از من ببینند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

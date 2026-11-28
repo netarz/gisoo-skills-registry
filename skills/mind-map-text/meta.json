@@ -1,0 +1,36 @@
+{
+  "id": "mind-map-text",
+  "title": "Text-based mind map organizer",
+  "title_fa": "نقشه ذهنی متنی",
+  "description": "Organize a topic into a text mind map with main branches, sub-branches and cross-links, ready to redraw on paper or in a tool.",
+  "description_fa": "موضوع را به نقشهٔ ذهنی متنی با شاخه‌های اصلی و فرعی و پیوند بین شاخه‌ها تبدیل می‌کند تا کاربر روی کاغذ یا در نرم‌افزار بکشد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "study",
+    "productivity"
+  ],
+  "tags": [
+    "نقشه ذهنی",
+    "سازمان‌دهی ایده",
+    "شاخه",
+    "طوفان فکری",
+    "خلاصه تصویری",
+    "مطالعه"
+  ],
+  "features": [
+    "موضوع مرکزی و سه تا هفت شاخهٔ اصلی",
+    "شاخه‌های فرعی با عمق حداکثر سه سطح",
+    "پیوندهای میان شاخه‌ها",
+    "پیشنهاد رنگ و نماد برای هر شاخه",
+    "قالب فهرست تودرتو برای وارد کردن در ابزار"
+  ],
+  "example": "برای پروژهٔ کلاسی دربارهٔ انرژی‌های تجدیدپذیر یک نقشهٔ ذهنی متنی بساز که بتوانم روی برگهٔ بزرگ بکشم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

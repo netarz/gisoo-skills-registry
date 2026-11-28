@@ -1,0 +1,35 @@
+{
+  "id": "thank-you-note",
+  "title": "Thank-you note writer",
+  "title_fa": "پیام قدردانی",
+  "description": "Write a sincere or formal thank-you message that names the specific help received and its effect, for colleagues, clients, teachers or friends.",
+  "description_fa": "متن تشکر صمیمانه یا رسمی می‌نویسد که کار مشخص طرف مقابل و اثر آن را نام ببرد، نه فقط تعارف کلی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "writing",
+    "daily-life"
+  ],
+  "tags": [
+    "تشکر",
+    "قدردانی",
+    "پیام",
+    "ایمیل",
+    "صمیمی",
+    "رسمی"
+  ],
+  "features": [
+    "سه نسخهٔ کوتاه، متوسط و رسمی",
+    "ذکر کار مشخص و اثر آن",
+    "تنظیم لحن برای همکار، مشتری یا استاد",
+    "یک جمله پایانی بدون اغراق"
+  ],
+  "example": "مدیرم دو هفته وقت گذاشت تا برای پروژهٔ من راهنمایی کند؛ یک پیام تشکر رسمی ولی گرم برایش بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

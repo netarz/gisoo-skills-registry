@@ -1,0 +1,36 @@
+{
+  "id": "csat-survey",
+  "title": "CSAT and NPS survey",
+  "title_fa": "پرسشنامه رضایت مشتری",
+  "description": "Design a short customer satisfaction survey with CSAT and NPS questions, a follow-up question, timing and a plan to read the results.",
+  "description_fa": "پرسشنامهٔ کوتاه رضایت مشتری را با پرسش‌های CSAT و NPS، پرسش تکمیلی، زمان ارسال و روش خواندن نتیجه طراحی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "support",
+    "research"
+  ],
+  "tags": [
+    "رضایت مشتری",
+    "نظرسنجی",
+    "NPS",
+    "CSAT",
+    "پرسشنامه",
+    "بازخورد"
+  ],
+  "features": [
+    "یک پرسش امتیازی و یک پرسش بازِ دلیل",
+    "زمان‌بندی بعد از رخداد درست",
+    "قاعدهٔ محاسبهٔ NPS و CSAT",
+    "پیام دعوت به نظرسنجی",
+    "فهرست اقدام بر پایهٔ پاسخ‌ها"
+  ],
+  "example": "بعد از بسته شدن هر تیکت پشتیبانی می‌خواهم رضایت مشتری را بسنجم، پرسشنامهٔ کوتاه و دعوت‌نامه‌اش را طراحی کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

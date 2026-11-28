@@ -1,0 +1,36 @@
+{
+  "id": "marketing-plan",
+  "title": "Quarterly marketing plan",
+  "title_fa": "برنامهٔ بازاریابی فصلی",
+  "description": "Draft a three-month marketing plan with goals, target segments, channels, a weekly calendar, a budget split and review points.",
+  "description_fa": "برنامهٔ بازاریابی سه‌ماههٔ شما را با هدف، مخاطب، کانال‌ها، تقویم هفتگی، تقسیم بودجه و زمان‌های بازبینی می‌چیند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "marketing",
+    "planning"
+  ],
+  "tags": [
+    "برنامه بازاریابی",
+    "بودجه",
+    "کانال",
+    "تقویم محتوا",
+    "هدف‌گذاری",
+    "فصل"
+  ],
+  "features": [
+    "هدف عددی برای سه ماه",
+    "انتخاب دو یا سه کانال اصلی",
+    "تقویم هفتگی اقدام‌ها",
+    "تقسیم بودجه بر پایهٔ ۷۰-۲۰-۱۰",
+    "نقطه‌های بازبینی و معیار توقف"
+  ],
+  "example": "فروشگاه آنلاین لوازم خانگی دارم و بودجهٔ بازاریابی ماهی ۴۰ میلیون تومان است. برنامهٔ فصل پاییز را بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

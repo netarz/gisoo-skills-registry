@@ -1,0 +1,35 @@
+{
+  "id": "website-content-audit",
+  "title": "Website content audit",
+  "title_fa": "ممیزی محتوای سایت",
+  "description": "Inventory every page of a website, score each on traffic, quality and purpose, and decide whether to keep, improve, merge or remove it.",
+  "description_fa": "همهٔ صفحه‌های سایت را فهرست می‌کند، هرکدام را با معیار امتیاز می‌دهد و تکلیفش را مشخص می‌کند: نگه‌داشتن، بهبود، ادغام یا حذف.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "web",
+    "seo"
+  ],
+  "tags": [
+    "ممیزی محتوا",
+    "سایت",
+    "صفحه",
+    "ادغام",
+    "حذف",
+    "سئو"
+  ],
+  "features": [
+    "فهرست‌برداری صفحه‌ها در یک جدول",
+    "امتیازدهی با معیارهای ثابت",
+    "تصمیم نگه‌دار، بهبود، ادغام یا حذف",
+    "برنامهٔ تغییر مسیر و اولویت‌بندی کارها"
+  ],
+  "example": "سایتم ۱۲۰ مقاله دارد و بسیاری قدیمی یا شبیه هم‌اند؛ روشی بده که تصمیم بگیرم کدام را نگه دارم یا حذف کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

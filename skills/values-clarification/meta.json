@@ -1,0 +1,34 @@
+{
+  "id": "values-clarification",
+  "title": "Values clarification",
+  "title_fa": "روشن‌کردن ارزش‌های اصلی",
+  "description": "Help a person find their top five personal values through sorting, story questions and a short test of choices, then phrase them as daily behaviors.",
+  "description_fa": "با دسته‌بندی، پرسش‌های خاطره‌محور و آزمون انتخاب، پنج ارزش اصلی کاربر را پیدا می‌کند و هر کدام را به رفتار روزمره ترجمه می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "growth",
+    "career"
+  ],
+  "tags": [
+    "ارزش‌ها",
+    "شناخت خود",
+    "تصمیم‌گیری",
+    "اولویت‌ها",
+    "هویت"
+  ],
+  "features": [
+    "فهرست سی ارزش برای دسته‌بندی",
+    "پرسش‌های خاطره‌ای برای کشف ارزش واقعی",
+    "آزمون دوانتخابی برای ترتیب اولویت",
+    "بازنویسی هر ارزش به یک رفتار روزانه"
+  ],
+  "example": "نمی‌دانم برای من چه چیزی واقعاً مهم است و تصمیم‌هایم دائم عوض می‌شود، به پیدا کردن ارزش‌هایم کمک کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

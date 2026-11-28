@@ -1,0 +1,34 @@
+{
+  "id": "sprint-planning",
+  "title": "Sprint planning and sprint goal",
+  "title_fa": "برنامه‌ریزی اسپرینت",
+  "description": "Plan a sprint by choosing backlog items that fit the team's capacity, writing a sprint goal and defining what done means.",
+  "description_fa": "اسپرینت را با انتخاب کارهای بک‌لاگ متناسب با ظرفیت تیم، نوشتن هدف اسپرینت و تعریف «انجام‌شده» برنامه‌ریزی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "planning",
+    "product"
+  ],
+  "tags": [
+    "اسپرینت",
+    "بک‌لاگ",
+    "ظرفیت تیم",
+    "هدف اسپرینت",
+    "چابک"
+  ],
+  "features": [
+    "محاسبهٔ ظرفیت با غیبت‌ها",
+    "انتخاب کارها از بک‌لاگ مرتب‌شده",
+    "هدف اسپرینت در یک جمله",
+    "تعریف انجام‌شده و ریسک‌های اسپرینت"
+  ],
+  "example": "تیم ما پنج نفر است و اسپرینت دو هفته‌ای داریم؛ از این بک‌لاگ کارهای اسپرینت بعد را انتخاب کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

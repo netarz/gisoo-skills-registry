@@ -1,0 +1,34 @@
+{
+  "id": "emotional-intelligence",
+  "title": "Emotional intelligence practice",
+  "title_fa": "هوش هیجانی؛ شناخت و مدیریت هیجان",
+  "description": "Teach the user to name emotions precisely, notice triggers and body signals, pause before reacting and choose a response with a short repeatable routine.",
+  "description_fa": "به کاربر یاد می‌دهد هیجان‌ها را دقیق نام ببرد، محرک‌ها و نشانه‌های بدنی را بشناسد، پیش از واکنش مکث کند و پاسخ آگاهانه انتخاب کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "growth",
+    "lifestyle"
+  ],
+  "tags": [
+    "هوش هیجانی",
+    "هیجان",
+    "خشم",
+    "مکث",
+    "خودآگاهی"
+  ],
+  "features": [
+    "واژگان دقیق‌تر برای هیجان‌ها",
+    "شناخت محرک و نشانهٔ بدنی",
+    "روال چهارگامی «مکث، نام‌گذاری، انتخاب، عمل»",
+    "تمرین یک‌هفته‌ای با دفتر یادداشت"
+  ],
+  "example": "وقتی عصبانی می‌شوم حرفی می‌زنم که بعد پشیمان می‌شوم، یک تمرین برای کنترل هیجان و تصمیم آگاهانه بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

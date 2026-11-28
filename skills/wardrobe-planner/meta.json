@@ -1,0 +1,34 @@
+{
+  "id": "wardrobe-planner",
+  "title": "Outfit planner from your wardrobe",
+  "title_fa": "برنامه ست لباس از کمد خودتان",
+  "description": "Mix and match the clothes a user already owns into outfits for different occasions, and point out the one or two missing pieces worth buying.",
+  "description_fa": "با لباس‌هایی که از قبل دارید ست‌های مناسب مناسبت‌های مختلف می‌چیند و فقط یکی دو تکهٔ کم را که واقعاً به کار می‌آید معرفی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "lifestyle",
+    "daily-life"
+  ],
+  "tags": [
+    "ست لباس",
+    "کمد",
+    "استایل",
+    "مناسبت",
+    "لباس کار"
+  ],
+  "features": [
+    "ست کامل برای کار، مهمانی و روزمره",
+    "اصل ترکیب رنگ و قواعد ساده تناسب",
+    "شناسایی تکه‌های کم‌مصرف و پرمصرف",
+    "فهرست یک تا دو خرید هدفمند"
+  ],
+  "example": "لباس‌هایم را برایت می‌نویسم؛ برای مصاحبه، مهمانی شام و روزهای عادی ست بچین و بگو چه چیزی کم دارم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

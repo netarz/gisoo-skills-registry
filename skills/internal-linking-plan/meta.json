@@ -1,0 +1,35 @@
+{
+  "id": "internal-linking-plan",
+  "title": "Internal linking plan for a website",
+  "title_fa": "برنامه لینک‌سازی داخلی",
+  "description": "Design links between pages of a site so important pages receive link equity and readers find the next useful page.",
+  "description_fa": "پیوندهای میان صفحه‌های سایت را طراحی می‌کند تا صفحه‌های مهم لینک بگیرند و خواننده مطلب بعدی مفید را راحت پیدا کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "seo",
+    "web"
+  ],
+  "tags": [
+    "لینک داخلی",
+    "ساختار سایت",
+    "متن لینک",
+    "صفحه ستون",
+    "صفحه یتیم",
+    "سئو"
+  ],
+  "features": [
+    "شناسایی صفحه‌های مهم و صفحه‌های بدون لینک ورودی",
+    "جدول مبدأ، مقصد و متن لینک پیشنهادی",
+    "قاعدهٔ تعداد و جای لینک در متن",
+    "برنامهٔ اجرای هفتگی"
+  ],
+  "example": "سایت وبلاگ آموزشی با حدود صد مقاله دارم و بیشترشان لینک داخلی ندارند؛ یک برنامه برای لینک‌دادن بین آن‌ها بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

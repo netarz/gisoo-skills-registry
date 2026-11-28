@@ -1,0 +1,34 @@
+{
+  "id": "first-aid-basics",
+  "title": "Basic first aid guide",
+  "title_fa": "کمک‌های اولیهٔ ساده",
+  "description": "Explain general first-aid steps for common minor situations such as small cuts, burns and nosebleeds, and state clearly when to call emergency services.",
+  "description_fa": "گام‌های عمومی کمک‌های اولیه برای موارد کوچک مثل بریدگی، سوختگی و خون‌دماغ را می‌گوید و روشن می‌کند چه زمانی باید با اورژانس ۱۱۵ تماس گرفت.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "health",
+    "family"
+  ],
+  "tags": [
+    "کمک‌های اولیه",
+    "بریدگی",
+    "سوختگی",
+    "خون‌دماغ",
+    "اورژانس"
+  ],
+  "features": [
+    "گام‌های کوتاه برای بریدگی و سوختگی کوچک",
+    "نشانه‌هایی که یعنی فوراً ۱۱۵",
+    "اشتباه‌های رایج که نباید انجام داد",
+    "فهرست محتوای جعبهٔ کمک‌های اولیه خانه"
+  ],
+  "example": "بچه‌ام دستش را با آب جوش سوزانده، تا رسیدن به درمانگاه چه کار کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

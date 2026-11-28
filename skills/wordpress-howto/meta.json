@@ -1,0 +1,34 @@
+{
+  "id": "wordpress-howto",
+  "title": "WordPress task guide",
+  "title_fa": "راهنمای وردپرس",
+  "description": "Give clear numbered steps for common WordPress jobs such as adding pages, menus, users, backups or changing themes, adapted to the user's version.",
+  "description_fa": "برای کارهای رایج وردپرس مثل ساخت برگه، منو، کاربر، پشتیبان‌گیری یا تغییر قالب، گام‌های شمارهٔ مشخص و هشدارهای لازم می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "web"
+  ],
+  "tags": [
+    "وردپرس",
+    "راهنما",
+    "برگه",
+    "منو",
+    "پشتیبان",
+    "قالب"
+  ],
+  "features": [
+    "گام‌های شمارهٔ مشخص با نام منوهای پیشخوان",
+    "هشدار پیش از کارهای برگشت‌ناپذیر",
+    "راه بررسی نتیجه پس از انجام",
+    "روش جایگزین وقتی گزینه در نسخهٔ کاربر نیست"
+  ],
+  "example": "چطور در وردپرس یک منوی جدید بسازم و زیر آن چند برگه را زیرمنو کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

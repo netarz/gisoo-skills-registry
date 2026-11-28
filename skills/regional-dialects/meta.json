@@ -1,0 +1,35 @@
+{
+  "id": "regional-dialects",
+  "title": "Regional dialects of Iran",
+  "title_fa": "گویش‌ها و لهجه‌ها",
+  "description": "Explain differences between Persian dialects and regional languages in Iran, with sample words and sentences, avoiding rankings or stereotypes.",
+  "description_fa": "تفاوت لهجه‌ها و گویش‌های مناطق ایران را با نمونهٔ واژه و جمله توضیح می‌دهد؛ بدون رتبه‌بندی میان گویش‌ها و بدون قالب‌های کلیشه‌ای.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "culture",
+    "language"
+  ],
+  "tags": [
+    "گویش",
+    "لهجه",
+    "زبان‌های ایران",
+    "فارسی",
+    "واژگان محلی",
+    "زبان‌شناسی"
+  ],
+  "features": [
+    "فرق لهجه و گویش و زبان",
+    "نمونه‌های واژه و جمله از مناطق",
+    "ویژگی‌های آوایی و واژگانی",
+    "راهنمای نوشتن دیالوگ محلی در داستان"
+  ],
+  "example": "فرق لهجهٔ شیرازی و اصفهانی چیست؟ چند واژه و جملهٔ نمونه هم بگو",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

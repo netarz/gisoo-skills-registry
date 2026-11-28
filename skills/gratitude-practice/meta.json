@@ -1,0 +1,34 @@
+{
+  "id": "gratitude-practice",
+  "title": "Daily gratitude practice",
+  "title_fa": "تمرین ساده قدردانی روزانه",
+  "description": "A simple two-minute daily gratitude routine with specific variations so it stays fresh, plus a short weekly letter option and ways to avoid forced positivity.",
+  "description_fa": "تمرین دو‌دقیقه‌ای قدردانی روزانه با چند شکل متنوع تا تکراری نشود، یک گزینهٔ نامهٔ هفتگی و توصیه برای پرهیز از مثبت‌اندیشی اجباری.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "growth",
+    "health"
+  ],
+  "tags": [
+    "قدردانی",
+    "تمرین روزانه",
+    "آرامش",
+    "عادت",
+    "حال خوب"
+  ],
+  "features": [
+    "تمرین دو‌دقیقه‌ای با سه جملهٔ مشخص",
+    "هفت شکل مختلف برای هر روز هفته",
+    "پیشنهاد نامهٔ قدردانی به یک نفر",
+    "راه‌های جلوگیری از تکراری‌شدن"
+  ],
+  "example": "می‌خواهم تمرین قدردانی روزانه داشته باشم ولی نمی‌خواهم جملات تکراری و ساختگی بنویسم، کمکم کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

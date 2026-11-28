@@ -1,0 +1,35 @@
+{
+  "id": "colloquial-persian",
+  "title": "Written to colloquial Persian",
+  "title_fa": "تبدیل نوشتاری به محاوره",
+  "description": "Rewrite formal written Persian into natural, polite spoken Persian suited to chat, voiceover or customer messages, without sounding slangy.",
+  "description_fa": "متن رسمی را به فارسی گفتاری روان و مؤدب تبدیل می‌کند که برای چت، گویندگی یا پیام به مشتری طبیعی به نظر برسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "editing-fa",
+    "writing"
+  ],
+  "tags": [
+    "محاوره",
+    "لحن گفتاری",
+    "پیام‌رسان",
+    "گویندگی",
+    "فارسی روان",
+    "لحن صمیمی"
+  ],
+  "features": [
+    "فعل‌ها و حرف‌های اضافه به شکل گفتاری",
+    "حفظ ادب و احترام",
+    "حذف جمله‌های کتابی و طولانی",
+    "نسخهٔ مناسب خواندن بلند برای گویندگی"
+  ],
+  "example": "این متن رسمی پاسخ به مشتری خیلی خشک است؛ آن را به لحن گفتاری مؤدب و گرم تبدیل کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

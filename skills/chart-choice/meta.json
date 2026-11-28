@@ -1,0 +1,35 @@
+{
+  "id": "chart-choice",
+  "title": "Chart type chooser",
+  "title_fa": "انتخاب نمودار",
+  "description": "Pick the right chart type for a specific question and dataset, with a short reasoning, labeling rules and common mistakes to avoid.",
+  "description_fa": "برای پرسش و داده‌ای مشخص، نوع نمودار مناسب را با دلیل انتخاب می‌کند و قاعدهٔ برچسب‌گذاری و اشتباه‌های رایج را می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "data",
+    "design"
+  ],
+  "tags": [
+    "نمودار",
+    "انتخاب نمودار",
+    "مصورسازی",
+    "ستونی",
+    "خطی",
+    "گزارش"
+  ],
+  "features": [
+    "انتخاب نمودار بر پایهٔ سؤال، نه ظاهر",
+    "دلیل رد کردن نمودارهای نامناسب",
+    "قاعدهٔ محور، برچسب و رنگ",
+    "هشدار دربارهٔ نمودار دایره‌ای و دو محور"
+  ],
+  "example": "فروش ماهانهٔ پنج محصول در دو سال را دارم و می‌خواهم روند و سهم هرکدام را نشان دهم؛ چه نموداری بکشم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

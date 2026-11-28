@@ -1,0 +1,33 @@
+{
+  "id": "tell-me-about-yourself",
+  "title": "Tell me about yourself pitch",
+  "title_fa": "معرفی یک‌دقیقه‌ای خود در مصاحبه",
+  "description": "Write a one-minute professional self-introduction for interviews with a present, past, future structure matched to the job.",
+  "description_fa": "معرفی یک‌دقیقه‌ای حرفه‌ای برای ابتدای مصاحبه را با ساختار حال، گذشته و آینده می‌نویسد و با شغل مورد نظر هماهنگ می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "career"
+  ],
+  "tags": [
+    "معرفی خود",
+    "مصاحبه",
+    "خودمعرفی",
+    "شروع مصاحبه",
+    "پیام کلیدی"
+  ],
+  "features": [
+    "متن شصت‌ثانیه‌ای با ساختار سه‌بخشی",
+    "نسخهٔ سی‌ثانیه‌ای برای فضای شلوغ",
+    "سه نسخه برای نقش‌های متفاوت",
+    "نکته‌های گفتن و مکث"
+  ],
+  "example": "همیشه موقع «خودت را معرفی کن» دست‌وپایم را گم می‌کنم؛ یک معرفی یک‌دقیقه‌ای برای مصاحبهٔ حسابداری بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

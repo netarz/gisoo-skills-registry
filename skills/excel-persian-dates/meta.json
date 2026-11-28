@@ -1,0 +1,34 @@
+{
+  "id": "excel-persian-dates",
+  "title": "Jalali dates in spreadsheets",
+  "title_fa": "تاریخ شمسی در اکسل",
+  "description": "Explain practical ways to store, sort, group and calculate with Jalali dates in Excel or Google Sheets, including text dates and helper columns.",
+  "description_fa": "روش‌های عملی ذخیره، مرتب‌سازی، گروه‌بندی و محاسبهٔ تاریخ شمسی را در اکسل و گوگل شیت توضیح می‌دهد، از جمله تاریخ متنی و ستون کمکی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "office",
+    "data"
+  ],
+  "tags": [
+    "تاریخ شمسی",
+    "اکسل",
+    "گوگل شیت",
+    "مرتب‌سازی",
+    "ستون کمکی"
+  ],
+  "features": [
+    "انتخاب بین ذخیرهٔ متنی و تاریخ واقعی",
+    "ستون کمکی سال، ماه و روز با فرمول",
+    "مرتب‌سازی و گروه‌بندی ماه شمسی",
+    "جمع‌بندی ماهانه بدون افزونه"
+  ],
+  "example": "تاریخ‌هایم مثل ۱۴۰۴/۰۸/۱۵ متن است و مرتب نمی‌شود. چطور فروش را بر اساس ماه شمسی جمع بزنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

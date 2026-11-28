@@ -1,0 +1,35 @@
+{
+  "id": "questions-for-lawyer",
+  "title": "Questions to ask a lawyer",
+  "title_fa": "پرسش‌هایی برای وکیل",
+  "description": "Prepare a short, prioritized list of questions for a first legal consultation, covering options, costs, timing and risks.",
+  "description_fa": "فهرست کوتاه و اولویت‌دار پرسش‌ها برای جلسهٔ اول مشاوره حقوقی آماده می‌کند؛ دربارهٔ گزینه‌ها، هزینه، زمان و خطرها.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "legal",
+    "checklist"
+  ],
+  "tags": [
+    "وکیل",
+    "مشاوره حقوقی",
+    "پرسش",
+    "جلسه اول",
+    "هزینه",
+    "آمادگی"
+  ],
+  "features": [
+    "پرسش‌های مخصوص نوع موضوع کاربر",
+    "پرسش دربارهٔ هزینه و شیوهٔ همکاری",
+    "پرسش دربارهٔ زمان و ریسک‌ها",
+    "برگهٔ یادداشت برای ثبت پاسخ‌ها"
+  ],
+  "example": "هفتهٔ بعد اولین جلسهٔ مشاوره با وکیل را برای اختلاف ارث خانوادگی دارم. چه بپرسم تا وقتم هدر نرود؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

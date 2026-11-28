@@ -1,0 +1,36 @@
+{
+  "id": "instagram-caption",
+  "title": "Instagram caption writer",
+  "title_fa": "کپشن اینستاگرام",
+  "description": "Write Instagram captions with a strong first line, clear body and a single call to action, in several tones, with matching hashtags.",
+  "description_fa": "برای پست اینستاگرام کپشن می‌نویسد؛ جملهٔ اول گیرا، متن روشن و یک دعوت به اقدام، در چند لحن و همراه هشتگ مرتبط.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "social",
+    "marketing"
+  ],
+  "tags": [
+    "کپشن",
+    "اینستاگرام",
+    "پست",
+    "دعوت به اقدام",
+    "شبکه اجتماعی",
+    "هشتگ"
+  ],
+  "features": [
+    "سه گزینه با لحن صمیمی، حرفه‌ای و کوتاه",
+    "جملهٔ اول مناسب پیش‌نمایش",
+    "یک دعوت به اقدام مشخص",
+    "هشتگ‌های مرتبط",
+    "نسخهٔ کوتاه برای تصویر ساده"
+  ],
+  "example": "برای عکس بسته‌بندی جدید شیرینی‌های خانگی‌مان کپشن بنویس؛ سفارش از طریق دایرکت است و لحن صمیمی می‌خواهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

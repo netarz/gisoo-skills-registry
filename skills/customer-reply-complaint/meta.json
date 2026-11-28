@@ -1,0 +1,36 @@
+{
+  "id": "customer-reply-complaint",
+  "title": "Complaint reply",
+  "title_fa": "پاسخ به شکایت مشتری",
+  "description": "Write an empathetic, solution-focused reply to a customer complaint, with acknowledgement, facts, remedy and next step.",
+  "description_fa": "پاسخ همدلانه و راه‌حل‌محور به شکایت مشتری می‌نویسد؛ با پذیرش مشکل، توضیح واقعیت، جبران پیشنهادی و گام بعدی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "support",
+    "business"
+  ],
+  "tags": [
+    "شکایت مشتری",
+    "پاسخ همدلانه",
+    "پشتیبانی",
+    "جبران",
+    "عذرخواهی",
+    "رضایت"
+  ],
+  "features": [
+    "ساختار پنج‌بخشی پاسخ به شکایت",
+    "عذرخواهی مشخص نه کلی",
+    "جبران پیشنهادی با گزینه",
+    "نسخهٔ رسمی و صمیمی",
+    "پایان با مهلت پیگیری"
+  ],
+  "example": "مشتری عصبانی نوشته سه بار پیگیری کردم و کسی جواب نداد و سفارشم دیر رسید. جواب مناسب بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

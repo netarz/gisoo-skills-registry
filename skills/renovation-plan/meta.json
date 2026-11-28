@@ -1,0 +1,35 @@
+{
+  "id": "renovation-plan",
+  "title": "Home renovation plan",
+  "title_fa": "برنامه بازسازی خانه",
+  "description": "Plan a home renovation in the right order of trades, with a budget by area, a reserve for surprises and questions to ask contractors.",
+  "description_fa": "بازسازی خانه را با ترتیب درست کارها، بودجهٔ هر بخش، ذخیرهٔ مشکلات پیش‌بینی‌نشده و پرسش‌هایی برای گفت‌وگو با پیمانکار برنامه‌ریزی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "planning",
+    "family"
+  ],
+  "tags": [
+    "بازسازی",
+    "نوسازی خانه",
+    "پیمانکار",
+    "بودجه",
+    "مراحل ساخت",
+    "تعمیرات"
+  ],
+  "features": [
+    "ترتیب منطقی کارهای ساختمانی از تخریب تا رنگ",
+    "بودجه به تفکیک بخش‌های خانه",
+    "پرسش‌های لازم پیش از قرارداد با پیمانکار",
+    "زمان‌بندی تقریبی و نقطه‌های تصمیم‌گیری"
+  ],
+  "example": "آپارتمان ۸۰ متری‌ام را می‌خواهم بازسازی کنم؛ آشپزخانه، حمام و کف‌پوش. از کجا شروع کنم و چه ترتیبی دارد؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "pronunciation-guide",
+  "title": "Pronunciation guide in simple Persian letters",
+  "title_fa": "راهنمای تلفظ با نشانه‌های ساده فارسی",
+  "description": "Explain how to pronounce an English word or phrase using simple Persian letters, stress marks, syllables and tips for sounds Persian speakers find hard.",
+  "description_fa": "تلفظ واژه یا عبارت انگلیسی را با حروف ساده فارسی، هجابندی و جای تکیه می‌نویسد و نکتهٔ صداهایی را که فارسی‌زبانان سخت می‌گویند اضافه می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "language",
+    "education"
+  ],
+  "tags": [
+    "تلفظ",
+    "انگلیسی",
+    "هجا",
+    "تکیه",
+    "صدا",
+    "فارسی‌زبانان"
+  ],
+  "features": [
+    "هجابندی و جای تکیه",
+    "تلفظ تقریبی با حروف فارسی",
+    "نکتهٔ صداهای دشوار مثل th و w",
+    "جملهٔ تمرینی برای تکرار"
+  ],
+  "example": "تلفظ کلمهٔ «comfortable» و «vegetable» را با حروف فارسی بنویس و بگو کجا اشتباه می‌کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

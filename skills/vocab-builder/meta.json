@@ -1,0 +1,35 @@
+{
+  "id": "vocab-builder",
+  "title": "Personal vocabulary builder",
+  "title_fa": "ساخت لغت‌نامهٔ شخصی با مثال و تلفظ",
+  "description": "Turn a list of new English words into a personal vocabulary sheet with meaning, simple Persian-letter pronunciation, examples and a review schedule.",
+  "description_fa": "فهرست واژه‌های تازه را به لغت‌نامهٔ شخصی تبدیل می‌کند؛ هر واژه معنی، تلفظ ساده با حروف فارسی، جملهٔ نمونه و برنامهٔ مرور دارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "language",
+    "study"
+  ],
+  "tags": [
+    "لغت",
+    "واژگان انگلیسی",
+    "فلش‌کارت",
+    "مرور فاصله‌دار",
+    "تلفظ",
+    "یادگیری زبان"
+  ],
+  "features": [
+    "معنی فارسی و انگلیسی ساده برای هر واژه",
+    "تلفظ ساده با حروف فارسی",
+    "دو جملهٔ نمونه از موقعیت زندگی شما",
+    "آزمون کوتاه و برنامهٔ مرور فاصله‌دار"
+  ],
+  "example": "این ده واژه را از درس امروزم یاد گرفته‌ام. برایم لغت‌نامه با مثال و تلفظ بساز و آزمونم کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

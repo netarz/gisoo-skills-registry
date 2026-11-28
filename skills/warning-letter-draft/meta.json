@@ -1,0 +1,34 @@
+{
+  "id": "warning-letter-draft",
+  "title": "Written warning draft",
+  "title_fa": "پیش‌نویس تذکر کتبی کاری",
+  "description": "Draft a factual written warning to an employee with dated incidents, the expected standard, a support plan and a review date, for legal review before use.",
+  "description_fa": "پیش‌نویس تذکر کتبی را مستند و بدون تهدید می‌نویسد؛ با وقایع تاریخ‌دار، انتظار مشخص، حمایت پیشنهادی و تاریخ بازبینی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "hr",
+    "legal"
+  ],
+  "tags": [
+    "تذکر کتبی",
+    "انضباط کاری",
+    "مستندسازی",
+    "منابع انسانی",
+    "کارمند"
+  ],
+  "features": [
+    "شرح وقایع با تاریخ و شاهد",
+    "بیان روشن انتظار و فاصلهٔ با وضع موجود",
+    "برنامهٔ حمایت و مهلت بازبینی",
+    "فهرست نکته‌های لازم برای تأیید مشاور حقوقی"
+  ],
+  "example": "کارمندی بارها دیر آمده و پیش‌تر دو بار شفاهی تذکر داده‌ام، یک تذکر کتبی مستند برایش بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

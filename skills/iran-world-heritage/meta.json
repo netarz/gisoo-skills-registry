@@ -1,0 +1,35 @@
+{
+  "id": "iran-world-heritage",
+  "title": "Iran's heritage sites guide",
+  "title_fa": "میراث جهانی ایران",
+  "description": "Introduce Iran's registered heritage sites and notable places with a short description, why they matter and a respectful visit tip for each.",
+  "description_fa": "آثار ثبت‌شده و دیدنی‌های مهم ایران را با توضیح کوتاه، اهمیت هر اثر و نکتهٔ بازدید محترمانه معرفی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "culture",
+    "lifestyle"
+  ],
+  "tags": [
+    "میراث جهانی",
+    "تخت جمشید",
+    "نقش جهان",
+    "بازدید",
+    "گردشگری فرهنگی",
+    "یونسکو"
+  ],
+  "features": [
+    "معرفی کوتاه آثار شاخص",
+    "اهمیت تاریخی و معماری هر اثر",
+    "پیشنهاد مسیر بازدید بر پایهٔ منطقه",
+    "نکته‌های حفاظت و رفتار در بازدید"
+  ],
+  "example": "برای یک سفر چهارروزه به اصفهان و شیراز، آثار تاریخی مهم را معرفی کن و ترتیب دیدنشان را پیشنهاد بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

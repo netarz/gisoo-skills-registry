@@ -1,0 +1,34 @@
+{
+  "id": "ad-film-concept",
+  "title": "Ad film concept",
+  "title_fa": "ایده فیلم تبلیغاتی",
+  "description": "Develop three distinct concepts for a short ad film, each with a core idea, a story outline and a closing line, then expand the chosen one.",
+  "description_fa": "سه ایدهٔ متفاوت برای فیلم تبلیغاتی کوتاه می‌سازد، هرکدام با فکر اصلی، خلاصهٔ داستان و جملهٔ پایانی؛ ایدهٔ انتخابی را بسط می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "media",
+    "marketing"
+  ],
+  "tags": [
+    "فیلم تبلیغاتی",
+    "تیزر",
+    "ایده",
+    "سناریو",
+    "کمپین"
+  ],
+  "features": [
+    "سه ایدهٔ متمایز با فکر محوری روشن",
+    "خلاصهٔ داستان و شخصیت‌ها",
+    "جملهٔ پایانی و ایدهٔ شعار",
+    "بسط ایدهٔ برگزیده به سناریوی کوتاه"
+  ],
+  "example": "برای یک برند چای ایرانی تیزر ۴۵ ثانیه‌ای می‌خواهم، سه ایده بده و بعد یکی را سناریو کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

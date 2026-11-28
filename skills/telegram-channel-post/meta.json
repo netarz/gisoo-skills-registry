@@ -1,0 +1,36 @@
+{
+  "id": "telegram-channel-post",
+  "title": "Telegram channel post writer",
+  "title_fa": "پست کانال تلگرام",
+  "description": "Write a readable, well-formatted Telegram channel post with a clear first line, short paragraphs, formatting and one action.",
+  "description_fa": "پست کانال تلگرام را خوانا و قالب‌بندی‌شده می‌نویسد، با سطر اول گویا، بندهای کوتاه، فرمت مناسب و یک اقدام مشخص.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "social",
+    "writing"
+  ],
+  "tags": [
+    "کانال تلگرام",
+    "پست",
+    "قالب‌بندی",
+    "متن کوتاه",
+    "اطلاع‌رسانی",
+    "محتوای کانال"
+  ],
+  "features": [
+    "سطر اول مناسب پیش‌نمایش",
+    "قالب‌بندی با پررنگ، نقل‌قول و فهرست",
+    "طول مناسب بر پایهٔ نوع پست",
+    "دکمه یا لینک در انتها",
+    "نسخهٔ کوتاه‌تر برای یادآوری"
+  ],
+  "example": "می‌خواهم دربارهٔ شروع ثبت‌نام دورهٔ جدید برنامه‌نویسی در کانال تلگرامم پست بگذارم؛ اطلاعات: شروع از اول آذر، ظرفیت بیست نفر",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

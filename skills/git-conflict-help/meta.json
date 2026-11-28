@@ -1,0 +1,34 @@
+{
+  "id": "git-conflict-help",
+  "title": "Git merge conflict resolver",
+  "title_fa": "حل تعارض گیت",
+  "description": "Walk the user step by step through reading conflict markers, choosing the right side of each hunk, and finishing a merge or rebase safely.",
+  "description_fa": "تعارض (Conflict) گیت را گام‌به‌گام باز می‌کند؛ نشانه‌های تعارض را می‌خواند، تکلیف هر بخش را روشن می‌کند و راه تمام کردن امن ادغام را نشان می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "programming"
+  ],
+  "tags": [
+    "گیت",
+    "تعارض",
+    "ادغام",
+    "ریبیس",
+    "شاخه",
+    "کد"
+  ],
+  "features": [
+    "خواندن نشانه‌های تعارض در فایل",
+    "تصمیم‌گیری دربارهٔ هر بخش با پرسش‌های مشخص",
+    "دستورهای ادامه یا انصراف از ادغام و ریبیس",
+    "بازبینی پیش از ثبت نتیجهٔ نهایی"
+  ],
+  "example": "وقتی شاخه‌ام را با main ادغام می‌کنم گیت می‌گوید CONFLICT در سه فایل؛ نمی‌دانم چه کنم، قدم‌به‌قدم کمکم کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

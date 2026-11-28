@@ -1,0 +1,35 @@
+{
+  "id": "mistake-notebook",
+  "title": "Exam mistake notebook",
+  "title_fa": "دفتر اشتباهات",
+  "description": "Sort mistakes from a test into error types, find the root cause of each and turn the pattern into a short fix-and-retest plan.",
+  "description_fa": "اشتباه‌های آزمون را بر اساس نوع خطا دسته‌بندی می‌کند، علت اصلی هر کدام را می‌یابد و برای رفعشان برنامهٔ کوتاه و آزمون مجدد می‌چیند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "study"
+  ],
+  "tags": [
+    "دفتر اشتباهات",
+    "تحلیل آزمون",
+    "علت‌یابی",
+    "خطای مفهومی",
+    "بی‌دقتی",
+    "کنکور"
+  ],
+  "features": [
+    "دسته‌بندی خطا: مفهومی، محاسباتی، بی‌دقتی، زمان، ندانستن",
+    "علت اصلی هر اشتباه در یک جمله",
+    "یادداشت «چه شد، درستش چیست، چطور دفعهٔ بعد»",
+    "شناسایی الگوی تکراری",
+    "برنامهٔ آزمون مجدد اشتباه‌ها"
+  ],
+  "example": "نتیجهٔ آزمون ریاضی من را دادم، بیست سؤال غلط یا نزده داشتم؛ آن‌ها را دسته‌بندی کن و بگو چطور از تکرارشان جلوگیری کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

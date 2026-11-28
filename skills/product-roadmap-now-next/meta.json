@@ -1,0 +1,35 @@
+{
+  "id": "product-roadmap-now-next",
+  "title": "Now-next-later product roadmap",
+  "title_fa": "نقشه راه اکنون-بعد",
+  "description": "Build a now-next-later roadmap grouped by outcomes instead of fixed dates, with confidence levels and a communication note for stakeholders.",
+  "description_fa": "نقشه راه محصول را به‌جای تاریخ قطعی در سه ستون «اکنون، بعد، بعداً» و بر پایهٔ نتیجه می‌چیند و برای ذی‌نفعان توضیح مناسب می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "product",
+    "planning"
+  ],
+  "tags": [
+    "نقشه راه",
+    "اکنون بعد بعداً",
+    "نتیجه‌محور",
+    "ذی‌نفعان",
+    "مدیریت محصول",
+    "برنامه‌ریزی"
+  ],
+  "features": [
+    "سه ستون اکنون، بعد، بعداً",
+    "هر مورد با نتیجهٔ مورد انتظار نه فهرست کار",
+    "سطح اطمینان هر ستون",
+    "متن توضیح برای مدیر و تیم فروش"
+  ],
+  "example": "نقشهٔ راه سه‌ماههٔ اپ حسابداری‌مان را به شکل اکنون-بعد-بعداً بچین؛ مدیرعامل تاریخ قطعی می‌خواهد و من نمی‌خواهم بدهم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

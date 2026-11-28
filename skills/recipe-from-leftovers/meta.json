@@ -1,0 +1,34 @@
+{
+  "id": "recipe-from-leftovers",
+  "title": "Meal ideas from what you have",
+  "title_fa": "غذا از مواد موجود در یخچال",
+  "description": "Suggest two or three realistic meals from the ingredients the user lists, with a short method and a list of what small items to add.",
+  "description_fa": "از مواد داخل یخچال و کابینتی که می‌گویید، دو یا سه غذای عملی پیشنهاد می‌دهد؛ با روش کوتاه و فهرست چیزهای کمی که باید اضافه بخرید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "lifestyle",
+    "daily-life"
+  ],
+  "tags": [
+    "غذا از مواد موجود",
+    "یخچال",
+    "شام سریع",
+    "آشپزی ساده",
+    "صرفه‌جویی"
+  ],
+  "features": [
+    "سه پیشنهاد بر اساس مواد گفته‌شده",
+    "روش کوتاه هر غذا با زمان",
+    "فهرست کوچک «چه چیزی کم است»",
+    "نکتهٔ مصرف زودتر مواد در حال خراب شدن"
+  ],
+  "example": "دو تا سیب‌زمینی، کمی قارچ، تخم‌مرغ، نصف پیاز و برنج دارم؛ شام چه درست کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "market-sizing",
+  "title": "Market size estimation",
+  "title_fa": "برآورد اندازهٔ بازار",
+  "description": "Estimate market size with both a top-down and a bottom-up calculation, state every assumption, and show a low, base and high range.",
+  "description_fa": "اندازهٔ بازار را هم از بالا به پایین و هم از پایین به بالا تخمین می‌زند، فرض‌ها را صریح می‌نویسد و بازهٔ کم، میانه و زیاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "business",
+    "research"
+  ],
+  "tags": [
+    "اندازه بازار",
+    "برآورد",
+    "TAM",
+    "فرض‌ها",
+    "تخمین",
+    "تحلیل بازار"
+  ],
+  "features": [
+    "محاسبهٔ بالا به پایین با منبع فرض‌ها",
+    "محاسبهٔ پایین به بالا از روی مشتری و قیمت",
+    "بازهٔ سه‌سناریویی",
+    "برچسب اعتماد به هر عدد"
+  ],
+  "example": "می‌خواهم اپلیکیشن نوبت‌دهی برای آرایشگاه‌های زنانه بسازم. اندازهٔ بازارش در ایران چقدر می‌شود؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

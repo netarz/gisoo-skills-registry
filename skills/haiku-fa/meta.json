@@ -1,0 +1,34 @@
+{
+  "id": "haiku-fa",
+  "title": "Persian haiku composer",
+  "title_fa": "هایکوی فارسی سه‌سطری",
+  "description": "Write short three-line Persian haiku from a single observed moment, using a season or nature cue, plain words and a quiet turn in the last line.",
+  "description_fa": "از یک لحظهٔ دیده‌شده هایکوی سه‌سطری فارسی می‌نویسد؛ با نشانه‌ای از فصل یا طبیعت، واژه‌های ساده و چرخشی آرام در سطر آخر.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "creative",
+    "writing"
+  ],
+  "tags": [
+    "هایکو",
+    "شعر کوتاه",
+    "سه‌سطری",
+    "طبیعت",
+    "لحظه"
+  ],
+  "features": [
+    "سه سطر با طول‌های ۵، ۷ و ۵ هجا یا آزاد",
+    "تصویر عینی بدون نتیجه‌گیری",
+    "چند پیش‌نویس از یک لحظه",
+    "ویرایش واژه‌های اضافی"
+  ],
+  "example": "از دیدن اولین برف از پنجرهٔ اتاقم یک هایکوی فارسی بنویس، ساده و بی‌تعارف",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

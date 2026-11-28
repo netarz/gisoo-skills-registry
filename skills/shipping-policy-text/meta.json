@@ -1,0 +1,36 @@
+{
+  "id": "shipping-policy-text",
+  "title": "Shipping policy text",
+  "title_fa": "متن شیوه ارسال",
+  "description": "Write a clear shipping policy that states methods, delivery times, costs, tracking and what happens when delivery fails.",
+  "description_fa": "متن روشن شیوهٔ ارسال را می‌نویسد؛ روش‌های ارسال، زمان تحویل، هزینه، پیگیری و تکلیف سفارش وقتی تحویل ناموفق است.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ecommerce",
+    "support"
+  ],
+  "tags": [
+    "ارسال",
+    "هزینهٔ پست",
+    "زمان تحویل",
+    "رهگیری",
+    "قوانین فروشگاه",
+    "پیک"
+  ],
+  "features": [
+    "روش‌های ارسال با زمان و هزینهٔ هرکدام",
+    "قاعدهٔ محاسبهٔ زمان از لحظهٔ تأیید سفارش",
+    "توضیح رهگیری و اطلاع‌رسانی",
+    "تکلیف تحویل ناموفق و آدرس اشتباه",
+    "نسخهٔ کوتاه برای سبد خرید"
+  ],
+  "example": "فروشگاه عسل و خشکبار دارم که با پست و پیک ارسال می‌کند؛ متن شیوهٔ ارسال سایتم را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

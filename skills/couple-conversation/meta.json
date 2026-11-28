@@ -1,0 +1,34 @@
+{
+  "id": "couple-conversation",
+  "title": "Respectful couple conversation guide",
+  "title_fa": "گفتگوی محترمانه زوج‌ها",
+  "description": "Guide a calm conversation about a disagreement between partners using a clear structure, with a firm note to seek a family counselor for serious issues.",
+  "description_fa": "گفتگوی آرام دربارهٔ یک اختلاف میان زوج‌ها را با ساختار مشخص راهنمایی می‌کند و برای مسئله‌های جدی به مشاور خانواده ارجاع می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "family",
+    "lifestyle"
+  ],
+  "tags": [
+    "زوج‌ها",
+    "اختلاف",
+    "گفتگو",
+    "همسر",
+    "مشاور خانواده"
+  ],
+  "features": [
+    "فرمول چهارجزئی برای بیان نگرانی",
+    "زمان و مکان مناسب برای شروع گفتگو",
+    "جمله‌های آغازین بدون سرزنش",
+    "نشانه‌هایی که یعنی وقت مشاور است"
+  ],
+  "example": "با همسرم سر خرج‌های ماهانه مدام بحث می‌کنیم؛ چطور آرام و محترمانه دربارهٔ‌اش حرف بزنیم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

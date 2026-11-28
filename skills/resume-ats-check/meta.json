@@ -1,0 +1,33 @@
+{
+  "id": "resume-ats-check",
+  "title": "Resume and job posting match check",
+  "title_fa": "بررسی رزومه برای سامانه‌های جذب",
+  "description": "Compare a resume with a job posting, find missing keywords and format problems that applicant tracking systems struggle with, and suggest honest fixes.",
+  "description_fa": "رزومه را با آگهی مقایسه می‌کند، واژه‌های کلیدی جاافتاده و مشکلات قالب را پیدا می‌کند و اصلاح‌های صادقانه پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "career"
+  ],
+  "tags": [
+    "رزومه",
+    "سامانه جذب",
+    "واژه کلیدی",
+    "آگهی شغلی",
+    "تطبیق"
+  ],
+  "features": [
+    "فهرست واژه‌های کلیدی آگهی در برابر رزومه",
+    "بررسی قالب ساده و خوانا برای سامانه",
+    "نمرهٔ تقریبی تطابق",
+    "پیشنهاد افزودن فقط مواردی که واقعاً دارید"
+  ],
+  "example": "رزومه‌ام و آگهی کارشناس مالی را می‌فرستم، ببین چه چیزهایی در رزومه کم دارم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

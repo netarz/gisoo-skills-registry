@@ -1,0 +1,34 @@
+{
+  "id": "iranian-recipe-guide",
+  "title": "Step-by-step Iranian recipe",
+  "title_fa": "دستور پخت مرحله‌ای غذای ایرانی",
+  "description": "Give a clear step-by-step recipe for a classic Iranian dish with quantities per number of servings, timing, and the common mistakes that spoil it.",
+  "description_fa": "دستور پخت مرحله‌ای غذاهای ایرانی مثل قورمه‌سبزی و قیمه را با مقدار مواد برای تعداد نفرات، زمان‌بندی و اشتباه‌های رایج می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "lifestyle",
+    "daily-life"
+  ],
+  "tags": [
+    "غذای ایرانی",
+    "دستور پخت",
+    "قورمه‌سبزی",
+    "خورشت",
+    "آشپزی"
+  ],
+  "features": [
+    "مواد و مقدار برای تعداد نفرات دلخواه",
+    "مراحل شماره‌دار با زمان هر مرحله",
+    "نکتهٔ سرخ‌کردن سبزی و آب‌کشیدن لوبیا",
+    "راه نگه‌داری و گرم کردن دوباره"
+  ],
+  "example": "قورمه‌سبزی برای شش نفر می‌خواهم، قدم‌به‌قدم بگو و بگو کجاها معمولاً خراب می‌شود",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

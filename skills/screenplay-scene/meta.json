@@ -1,0 +1,34 @@
+{
+  "id": "screenplay-scene",
+  "title": "Screenplay scene writing",
+  "title_fa": "نگارش صحنهٔ فیلمنامه",
+  "description": "Write a single screenplay scene in the standard format with heading, visual action and dialogue, built around a goal, an obstacle and a turn.",
+  "description_fa": "یک صحنهٔ فیلمنامه را با قالب استاندارد شامل سرصحنه، توصیف تصویری و دیالوگ می‌نویسد؛ بر پایهٔ هدف، مانع و چرخش در صحنه.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "creative",
+    "media"
+  ],
+  "tags": [
+    "فیلمنامه",
+    "صحنه‌نویسی",
+    "قالب فیلمنامه",
+    "سرصحنه",
+    "کوتاه‌فیلم"
+  ],
+  "features": [
+    "سرصحنه، توصیف و دیالوگ در قالب استاندارد",
+    "هدف، مانع و چرخش برای هر صحنه",
+    "توصیف تصویری به‌جای افکار درونی",
+    "ورود دیرهنگام و خروج زودهنگام از صحنه"
+  ],
+  "example": "صحنه‌ای بنویس که در آن پدر و دختر در آشپزخانه سر موضوع مهاجرت بحث می‌کنند، قالب فیلمنامه باشد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

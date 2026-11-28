@@ -1,0 +1,35 @@
+{
+  "id": "legal-term-glossary",
+  "title": "Plain-language legal terms glossary",
+  "title_fa": "واژه‌نامه حقوقی ساده",
+  "description": "Explain legal terms found in contracts, notices and court papers in plain Persian, with a short everyday example for each term.",
+  "description_fa": "اصطلاحات حقوقی موجود در قرارداد، اخطار و برگه‌های قضایی را به فارسی ساده و با مثال روزمره توضیح می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "legal",
+    "education"
+  ],
+  "tags": [
+    "اصطلاح حقوقی",
+    "واژه‌نامه",
+    "قرارداد",
+    "دادگاه",
+    "اخطار",
+    "توضیح ساده"
+  ],
+  "features": [
+    "معنای هر اصطلاح در یک یا دو جمله",
+    "مثال روزمره برای هر واژه",
+    "تفاوت اصطلاح‌های شبیه هم",
+    "فهرست اصطلاح‌های یک سند که کاربر داده است"
+  ],
+  "example": "در برگهٔ ابلاغیه‌ای که گرفته‌ام نوشته «خواندهٔ دعوا» و «دادخواست». معنی این‌ها و واژه‌های مشابه را ساده بگو",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

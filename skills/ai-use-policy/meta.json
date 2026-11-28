@@ -1,0 +1,34 @@
+{
+  "id": "ai-use-policy",
+  "title": "Team AI use policy",
+  "title_fa": "سیاست استفاده از هوش مصنوعی",
+  "description": "Draft a short internal policy for how a team may use AI tools, covering allowed uses, data limits, review duties and disclosure rules.",
+  "description_fa": "سیاست داخلی کوتاهی برای استفادهٔ تیم از ابزارهای هوشمند می‌نویسد؛ کاربردهای مجاز، حد اطلاعات، وظیفهٔ بازبینی و قواعد اعلام استفاده.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ai",
+    "business"
+  ],
+  "tags": [
+    "سیاست داخلی",
+    "هوش مصنوعی",
+    "قواعد تیم",
+    "داده",
+    "بازبینی"
+  ],
+  "features": [
+    "سند یک‌صفحه‌ای با زبان ساده",
+    "سه دستهٔ مجاز، مشروط و ممنوع",
+    "قواعد دادهٔ ورودی و بازبینی خروجی",
+    "فهرست مسئولیت‌ها و رویهٔ گزارش اشتباه"
+  ],
+  "example": "شرکت ما ده نفر است و همه با ابزارهای هوش مصنوعی کار می‌کنند، یک سیاست استفادهٔ ساده و روشن برایمان بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

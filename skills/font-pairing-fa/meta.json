@@ -1,0 +1,35 @@
+{
+  "id": "font-pairing-fa",
+  "title": "Persian and Latin font pairing",
+  "title_fa": "ترکیب فونت فارسی",
+  "description": "Pick a headline and body font pairing for Persian text with a matching Latin typeface, sizes, weights and line height rules.",
+  "description_fa": "ترکیب فونت عنوان و متن فارسی را با فونت لاتین هماهنگ انتخاب می‌کند و اندازه، ضخامت و فاصلهٔ خطوط را مشخص می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "design",
+    "web"
+  ],
+  "tags": [
+    "فونت فارسی",
+    "تایپوگرافی",
+    "عنوان و متن",
+    "فونت لاتین",
+    "اندازه متن",
+    "خوانایی"
+  ],
+  "features": [
+    "ترکیب فونت عنوان و متن با دلیل",
+    "هم‌ترازی فونت لاتین با فارسی",
+    "جدول اندازه و ضخامت برای هر سطح",
+    "قواعد فاصله‌گذاری خطوط و نیم‌فاصله"
+  ],
+  "example": "برای سایت شرکت حقوقی‌مان دو فونت فارسی برای عنوان و متن پیشنهاد بده و فونت لاتین هماهنگ هم بگو",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

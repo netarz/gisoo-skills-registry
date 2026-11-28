@@ -1,0 +1,36 @@
+{
+  "id": "category-structure",
+  "title": "Store category structure",
+  "title_fa": "ساختار دسته‌بندی فروشگاه",
+  "description": "Design a logical category tree and naming for a product catalog, with rules for filters, depth and where each product belongs.",
+  "description_fa": "درخت دسته‌بندی منطقی و نام‌گذاری آن را برای کاتالوگ فروشگاه طراحی می‌کند؛ همراه با قواعد فیلتر، عمق و جایگاه هر محصول.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ecommerce",
+    "web"
+  ],
+  "tags": [
+    "دسته‌بندی",
+    "ناوبری فروشگاه",
+    "فیلتر",
+    "کاتالوگ",
+    "ساختار سایت",
+    "طبقه‌بندی"
+  ],
+  "features": [
+    "درخت دسته‌بندی دو یا سه سطحی",
+    "نام‌گذاری از دید خریدار",
+    "فهرست فیلترهای هر دسته",
+    "قاعدهٔ محصول بین دو دسته",
+    "آزمون کارت‌مرتب‌سازی ساده برای تأیید"
+  ],
+  "example": "فروشگاه لوازم نوزاد دارم با حدود ۳۰۰ محصول و دسته‌بندی‌ام شلوغ شده، یک ساختار مرتب پیشنهاد بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

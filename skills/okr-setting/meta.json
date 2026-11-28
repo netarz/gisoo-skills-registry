@@ -1,0 +1,35 @@
+{
+  "id": "okr-setting",
+  "title": "OKR setting for teams",
+  "title_fa": "تعیین اهداف OKR برای تیم",
+  "description": "Turn a vague team ambition into a few objectives with measurable key results, a baseline, a target and a weekly check-in routine.",
+  "description_fa": "از یک آرزوی کلی برای تیم، هدف روشن و نتایج کلیدی قابل‌اندازه‌گیری با مقدار فعلی، مقدار هدف و روش پیگیری هفتگی می‌سازد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "business",
+    "planning"
+  ],
+  "tags": [
+    "اهداف",
+    "OKR",
+    "نتایج کلیدی",
+    "برنامه‌ریزی فصلی",
+    "تیم",
+    "سنجش"
+  ],
+  "features": [
+    "هدف الهام‌بخش و کوتاه در هر فصل",
+    "دو تا چهار نتیجهٔ کلیدی عددی برای هر هدف",
+    "مقدار فعلی و مقدار هدف کنار هر عدد",
+    "روش نمره‌دهی و جلسهٔ مرور هفتگی"
+  ],
+  "example": "تیم فروش ما پنج نفره است و می‌خواهیم فصل بعد فروش آنلاین را بالا ببریم. OKR فصل را برایمان بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

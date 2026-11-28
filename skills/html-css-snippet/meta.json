@@ -1,0 +1,34 @@
+{
+  "id": "html-css-snippet",
+  "title": "Clean HTML and CSS snippet builder",
+  "title_fa": "ساخت قطعه HTML و CSS",
+  "description": "Produce a clean, accessible, responsive HTML and CSS block for a common page section such as a hero, card grid, navbar or form.",
+  "description_fa": "برای بخش‌های رایج صفحه مثل هدر، کارت‌ها، منو یا فرم، کد HTML و CSS تمیز، واکنش‌گرا و قابل‌دسترس می‌نویسد و ساختارش را توضیح می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "web"
+  ],
+  "tags": [
+    "اچ‌تی‌ام‌ال",
+    "سی‌اس‌اس",
+    "قطعه کد",
+    "واکنش‌گرا",
+    "فلکس",
+    "گرید"
+  ],
+  "features": [
+    "ساختار معنایی با تگ‌های درست",
+    "چینش واکنش‌گرا با Flex یا Grid",
+    "رنگ و فاصله‌ها در متغیرهای CSS",
+    "نکته‌های دسترسی‌پذیری مثل alt و برچسب فرم"
+  ],
+  "example": "یک بخش کارت‌های سه‌ستونی برای معرفی خدمات بنویس که در موبایل یک‌ستونی شود، با HTML و CSS ساده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

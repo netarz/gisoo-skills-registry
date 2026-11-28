@@ -1,0 +1,35 @@
+{
+  "id": "stakeholder-map",
+  "title": "Stakeholder map",
+  "title_fa": "نقشه ذینفعان",
+  "description": "Identify everyone affected by or able to influence a project, rank them by influence and interest, and plan how to communicate with each group.",
+  "description_fa": "افراد و گروه‌های اثرگذار و اثرپذیر پروژه را شناسایی، بر پایهٔ نفوذ و علاقه دسته‌بندی و برای هر دسته شیوهٔ ارتباط را مشخص می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "planning",
+    "business"
+  ],
+  "tags": [
+    "ذینفع",
+    "ارتباطات",
+    "مدیریت پروژه",
+    "نفوذ",
+    "نیازها",
+    "همکاران"
+  ],
+  "features": [
+    "فهرست کامل ذینفعان داخلی و بیرونی",
+    "جایگاه هر ذینفع در ماتریس نفوذ و علاقه",
+    "نیاز و نگرانی اصلی هر گروه",
+    "برنامهٔ ارتباط با تناوب و کانال"
+  ],
+  "example": "می‌خواهم در شرکتمان سیستم حضور و غیاب جدید راه بیندازم. چه کسانی را باید در جریان بگذارم و چطور؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

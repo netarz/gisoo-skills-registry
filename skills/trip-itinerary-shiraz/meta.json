@@ -1,0 +1,34 @@
+{
+  "id": "trip-itinerary-shiraz",
+  "title": "Three-day Shiraz itinerary",
+  "title_fa": "سفر سه‌روزه شیراز",
+  "description": "Build a realistic three-day Shiraz and Fars itinerary that groups sights by area, balances pace with rest and food, and lists what to check before leaving.",
+  "description_fa": "برنامهٔ سه‌روزهٔ واقع‌بینانه برای شیراز و اطراف می‌سازد؛ جاها را بر پایهٔ نزدیکی گروه می‌کند، استراحت و غذا را هم می‌گنجاند و موارد لازم برای بررسی پیش از سفر را می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "daily-life"
+  ],
+  "tags": [
+    "شیراز",
+    "برنامهٔ سفر",
+    "تخت‌جمشید",
+    "حافظیه",
+    "سفر سه‌روزه",
+    "گردشگری"
+  ],
+  "features": [
+    "گروه‌بندی دیدنی‌ها به سه ناحیهٔ جغرافیایی",
+    "زمان‌بندی صبح، ظهر و عصر با فاصلهٔ استراحت",
+    "پیشنهاد غذا و بازار برای هر روز",
+    "فهرست موارد قابل‌بررسی مثل ساعت بازدید و بلیت"
+  ],
+  "example": "سه روز می‌خواهم با همسرم شیراز بروم، اول اردیبهشت. یک برنامهٔ متعادل بچین که خسته نشویم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

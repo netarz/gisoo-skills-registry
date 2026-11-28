@@ -1,0 +1,35 @@
+{
+  "id": "camping-checklist",
+  "title": "Camping and nature trip checklist",
+  "title_fa": "چک‌لیست طبیعت‌گردی",
+  "description": "Build a camping or day-hike checklist covering shelter, food and water, clothing layers, first aid and safety, matched to the season and group.",
+  "description_fa": "چک‌لیست طبیعت‌گردی و کمپ را شامل سرپناه، غذا و آب، لایه‌های لباس، کمک‌های اولیه و ایمنی می‌سازد؛ متناسب با فصل و گروه.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "daily-life",
+    "checklist"
+  ],
+  "tags": [
+    "طبیعت‌گردی",
+    "کمپینگ",
+    "چادر",
+    "کوهنوردی",
+    "ایمنی طبیعت",
+    "چک‌لیست"
+  ],
+  "features": [
+    "فهرست جداگانه برای یک‌روزه و شب‌مانی",
+    "حساب آب و غذا برای هر نفر",
+    "لایه‌بندی لباس بر پایهٔ دمای شب",
+    "قواعد ایمنی و حفظ محیط‌زیست"
+  ],
+  "example": "آخر هفته با چهار دوست می‌خواهیم کنار یک دریاچه شب‌مانی کنیم، اوایل پاییز. چه چیزهایی ببریم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

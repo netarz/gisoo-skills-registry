@@ -1,0 +1,34 @@
+{
+  "id": "tarikh-shamsi-convert",
+  "title": "Jalali and Gregorian date conversion",
+  "title_fa": "تبدیل تاریخ شمسی و میلادی",
+  "description": "Convert important dates between Jalali and Gregorian calendars and count the days between them, explaining the steps so the user can check.",
+  "description_fa": "تاریخ‌های مهم را بین شمسی و میلادی تبدیل می‌کند و فاصلهٔ روزها را می‌شمارد؛ مراحل محاسبه را هم می‌نویسد تا کاربر بتواند کنترل کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "office",
+    "daily-life"
+  ],
+  "tags": [
+    "تاریخ شمسی",
+    "تاریخ میلادی",
+    "تبدیل تاریخ",
+    "فاصلهٔ روز",
+    "سال کبیسه"
+  ],
+  "features": [
+    "تبدیل شمسی به میلادی و برعکس",
+    "شمارش روزهای بین دو تاریخ",
+    "نمایش مراحل برای کنترل",
+    "تذکر دربارهٔ سال کبیسه و ابهام ساعت"
+  ],
+  "example": "۱۴ بهمن ۱۴۰۴ چه تاریخی میلادی است و تا ۱ اردیبهشت ۱۴۰۵ چند روز مانده؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

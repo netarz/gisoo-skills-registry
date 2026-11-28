@@ -1,0 +1,35 @@
+{
+  "id": "lean-canvas",
+  "title": "Lean canvas for a startup idea",
+  "title_fa": "بوم ناب",
+  "description": "Put a startup idea on a lean canvas with problem, solution, key metrics and unfair advantage, and rank which assumption to test first.",
+  "description_fa": "ایدهٔ استارتاپی را روی بوم ناب می‌نویسد؛ مسئله، راه‌حل، شاخص‌ها و مزیت متمایز را روشن می‌کند و ریسکی‌ترین فرض را برای آزمون اول انتخاب می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "business",
+    "product"
+  ],
+  "tags": [
+    "بوم ناب",
+    "استارتاپ",
+    "ایده",
+    "مسئله",
+    "راه‌حل",
+    "آزمون فرض"
+  ],
+  "features": [
+    "نه بخش بوم ناب با ترتیب درست پر کردن",
+    "سه مسئلهٔ اصلی و گزینه‌های فعلی مشتری",
+    "شاخص‌های کلیدی قابل‌اندازه",
+    "رتبه‌بندی فرض‌ها و طرح آزمون اول"
+  ],
+  "example": "ایده‌ام اپلیکیشنی برای هماهنگی نوبت دندان‌پزشکی‌هاست؛ آن را روی بوم ناب بنویس و بگو اول چه چیزی را آزمایش کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "speech-writing",
+  "title": "Speech writing",
+  "title_fa": "متن سخنرانی",
+  "description": "Write a speech with an opening, a body of two to three points and a closing, fitted to the occasion, audience and speaking time.",
+  "description_fa": "متن سخنرانی با مقدمه، بدنه و جمع‌بندی می‌نویسد که به مناسبت، شنونده‌ها و زمان صحبت شما بخورد و گفتنی باشد، نه فقط خواندنی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "writing",
+    "career"
+  ],
+  "tags": [
+    "سخنرانی",
+    "نطق",
+    "مراسم",
+    "ارائه",
+    "مقدمه",
+    "متن گفتاری"
+  ],
+  "features": [
+    "محاسبهٔ طول متن بر اساس زمان سخنرانی",
+    "شروع با قلاب برای شنونده",
+    "سه نکتهٔ اصلی با مثال",
+    "جمع‌بندی و جملهٔ پایانی ماندگار"
+  ],
+  "example": "فردا در جشن بازنشستگی همکارم هفت دقیقه صحبت دارم؛ یک متن گرم و کمی طنز برایم بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

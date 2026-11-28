@@ -1,0 +1,35 @@
+{
+  "id": "cash-flow-forecast",
+  "title": "Cash flow forecast",
+  "title_fa": "پیش‌بینی جریان نقدی",
+  "description": "Build a month-by-month forecast of cash coming in and going out, find the weeks money runs short and plan what to do about it.",
+  "description_fa": "ورودی و خروجی نقد چند ماه آینده را ماه‌به‌ماه می‌چیند، ماه‌های کم‌بود نقدینگی را پیدا می‌کند و راه‌های پوشش آن را پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "finance",
+    "planning"
+  ],
+  "tags": [
+    "جریان نقدی",
+    "نقدینگی",
+    "پیش‌بینی",
+    "چک",
+    "موجودی بانک",
+    "بودجه ماهانه"
+  ],
+  "features": [
+    "جدول ماه‌به‌ماه ورودی و خروجی",
+    "ثبت چک‌ها و اقساط در سررسید واقعی",
+    "تشخیص ماه‌های کمبود نقدینگی",
+    "سه راهکار برای پر کردن شکاف"
+  ],
+  "example": "برای شش ماه آینده پیش‌بینی جریان نقدی بساز؛ موجودی بانکم ۴۰ میلیون است و دو چک ۳۰ میلیونی در ماه سوم و پنجم دارم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

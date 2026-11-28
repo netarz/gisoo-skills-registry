@@ -1,0 +1,34 @@
+{
+  "id": "walking-habit",
+  "title": "Gradual daily walking plan",
+  "title_fa": "برنامه پیاده‌روی تدریجی",
+  "description": "Build a gradual four-week walking plan that raises daily steps or minutes from the user's current baseline, with fallback rules for missed days.",
+  "description_fa": "برنامهٔ چهار هفتهٔ پیاده‌روی می‌سازد که از میزان فعلی شما شروع می‌شود، کم‌کم بالا می‌رود و برای روزهای از دست رفته تکلیف روشن دارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "health",
+    "productivity"
+  ],
+  "tags": [
+    "پیاده‌روی",
+    "عادت‌سازی",
+    "گام‌شمار",
+    "تحرک",
+    "برنامه هفتگی"
+  ],
+  "features": [
+    "نقطهٔ شروع بر پایهٔ میانگین واقعی خودتان",
+    "افزایش پلکانی با سقف هفتگی",
+    "قاعدهٔ جبران روزهای از دست رفته",
+    "زمان‌بندی پیشنهادی در برنامهٔ روزانه"
+  ],
+  "example": "روزی حدود سه هزار قدم راه می‌روم و می‌خواهم تا یک ماه دیگر به هشت هزار قدم برسم، برنامه بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

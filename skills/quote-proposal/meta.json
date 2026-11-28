@@ -1,0 +1,36 @@
+{
+  "id": "quote-proposal",
+  "title": "Quote and proposal writing",
+  "title_fa": "نگارش پیش‌فاکتور و پیشنهاد فنی-مالی",
+  "description": "Write a clear quote or technical-financial proposal with scope, deliverables, timeline, terms and options, so the client can decide quickly.",
+  "description_fa": "پیش‌فاکتور یا پیشنهاد فنی-مالی منظم می‌نویسد؛ با دامنهٔ کار، خروجی‌ها، زمان‌بندی، شرایط پرداخت و گزینه‌ها تا مشتری سریع تصمیم بگیرد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "sales",
+    "business"
+  ],
+  "tags": [
+    "پیشنهاد قیمت",
+    "پیش‌فاکتور",
+    "پروپوزال",
+    "دامنه کار",
+    "شرایط پرداخت",
+    "مناقصه"
+  ],
+  "features": [
+    "خلاصهٔ مدیریتی یک‌صفحه‌ای",
+    "دامنهٔ کار و موارد خارج از آن",
+    "زمان‌بندی با نقاط تحویل",
+    "سه گزینهٔ پکیج",
+    "شرایط پرداخت و اعتبار پیشنهاد"
+  ],
+  "example": "برای طراحی و راه‌اندازی سایت یک شرکت بازرگانی پیشنهاد قیمت و برنامهٔ زمانی بنویس. مشتری سه فرد در جلسه است",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

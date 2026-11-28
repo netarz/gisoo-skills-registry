@@ -1,0 +1,36 @@
+{
+  "id": "ticket-summary",
+  "title": "Support conversation summary",
+  "title_fa": "خلاصه گفتگوی پشتیبانی",
+  "description": "Summarize a long support thread into a handover note with the problem, what was tried, current status and the next step.",
+  "description_fa": "تاریخچهٔ طولانی یک تیکت یا گفت‌وگو را به یادداشت تحویل‌دهی خلاصه می‌کند؛ مشکل، اقدام‌های انجام‌شده، وضعیت فعلی و گام بعد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "support",
+    "productivity"
+  ],
+  "tags": [
+    "خلاصه تیکت",
+    "تحویل پرونده",
+    "پشتیبانی",
+    "یادداشت داخلی",
+    "پیگیری",
+    "همکار"
+  ],
+  "features": [
+    "شرح مشکل در دو جمله",
+    "خط زمانی اقدام‌های انجام‌شده",
+    "وضعیت فعلی و آنچه معلق است",
+    "گام بعدی و مسئول آن",
+    "علامت‌گذاری اطلاعات ناقص یا ضدونقیض"
+  ],
+  "example": "این گفت‌وگوی پنجاه‌پیامی با مشتری را برای همکار شیفت بعد خلاصه کن تا دوباره از اول نپرسد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

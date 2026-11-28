@@ -1,0 +1,36 @@
+{
+  "id": "value-proposition",
+  "title": "Value proposition statement",
+  "title_fa": "بیانیهٔ ارزش پیشنهادی",
+  "description": "Write a one-sentence value proposition from customer jobs, pains and gains, with a headline, subheadline and proof line to test.",
+  "description_fa": "وعدهٔ اصلی محصول را از روی کار، درد و سود مشتری در یک جمله می‌نویسد و تیتر، زیرتیتر و جملهٔ مدرک را برای آزمون آماده می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "marketing",
+    "product"
+  ],
+  "tags": [
+    "ارزش پیشنهادی",
+    "تیتر",
+    "جایگاه‌یابی",
+    "پیام اصلی",
+    "مزیت",
+    "وعده"
+  ],
+  "features": [
+    "نقشهٔ کار، درد و سود مشتری",
+    "سه جملهٔ ارزش با زاویه‌های متفاوت",
+    "تیتر و زیرتیتر آمادهٔ سایت",
+    "جملهٔ مدرک برای باورپذیری",
+    "آزمون پنج‌ثانیه‌ای فهم"
+  ],
+  "example": "سایت ما دورهٔ آنلاین حسابداری برای غیرحسابداران دارد. وعدهٔ اصلی‌اش را در یک جمله برایم بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

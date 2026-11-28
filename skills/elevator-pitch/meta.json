@@ -1,0 +1,36 @@
+{
+  "id": "elevator-pitch",
+  "title": "Thirty-second elevator pitch",
+  "title_fa": "معرفی سی‌ثانیه‌ای کسب‌وکار",
+  "description": "Write a spoken thirty-second introduction of a business in a clear formula, with short, medium and conversational versions and a closing question.",
+  "description_fa": "معرفی سی‌ثانیه‌ای کسب‌وکار یا ایده را با فرمول روشن می‌نویسد؛ سه نسخهٔ کوتاه، میانه و گفت‌وگومحور همراه یک پرسش پایانی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "business",
+    "career"
+  ],
+  "tags": [
+    "معرفی",
+    "پیچ کوتاه",
+    "گفت‌وگوی اول",
+    "شبکه‌سازی",
+    "برند شخصی",
+    "ارائه"
+  ],
+  "features": [
+    "فرمول مشکل، راه‌حل، دلیل باور",
+    "سه نسخه با طول متفاوت",
+    "جملهٔ شروع بدون تعارف خشک",
+    "پرسش پایانی برای ادامهٔ گفت‌وگو",
+    "تمرین برای گفتار طبیعی"
+  ],
+  "example": "صاحب یک کارگاه کوچک تولید شمع دست‌ساز هستم. می‌خواهم در یک همایش خودم را در سی ثانیه معرفی کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

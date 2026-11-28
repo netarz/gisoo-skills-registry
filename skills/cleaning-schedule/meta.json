@@ -1,0 +1,34 @@
+{
+  "id": "cleaning-schedule",
+  "title": "Home cleaning schedule",
+  "title_fa": "برنامهٔ نظافت خانه",
+  "description": "Build a daily, weekly and monthly cleaning schedule sized to the home and the time the user has, with tasks shared among household members.",
+  "description_fa": "جدول کارهای روزانه، هفتگی و ماهانهٔ نظافت را بر اساس اندازهٔ خانه و وقت شما می‌سازد و کارها را بین اعضای خانه تقسیم می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "lifestyle",
+    "planning"
+  ],
+  "tags": [
+    "نظافت خانه",
+    "جدول کارها",
+    "تمیزکاری",
+    "تقسیم کار",
+    "برنامهٔ هفتگی"
+  ],
+  "features": [
+    "کارهای ده‌دقیقه‌ای روزانه",
+    "چرخش هفتگی اتاق‌ها",
+    "فهرست ماهانهٔ کارهای سنگین",
+    "تقسیم کار بین اعضای خانواده"
+  ],
+  "example": "دو نفر شاغل هستیم و آخر هفته‌ها خسته‌ایم؛ یک برنامهٔ نظافت سبک و منصفانه برای خانهٔ هفتاد متری بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

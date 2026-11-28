@@ -1,0 +1,35 @@
+{
+  "id": "search-intent-map",
+  "title": "Search intent map for keywords",
+  "title_fa": "نقشه قصد جستجو",
+  "description": "Classify keywords by what the searcher wants (learn, compare, buy, find a place) and match each to the right page type.",
+  "description_fa": "کلیدواژه‌ها را بر اساس خواستهٔ جستجوگر (یادگرفتن، مقایسه، خرید، پیدا کردن مکان) دسته‌بندی می‌کند و نوع صفحهٔ مناسب هرکدام را مشخص می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "seo",
+    "marketing"
+  ],
+  "tags": [
+    "قصد جستجو",
+    "نیت کاربر",
+    "نوع صفحه",
+    "کلیدواژه",
+    "محتوای سایت",
+    "تحلیل نتایج"
+  ],
+  "features": [
+    "چهار دستهٔ قصد: اطلاعاتی، مقایسه‌ای، خرید، مراجعه",
+    "نشانه‌های واژگانی هر دسته در زبان فارسی",
+    "نوع صفحهٔ پیشنهادی برای هر کلیدواژه",
+    "روش کنترل با نگاه به نتایج صفحهٔ اول"
+  ],
+  "example": "این بیست کلیدواژه را بر اساس قصد کاربر دسته‌بندی کن و بگو هرکدام باید مقاله باشد یا صفحهٔ محصول",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

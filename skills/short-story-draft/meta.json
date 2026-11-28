@@ -1,0 +1,35 @@
+{
+  "id": "short-story-draft",
+  "title": "Short story drafting guide",
+  "title_fa": "پیش‌نویس داستان کوتاه",
+  "description": "Guide a user from a story idea through character want, conflict, scene list and a first draft of a short story.",
+  "description_fa": "از ایدهٔ اولیه تا خواسته و مانع شخصیت، فهرست صحنه‌ها و نگارش پیش‌نویس داستان کوتاه همراهی می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "writing",
+    "creative"
+  ],
+  "tags": [
+    "داستان کوتاه",
+    "صحنه‌بندی",
+    "شخصیت",
+    "کشمکش",
+    "پیش‌نویس",
+    "نویسندگی"
+  ],
+  "features": [
+    "تبدیل ایده به خواسته و مانع شخصیت",
+    "فهرست پنج تا هشت صحنه",
+    "پیش‌نویس با نمایش به‌جای توضیح",
+    "پیشنهاد پایان‌های جایگزین"
+  ],
+  "example": "ایده‌ام این است که پیرمردی هر روز در ایستگاه متروی بسته منتظر کسی می‌ماند؛ کمک کن داستان کوتاهش را بنویسم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "color-palette-choice",
+  "title": "Brand color palette selection",
+  "title_fa": "انتخاب پالت رنگ",
+  "description": "Choose a brand or project color palette with a main, secondary, accent and neutral set, reasons for each color and usage ratios.",
+  "description_fa": "پالت رنگ برند یا پروژه را با رنگ اصلی، مکمل، تأکیدی و خنثی انتخاب می‌کند و دلیل هر رنگ و نسبت استفاده‌اش را می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "design",
+    "marketing"
+  ],
+  "tags": [
+    "پالت رنگ",
+    "روان‌شناسی رنگ",
+    "هویت بصری",
+    "کنتراست",
+    "رنگ برند",
+    "طراحی"
+  ],
+  "features": [
+    "چهار نقش رنگ با دلیل انتخاب",
+    "نسبت استفادهٔ شصت-سی-ده",
+    "بررسی کنتراست متن و پس‌زمینه",
+    "هشدار فرهنگی و کاربردی رنگ‌ها"
+  ],
+  "example": "برای فروشگاه آنلاین لوازم کودک یک پالت رنگ با دلیل انتخاب بده؛ نمی‌خواهم کودکانه و شلوغ شود",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

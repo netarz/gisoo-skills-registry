@@ -1,0 +1,34 @@
+{
+  "id": "daily-plan-top3",
+  "title": "Daily plan around three main tasks",
+  "title_fa": "برنامهٔ روزانهٔ سه‌کاره",
+  "description": "Build a realistic day plan around three main tasks with time slots, small tasks batched together and a buffer for surprises.",
+  "description_fa": "برنامهٔ روز را حول سه کار اصلی می‌چیند؛ با زمان‌بندی، دسته‌کردن کارهای کوچک و فاصلهٔ اطمینان برای اتفاق‌های ناگهانی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "productivity",
+    "planning"
+  ],
+  "tags": [
+    "برنامهٔ روزانه",
+    "سه کار اصلی",
+    "اولویت",
+    "زمان‌بندی",
+    "تمرکز"
+  ],
+  "features": [
+    "انتخاب سه کار اصلی با معیار روشن",
+    "تخمین زمان واقع‌بینانه",
+    "دسته‌بندی کارهای کوچک در دو بازه",
+    "زمان اطمینان و مرور شبانه"
+  ],
+  "example": "امروز کلی کار دارم و نمی‌دانم از کجا شروع کنم؛ ۸ کار نوشته‌ام، یک برنامهٔ واقع‌بینانه از ۹ تا ۵ بچین",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "doctor-visit-prep",
+  "title": "Doctor visit preparation sheet",
+  "title_fa": "آماده‌سازی ویزیت پزشک",
+  "description": "Turn the user's symptoms, history and worries into a one-page sheet with a timeline and ranked questions to bring to a doctor's appointment.",
+  "description_fa": "علائم، سابقه و نگرانی‌های شما را به یک برگهٔ یک‌صفحه‌ای با خط زمانی و پرسش‌های اولویت‌دار برای همراه بردن به ویزیت تبدیل می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "health",
+    "productivity"
+  ],
+  "tags": [
+    "ویزیت",
+    "پزشک",
+    "علائم",
+    "پرسش",
+    "سابقه پزشکی"
+  ],
+  "features": [
+    "خط زمانی شروع و تغییر علائم",
+    "فهرست پرسش‌ها به ترتیب اهمیت",
+    "خلاصهٔ سابقه و داروها در چند خط",
+    "جای یادداشت برای پاسخ پزشک"
+  ],
+  "example": "سه هفته است که سردردهای صبحگاهی دارم و فردا نوبت دکتر دارم، کمک کن چیزی را فراموش نکنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

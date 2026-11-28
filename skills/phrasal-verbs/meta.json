@@ -1,0 +1,35 @@
+{
+  "id": "phrasal-verbs",
+  "title": "Phrasal verbs with examples",
+  "title_fa": "افعال دوکلمه‌ای رایج با مثال",
+  "description": "Teach common English phrasal verbs grouped by base verb or theme, with meanings, separability and short example sentences with a practice drill.",
+  "description_fa": "افعال دوکلمه‌ای رایج انگلیسی را بر اساس فعل پایه یا موضوع دسته‌بندی می‌کند و معنی، جدا شدن یا نشدن و جملهٔ نمونه و تمرین می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "language",
+    "education"
+  ],
+  "tags": [
+    "فعل دوکلمه‌ای",
+    "Phrasal Verb",
+    "انگلیسی",
+    "واژگان",
+    "مثال",
+    "تمرین"
+  ],
+  "features": [
+    "دسته‌بندی بر اساس فعل پایه یا موضوع",
+    "معنی ساده و نشانهٔ قابل‌جداشدن بودن",
+    "جملهٔ نمونه با ترجمه",
+    "تمرین جای خالی با پاسخ"
+  ],
+  "example": "ده فعل دوکلمه‌ای پرکاربرد با get و take را با مثال یاد بده و ازم تمرین بگیر",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

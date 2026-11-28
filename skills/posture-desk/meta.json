@@ -1,0 +1,34 @@
+{
+  "id": "posture-desk",
+  "title": "Desk posture and workstation setup",
+  "title_fa": "وضعیت بدن پشت میز کار",
+  "description": "Check the user's desk, chair and screen setup against simple ergonomic rules and give a short routine of micro-breaks and stretches.",
+  "description_fa": "چیدمان میز، صندلی و صفحه‌نمایش شما را با قاعده‌های ساده ارگونومی می‌سنجد و برنامهٔ کوتاه استراحت و حرکت کششی می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "health",
+    "productivity"
+  ],
+  "tags": [
+    "ارگونومی",
+    "کمردرد",
+    "میز کار",
+    "نشستن",
+    "حرکات کششی"
+  ],
+  "features": [
+    "چک‌لیست ارتفاع صندلی، میز و صفحه‌نمایش",
+    "قاعدهٔ زاویهٔ زانو، آرنج و گردن",
+    "برنامهٔ ریزاستراحت هر چند دقیقه",
+    "سه حرکت کششی ساده برای گردن و کمر"
+  ],
+  "example": "ده ساعت در روز پشت لپ‌تاپ می‌نشینم و گردن و کمرم درد می‌گیرد، چیدمان میزم را چطور درست کنم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "faq-builder",
+  "title": "FAQ builder",
+  "title_fa": "ساخت پرسش‌های متداول",
+  "description": "Turn past support chats or tickets into a clean, grouped list of frequent questions with short accurate answers.",
+  "description_fa": "از متن گفت‌وگوها و تیکت‌های گذشته، پرسش‌های پرتکرار را بیرون می‌کشد و فهرستی گروه‌بندی‌شده با پاسخ کوتاه و دقیق می‌سازد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "support",
+    "writing"
+  ],
+  "tags": [
+    "پرسش متداول",
+    "تیکت",
+    "پشتیبانی",
+    "تحلیل گفت‌وگو",
+    "راهنمای مشتری",
+    "پایگاه دانش"
+  ],
+  "features": [
+    "شمارش تکرار هر پرسش",
+    "ادغام پرسش‌های هم‌معنی",
+    "گروه‌بندی بر اساس مرحلهٔ مشتری",
+    "پاسخ کوتاه با پیوند به راهنمای کامل",
+    "فهرست پرسش‌هایی که پاسخ رسمی ندارند"
+  ],
+  "example": "این ۳۰ پیام پشتیبانی را بخوان و از آن‌ها بخش پرسش‌های متداول برای سایت‌مان بساز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

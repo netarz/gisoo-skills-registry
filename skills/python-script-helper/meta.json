@@ -1,0 +1,35 @@
+{
+  "id": "python-script-helper",
+  "title": "Small Python script helper",
+  "title_fa": "اسکریپت کوچک پایتون برای کار روزمره",
+  "description": "Write a short, readable Python script for an everyday task such as renaming files, processing CSV or merging Excel data, with run instructions and safety checks.",
+  "description_fa": "برای کاری روزمره مثل تغییر نام فایل‌ها، پردازش CSV یا ادغام داده‌های اکسل، اسکریپت کوتاه و خوانای پایتون می‌نویسد و روش اجرا و نکته‌های ایمنی را می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "programming",
+    "productivity"
+  ],
+  "tags": [
+    "پایتون",
+    "اسکریپت",
+    "اتوماسیون",
+    "CSV",
+    "فایل",
+    "کار روزمره"
+  ],
+  "features": [
+    "اسکریپت کوتاه با کامنت فارسی کم و روشن",
+    "روش نصب و اجرا گام‌به‌گام",
+    "حالت آزمایشی بدون تغییر فایل",
+    "توضیح خطاهای رایج هنگام اجرا"
+  ],
+  "example": "سیصد فایل عکس با نام‌های درهم دارم. یک اسکریپت پایتون بنویس که به ترتیب تاریخ تغییر، نام‌هایشان را عددی کند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

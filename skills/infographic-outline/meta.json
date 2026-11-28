@@ -1,0 +1,35 @@
+{
+  "id": "infographic-outline",
+  "title": "Infographic outline and copy",
+  "title_fa": "ساختار اینفوگرافیک",
+  "description": "Structure an infographic from raw data or an article into a story flow with sections, headline numbers, short copy and chart suggestions.",
+  "description_fa": "داده یا مقالهٔ خام را به اینفوگرافیک تبدیل می‌کند؛ جریان داستان، بخش‌ها، عددهای شاخص، متن کوتاه و نوع نمودار هر بخش را می‌چیند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "design",
+    "writing"
+  ],
+  "tags": [
+    "اینفوگرافیک",
+    "روایت داده",
+    "نمودار",
+    "بخش‌بندی",
+    "متن کوتاه",
+    "طراحی اطلاعات"
+  ],
+  "features": [
+    "یک پیام اصلی و جریان داستانی بخش‌ها",
+    "عدد شاخص هر بخش با متن کوتاه",
+    "پیشنهاد نوع نمودار متناسب با داده",
+    "منبع‌نویسی و فهرست محدودیت‌های داده"
+  ],
+  "example": "این آمار مصرف انرژی خانوارها را دارم. ساختار یک اینفوگرافیک عمودی با متن کوتاه برای هر بخش بساز",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

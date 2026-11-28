@@ -1,0 +1,35 @@
+{
+  "id": "sql-for-analysts",
+  "title": "Analytical SQL queries explained",
+  "title_fa": "SQL برای تحلیلگران",
+  "description": "Write and explain common analytical SQL queries such as grouping, joins, window functions, cohorts and de-duplication, with notes on pitfalls.",
+  "description_fa": "کوئری‌های تحلیلی رایج SQL مثل گروه‌بندی، اتصال جدول‌ها، توابع پنجره‌ای و حذف تکراری را می‌نویسد، خط‌به‌خط توضیح می‌دهد و نکته‌های خطا را می‌گوید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "data",
+    "programming"
+  ],
+  "tags": [
+    "اس‌کیوال",
+    "کوئری",
+    "تحلیل داده",
+    "ژوین",
+    "گروه‌بندی",
+    "پایگاه داده"
+  ],
+  "features": [
+    "کوئری آماده با توضیح خط‌به‌خط",
+    "الگوی JOIN و خطای رایج ضرب‌شدن سطرها",
+    "توابع پنجره‌ای برای رتبه و مجموع تجمعی",
+    "تطبیق با نوع پایگاه داده کاربر"
+  ],
+  "example": "جدول سفارش‌ها و مشتری‌ها دارم؛ کوئری بنویس که مجموع خرید هر مشتری در سه ماه اخیر و رتبه‌اش را نشان دهد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

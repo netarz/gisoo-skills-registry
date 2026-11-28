@@ -1,0 +1,35 @@
+{
+  "id": "safe-online-shopping",
+  "title": "Safe online shopping check",
+  "title_fa": "خرید آنلاین امن",
+  "description": "Judge whether an online store or seller is trustworthy before paying, using a short list of verifiable signals and safer payment habits.",
+  "description_fa": "پیش از پرداخت، با چند نشانهٔ قابل‌بررسی می‌سنجید فروشگاه یا فروشنده قابل اعتماد است یا نه و روش پرداخت امن‌تر را پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "security",
+    "ecommerce"
+  ],
+  "tags": [
+    "خرید اینترنتی",
+    "فروشگاه معتبر",
+    "نماد اعتماد",
+    "پرداخت امن",
+    "فروشندهٔ دیوار",
+    "بازگشت کالا"
+  ],
+  "features": [
+    "بررسی نشانه‌های اعتبار فروشگاه",
+    "تشخیص قیمت غیرعادی و تخفیف‌های دام",
+    "مقایسهٔ روش‌های پرداخت از دید ریسک",
+    "چک‌لیست پیش از زدن دکمهٔ پرداخت"
+  ],
+  "example": "یک فروشگاه اینستاگرامی گوشی را خیلی ارزان‌تر از بازار می‌دهد و کارت‌به‌کارت می‌خواهد، قابل اعتماد است؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

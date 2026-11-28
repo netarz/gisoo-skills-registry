@@ -1,0 +1,34 @@
+{
+  "id": "chores-for-kids",
+  "title": "Age-appropriate chores chart",
+  "title_fa": "تقسیم کار کودکان بر اساس سن",
+  "description": "Build an age-appropriate chore list and a simple weekly chart for children, with a reward approach that avoids paying for basic family duties.",
+  "description_fa": "فهرست کارهای مناسب سن کودک و جدول هفتگی ساده می‌سازد، با روشی برای تشویق که وظایف پایهٔ خانواده را به پول گره نمی‌زند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "family",
+    "education"
+  ],
+  "tags": [
+    "کار خانه کودک",
+    "مسئولیت‌پذیری",
+    "جدول پاداش",
+    "وظایف",
+    "تربیت"
+  ],
+  "features": [
+    "فهرست کار متناسب با سن",
+    "جدول هفتگی با تیک و شکل",
+    "تفاوت وظیفهٔ پایه و کار اضافه با پاداش",
+    "روش آموزش یک کار قدم‌به‌قدم"
+  ],
+  "example": "دو بچه‌ام پنج و ده ساله‌اند و هیچ کاری در خانه نمی‌کنند؛ جدول کارهای مناسب سن‌شان بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

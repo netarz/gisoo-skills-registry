@@ -1,0 +1,34 @@
+{
+  "id": "voiceover-script",
+  "title": "Voiceover script with timing",
+  "title_fa": "متن گوینده",
+  "description": "Write narration for a video or ad that fits a target duration, with pacing, pauses and pronunciation notes for the voice artist.",
+  "description_fa": "متن گویندگی ویدیو یا تیزر را متناسب با مدت هدف می‌نویسد، با زمان‌بندی، مکث‌ها و نکته‌های تلفظ برای گوینده.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "media",
+    "writing"
+  ],
+  "tags": [
+    "گویندگی",
+    "متن گوینده",
+    "روایت",
+    "تیزر",
+    "زمان‌بندی"
+  ],
+  "features": [
+    "متن هم‌اندازه با مدت هدف",
+    "علامت مکث و تأکید برای گوینده",
+    "نکتهٔ تلفظ برای نام‌ها و اعداد",
+    "نسخهٔ کوتاه‌تر برای وقت کم"
+  ],
+  "example": "یک تیزر ۳۰ ثانیه‌ای برای معرفی اپلیکیشن سفارش غذا لازم دارم، متن گوینده را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

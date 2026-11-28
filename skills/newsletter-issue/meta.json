@@ -1,0 +1,35 @@
+{
+  "id": "newsletter-issue",
+  "title": "Email newsletter issue",
+  "title_fa": "شمارهٔ خبرنامهٔ ایمیلی",
+  "description": "Assemble one issue of an email newsletter from fixed sections, a strong subject line and a single call to action.",
+  "description_fa": "یک شمارهٔ خبرنامهٔ ایمیلی با بخش‌های ثابت، عنوان ایمیل و یک دعوت به اقدام می‌سازد تا هر شماره سریع آماده شود.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "writing",
+    "marketing"
+  ],
+  "tags": [
+    "خبرنامه",
+    "ایمیل",
+    "بخش‌های ثابت",
+    "موضوع ایمیل",
+    "مخاطب",
+    "دعوت به اقدام"
+  ],
+  "features": [
+    "سه گزینهٔ موضوع ایمیل",
+    "بخش‌های ثابت قابل‌تکرار هر ماه",
+    "یک دعوت به اقدام اصلی",
+    "متن پیش‌نمایش (پری‌هدر) کوتاه"
+  ],
+  "example": "خبرنامهٔ ماهانهٔ فروشگاه لوازم ورزشی‌مان را بنویس؛ دو محصول جدید و یک مقالهٔ آموزشی داریم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

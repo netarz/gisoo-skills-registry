@@ -1,0 +1,34 @@
+{
+  "id": "gozaresh-karkard",
+  "title": "Monthly work report writer",
+  "title_fa": "گزارش کارکرد ماهانه",
+  "description": "Turn rough notes into a monthly work report with achievements, numbers, blockers and next month's plan for a manager.",
+  "description_fa": "یادداشت‌های پراکندهٔ کاری را به گزارش ماهانه تبدیل می‌کند؛ دستاوردها، عددها، مشکلات و برنامهٔ ماه بعد برای مدیر.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "office",
+    "career"
+  ],
+  "tags": [
+    "گزارش کار",
+    "کارکرد ماهانه",
+    "دستاورد",
+    "مدیر",
+    "برنامهٔ ماه بعد"
+  ],
+  "features": [
+    "خلاصهٔ سه‌خطی برای مدیر",
+    "دستاوردها همراه با عدد و اثر",
+    "بخش مشکلات و نیاز به کمک",
+    "برنامهٔ ماه بعد با اولویت"
+  ],
+  "example": "این یادداشت‌های کارهای آبانم است، از رویش یک گزارش کارکرد ماهانه حرفه‌ای برای مدیرم درست کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

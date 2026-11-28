@@ -1,0 +1,36 @@
+{
+  "id": "knowledge-base-article",
+  "title": "Knowledge base article",
+  "title_fa": "مقاله پایگاه دانش",
+  "description": "Write a support knowledge base article with a problem statement, prerequisites, numbered steps, expected result and troubleshooting.",
+  "description_fa": "مقالهٔ راهنمای پشتیبانی را با شرح مسئله، پیش‌نیازها، گام‌های شماره‌دار، نتیجهٔ مورد انتظار و بخش رفع اشکال می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "support",
+    "writing"
+  ],
+  "tags": [
+    "پایگاه دانش",
+    "راهنمای پشتیبانی",
+    "آموزش گام‌به‌گام",
+    "مقاله راهنما",
+    "رفع اشکال",
+    "خودسرویس"
+  ],
+  "features": [
+    "عنوان به زبان پرسش مشتری",
+    "پیش‌نیازها در ابتدای مقاله",
+    "گام‌های شماره‌دار با یک اقدام در هر گام",
+    "بخش «اگر نشد» برای خطاهای رایج",
+    "پیوند به مقاله‌های مرتبط"
+  ],
+  "example": "مقاله‌ای برای پایگاه دانشمان بنویس که توضیح بدهد مشتری چطور آدرس ارسال سفارشش را تغییر دهد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

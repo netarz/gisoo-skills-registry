@@ -1,0 +1,35 @@
+{
+  "id": "landing-page-wireframe",
+  "title": "Landing page text wireframe",
+  "title_fa": "وایرفریم صفحه فرود",
+  "description": "Lay out a landing page as an ordered list of sections with the purpose, content and call to action of each block, in plain text.",
+  "description_fa": "صفحهٔ فرود را به‌شکل فهرست بخش‌ها می‌چیند؛ برای هر بخش هدف، محتوا و فراخوان مشخص می‌شود تا طراح یا برنامه‌نویس مستقیم از آن استفاده کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "web",
+    "marketing"
+  ],
+  "tags": [
+    "صفحه فرود",
+    "وایرفریم",
+    "چینش",
+    "فراخوان",
+    "طراحی",
+    "تبدیل"
+  ],
+  "features": [
+    "ترتیب بخش‌ها بر پایهٔ پرسش‌های ذهن مخاطب",
+    "هدف و محتوای هر بخش",
+    "محل و متن دکمه‌های فراخوان",
+    "نسخهٔ موبایل با ترتیب ساده‌تر"
+  ],
+  "example": "یک وایرفریم متنی برای صفحهٔ فرود دورهٔ آنلاین آشپزی بنویس که هدفش ثبت‌نام در لیست انتظار است",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

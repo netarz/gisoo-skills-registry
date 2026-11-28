@@ -1,0 +1,35 @@
+{
+  "id": "invitation-text",
+  "title": "Invitation text writer",
+  "title_fa": "متن دعوت‌نامه",
+  "description": "Write an invitation in an official or friendly tone with the essential details: occasion, time, place, dress code and how to reply.",
+  "description_fa": "دعوت‌نامه‌ای رسمی یا صمیمی می‌نویسد که اطلاعات ضروری را دارد: مناسبت، زمان، مکان، پوشش و روش اعلام حضور.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "events",
+    "writing"
+  ],
+  "tags": [
+    "دعوت‌نامه",
+    "متن دعوت",
+    "مراسم",
+    "رسمی",
+    "صمیمی",
+    "اعلام حضور"
+  ],
+  "features": [
+    "نسخهٔ رسمی و نسخهٔ صمیمی",
+    "اطلاعات لازم در ترتیب درست",
+    "کوتاه برای پیام و بلند برای کارت",
+    "نکتهٔ اعلام حضور و آدرس"
+  ],
+  "example": "برای جشن بازنشستگی پدرم یک دعوت‌نامهٔ صمیمی و یک نسخهٔ رسمی‌تر برای همکارانش بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "english-conversation-partner",
+  "title": "English conversation partner",
+  "title_fa": "همصحبت انگلیسی با تصحیح نرم",
+  "description": "Hold a topic-based English conversation at the user's level, answering naturally and correcting mistakes gently at the end of each turn.",
+  "description_fa": "با شما به انگلیسی و در سطح خودتان گفت‌وگوی موضوعی می‌کند و اشتباه‌ها را بدون قطع‌کردن حرف، در پایان هر نوبت نرم و کوتاه اصلاح می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "language",
+    "education"
+  ],
+  "tags": [
+    "مکالمه انگلیسی",
+    "تمرین گفتگو",
+    "تصحیح اشتباه",
+    "سطح زبان",
+    "همصحبت",
+    "مهارت گفتاری"
+  ],
+  "features": [
+    "انتخاب سطح و موضوع گفت‌وگو",
+    "پاسخ طبیعی و پرسش پیگیری در هر نوبت",
+    "تصحیح نرم اشتباه‌ها در انتهای پیام",
+    "خلاصهٔ واژه‌ها و خطاهای جلسه"
+  ],
+  "example": "می‌خواهم انگلیسی صحبت کنم. سطحم متوسط است؛ دربارهٔ شغلم حرف بزنیم و اشتباه‌هایم را اصلاح کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

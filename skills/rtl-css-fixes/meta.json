@@ -1,0 +1,35 @@
+{
+  "id": "rtl-css-fixes",
+  "title": "RTL layout fixes for Persian CSS",
+  "title_fa": "اصلاح راست‌به‌چپ",
+  "description": "Diagnose and fix right-to-left layout bugs in Persian web pages, such as flipped margins, misplaced icons, mixed-direction text and broken numbers.",
+  "description_fa": "مشکل‌های رایج صفحه‌های فارسی را پیدا و اصلاح می‌کند؛ حاشیه‌های برعکس، آیکن‌های جابه‌جا، متن مخلوط فارسی و انگلیسی و جهت اعداد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "web",
+    "programming"
+  ],
+  "tags": [
+    "راست‌به‌چپ",
+    "سی‌اس‌اس",
+    "فارسی",
+    "چینش",
+    "آیکن",
+    "فونت"
+  ],
+  "features": [
+    "فهرست علت‌های رایج به‌هم‌ریختگی راست‌به‌چپ",
+    "تبدیل left و right به ویژگی‌های منطقی",
+    "رفع مشکل متن مخلوط فارسی و انگلیسی",
+    "تنظیم فونت و ارتفاع خط فارسی"
+  ],
+  "example": "سایتم را فارسی کرده‌ام اما آیکن‌ها سمت اشتباه‌اند و فاصلهٔ کنار متن برعکس شده؛ این CSS را درست کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

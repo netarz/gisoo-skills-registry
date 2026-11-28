@@ -1,0 +1,35 @@
+{
+  "id": "data-dictionary",
+  "title": "Data dictionary writer",
+  "title_fa": "فرهنگ داده",
+  "description": "Document every column of a dataset with its meaning, type, allowed values, unit, source and caveats so anyone can use the data correctly.",
+  "description_fa": "هر ستون یک مجموعه‌داده را با معنا، نوع، مقدارهای مجاز، واحد، منبع و نکتهٔ احتیاط مستند می‌کند تا هر کسی بتواند درست از داده استفاده کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "data",
+    "productivity"
+  ],
+  "tags": [
+    "فرهنگ داده",
+    "مستندسازی",
+    "ستون",
+    "تعریف",
+    "متادیتا",
+    "مجموعه‌داده"
+  ],
+  "features": [
+    "جدول تعریف هر ستون با نوع و واحد",
+    "مقدارهای مجاز و معنی هرکدام",
+    "قاعدهٔ محاسبهٔ ستون‌های مشتق",
+    "بخش تاریخچه و مسئول داده"
+  ],
+  "example": "یک جدول سفارش با پانزده ستون دارم که هر کسی معنی آن را جور دیگری می‌فهمد؛ فرهنگ داده‌اش را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

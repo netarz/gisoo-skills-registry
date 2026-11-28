@@ -1,0 +1,34 @@
+{
+  "id": "plot-structure",
+  "title": "Plot structure with turning points",
+  "title_fa": "ساختار پیرنگ و نقاط عطف",
+  "description": "Shape a story into three acts with clear turning points, escalating conflict and a satisfying ending, using the writer's premise and character.",
+  "description_fa": "داستان نویسنده را در سه پرده با نقاط عطف روشن، تضاد فزاینده و پایانی منسجم ساختار می‌دهد؛ بر پایهٔ فرض داستان و شخصیت اصلی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "creative",
+    "writing"
+  ],
+  "tags": [
+    "پیرنگ",
+    "سه‌پرده",
+    "نقطهٔ عطف",
+    "طرح داستان",
+    "اوج"
+  ],
+  "features": [
+    "نقشهٔ سه‌پرده با درصد تقریبی هر بخش",
+    "هفت نقطهٔ عطف مشخص",
+    "بالا‌بردن تدریجی فشار",
+    "بازبینی پایان با خواسته و نیاز شخصیت"
+  ],
+  "example": "ایدهٔ داستانم را دارم ولی وسطش گم می‌شوم، کمک کن ساختار سه‌پرده و نقاط عطف را بچینم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

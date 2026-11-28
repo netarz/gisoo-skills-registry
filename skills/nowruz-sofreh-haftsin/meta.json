@@ -1,0 +1,34 @@
+{
+  "id": "nowruz-sofreh-haftsin",
+  "title": "Nowruz shopping and spring cleaning plan",
+  "title_fa": "برنامه نوروز: خانه‌تکانی و هفت‌سین",
+  "description": "Build a dated checklist for Nowruz spring cleaning, shopping and the Haft-sin table, spread over the weeks before the new year.",
+  "description_fa": "فهرست خرید و خانه‌تکانی نوروز را با تاریخ و ترتیب هفته‌به‌هفته می‌سازد و چیدمان سفرهٔ هفت‌سین و پذیرایی را هم یادآوری می‌کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "lifestyle",
+    "events"
+  ],
+  "tags": [
+    "نوروز",
+    "خانه‌تکانی",
+    "هفت‌سین",
+    "خرید عید",
+    "پذیرایی عید"
+  ],
+  "features": [
+    "برنامهٔ هفته‌به‌هفته از اسفند تا ۲۹ آخر سال",
+    "فهرست خرید دسته‌بندی‌شده",
+    "فهرست هفت‌سین با گزینه‌های جایگزین",
+    "برنامهٔ پذیرایی روزهای دید و بازدید"
+  ],
+  "example": "دو هفته تا عید مانده و هنوز خانه‌تکانی نکرده‌ام؛ یک برنامهٔ مرحله‌ای برای اتاق‌ها و خرید بده",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

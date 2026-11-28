@@ -1,0 +1,35 @@
+{
+  "id": "changelog-writing",
+  "title": "Changelog in Keep a Changelog style",
+  "title_fa": "تاریخچه تغییرات",
+  "description": "Maintain a structured changelog by version with Added, Changed, Fixed and Removed sections, semantic version hints and dates.",
+  "description_fa": "تاریخچهٔ تغییرات پروژه را نسخه‌به‌نسخه با بخش‌های افزوده، تغییرکرده، رفع‌شده و حذف‌شده و با پیشنهاد شمارهٔ نسخه می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "product",
+    "programming"
+  ],
+  "tags": [
+    "تاریخچه تغییرات",
+    "CHANGELOG",
+    "نسخه‌گذاری معنایی",
+    "توسعه‌دهنده",
+    "مخزن کد",
+    "مستندسازی"
+  ],
+  "features": [
+    "دسته‌بندی استاندارد Added و Changed و Fixed و Removed",
+    "پیشنهاد افزایش نسخهٔ اصلی، فرعی یا وصله",
+    "بخش Unreleased برای تغییرات در راه",
+    "بخش هشدار برای تغییرهای ناسازگار"
+  ],
+  "example": "از روی این لیست کامیت‌ها فایل CHANGELOG پروژه‌ام را بنویس و بگو شمارهٔ نسخهٔ بعدی چه باشد",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

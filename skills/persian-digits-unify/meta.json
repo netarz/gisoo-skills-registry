@@ -1,0 +1,35 @@
+{
+  "id": "persian-digits-unify",
+  "title": "Persian and Latin digits unifier",
+  "title_fa": "یکدست‌سازی ارقام",
+  "description": "Unify Persian, Latin and Arabic-Indic digits in a text by context, keeping codes, phone numbers, formulas and years in the right form.",
+  "description_fa": "ارقام فارسی، لاتین و عربی را در متن با توجه به نوع کاربرد یکدست می‌کند و کدها، شماره‌ها و فرمول‌ها را در شکل درست نگه می‌دارد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "editing-fa",
+    "data"
+  ],
+  "tags": [
+    "ارقام",
+    "اعداد فارسی",
+    "یکدست‌سازی",
+    "جداکنندهٔ هزارگان",
+    "تاریخ شمسی",
+    "ویرایش"
+  ],
+  "features": [
+    "انتخاب نوع رقم بر اساس مقصد متن",
+    "جداکنندهٔ هزارگان و اعشار فارسی",
+    "استثنا برای کد، پیوند و فرمول",
+    "فهرست مواردی که به تصمیم شما نیاز دارند"
+  ],
+  "example": "گزارش من ارقام فارسی و انگلیسی قاطی دارد؛ همه را برای چاپ فارسی یکدست کن ولی کدهای محصول را نگه دار",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

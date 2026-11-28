@@ -1,0 +1,36 @@
+{
+  "id": "refund-request-reply",
+  "title": "Refund reply",
+  "title_fa": "پاسخ درخواست استرداد",
+  "description": "Reply to a customer's request for a refund or return, covering approval, rejection or partial cases with clear steps and times.",
+  "description_fa": "به درخواست بازگشت وجه یا کالا پاسخ شفاف می‌دهد؛ چه پذیرفته شود، چه رد شود، چه نیمه‌پذیرفته؛ با مراحل و زمان مشخص.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "support",
+    "ecommerce"
+  ],
+  "tags": [
+    "استرداد وجه",
+    "بازگشت کالا",
+    "درخواست مرجوعی",
+    "پاسخ به مشتری",
+    "پشتیبانی",
+    "مالی"
+  ],
+  "features": [
+    "سه الگوی پذیرش، رد و پذیرش جزئی",
+    "توضیح شفاف دلیل تصمیم",
+    "مراحل و زمان تقریبی بازگشت پول",
+    "پرسش اطلاعات لازم از مشتری",
+    "رد درخواست با لحن محترمانه و پیشنهاد جایگزین"
+  ],
+  "example": "مشتری می‌گوید کالا را سه روز پیش گرفته و می‌خواهد پولش را پس بگیرد چون رنگش فرق دارد؛ جواب بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "onboarding-welcome",
+  "title": "Customer onboarding welcome",
+  "title_fa": "پیام خوش‌آمد مشتری",
+  "description": "Write a welcome message and first-week onboarding sequence that tells a new customer what happens next and how to get started.",
+  "description_fa": "پیام خوش‌آمد و دنبالهٔ هفتهٔ اول را می‌نویسد تا مشتری تازه بداند چه چیزی در پیش است و چگونه کار را شروع کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "support",
+    "business"
+  ],
+  "tags": [
+    "خوش‌آمدگویی",
+    "شروع همکاری",
+    "مشتری تازه",
+    "راه‌اندازی",
+    "پیام اول",
+    "آموزش اولیه"
+  ],
+  "features": [
+    "پیام اول با یک اقدام مشخص",
+    "برنامهٔ هفتهٔ اول در سه پیام",
+    "معرفی راه‌های تماس و پشتیبانی",
+    "فهرست موفقیت‌های اولیه برای مشتری",
+    "نسخهٔ پیامکی و ایمیلی"
+  ],
+  "example": "مشتری جدیدی نرم‌افزار حسابداری ما را خریده، پیام خوش‌آمد و برنامهٔ هفتهٔ اول راه‌اندازی را بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

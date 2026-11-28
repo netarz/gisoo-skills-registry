@@ -1,0 +1,34 @@
+{
+  "id": "hotel-booking-compare",
+  "title": "Accommodation comparison",
+  "title_fa": "مقایسه اقامتگاه‌ها",
+  "description": "Compare several hotels, villas or guesthouses on location, total cost, cancellation terms and real review patterns, then recommend one with reasons.",
+  "description_fa": "چند هتل، ویلا یا اقامتگاه را بر پایهٔ موقعیت، هزینهٔ کل، شرایط لغو و الگوی نظرهای واقعی مقایسه می‌کند و با دلیل یکی را پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "daily-life"
+  ],
+  "tags": [
+    "رزرو هتل",
+    "مقایسهٔ اقامتگاه",
+    "ویلا",
+    "شرایط لغو",
+    "نظر مسافران",
+    "انتخاب هتل"
+  ],
+  "features": [
+    "جدول مقایسهٔ موقعیت، هزینه و امکانات",
+    "بررسی هزینهٔ پنهان و شرایط لغو",
+    "خواندن الگوی نظرهای مسافران",
+    "پیشنهاد نهایی با دلیل و گزینهٔ پشتیبان"
+  ],
+  "example": "بین سه هتل در کیش مانده‌ام، مشخصاتشان را می‌دهم. کدام برای یک خانوادهٔ چهار نفره بهتر است؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

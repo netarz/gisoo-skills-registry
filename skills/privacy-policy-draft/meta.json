@@ -1,0 +1,35 @@
+{
+  "id": "privacy-policy-draft",
+  "title": "General privacy policy draft",
+  "title_fa": "پیش‌نویس حریم خصوصی",
+  "description": "Draft a general privacy policy structure for a small website from the data it actually collects, flagged clearly for review by a legal professional.",
+  "description_fa": "بر پایهٔ داده‌هایی که سایت واقعاً جمع می‌کند، پیش‌نویس عمومی صفحهٔ حریم خصوصی می‌نویسد؛ این متن راهنماست و باید متخصص حقوقی بازبینی کند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "web",
+    "legal"
+  ],
+  "tags": [
+    "حریم خصوصی",
+    "سیاست",
+    "داده شخصی",
+    "کوکی",
+    "پیش‌نویس",
+    "سایت"
+  ],
+  "features": [
+    "فهرست داده‌های جمع‌آوری‌شده و دلیل هر کدام",
+    "بخش‌های استاندارد صفحهٔ حریم خصوصی",
+    "بخش کوکی و ابزارهای تحلیل",
+    "فهرست پرسش‌هایی برای بازبینی حقوقی"
+  ],
+  "example": "برای سایت فروشگاهی کوچکم که نام، شماره و آدرس مشتری را می‌گیرد پیش‌نویس صفحهٔ حریم خصوصی بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

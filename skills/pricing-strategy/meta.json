@@ -1,0 +1,35 @@
+{
+  "id": "pricing-strategy",
+  "title": "Pricing strategy guide",
+  "title_fa": "راهنمای انتخاب روش قیمت‌گذاری",
+  "description": "Compare cost-plus, competitor-based and value-based pricing for the user's product, test a price range and plan a simple price experiment.",
+  "description_fa": "روش‌های قیمت‌گذاری مبتنی بر هزینه، رقبا و ارزش را برای محصول شما می‌سنجد و یک آزمون ساده برای تعیین بازهٔ قیمت پیشنهاد می‌دهد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "business",
+    "finance"
+  ],
+  "tags": [
+    "قیمت‌گذاری",
+    "حاشیه سود",
+    "ارزش ادراک‌شده",
+    "آزمون قیمت",
+    "رقبا",
+    "پلن"
+  ],
+  "features": [
+    "محاسبهٔ کف قیمت از هزینه و حاشیهٔ سود",
+    "بازهٔ قیمت از مقایسهٔ رقبا",
+    "پرسش‌های سنجش ارزش از دید مشتری",
+    "طرح آزمون قیمت و نمایش پلن‌های سه‌گانه"
+  ],
+  "example": "یک دورهٔ آنلاین عکاسی ساخته‌ام و هزینه‌هایم مشخص است. نمی‌دانم چه قیمتی بگذارم، کمکم کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

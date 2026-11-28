@@ -1,0 +1,35 @@
+{
+  "id": "laravel-migration-design",
+  "title": "Laravel migration and schema design",
+  "title_fa": "طراحی مایگریشن و ساختار جدول در لاراول",
+  "description": "Design tables, columns, indexes, foreign keys and relations for a Laravel feature and write the migrations and models in a safe order.",
+  "description_fa": "برای یک قابلیت در لاراول جدول‌ها، ستون‌ها، ایندکس‌ها، کلیدهای خارجی و رابطه‌ها را طراحی می‌کند و مایگریشن و مدل را با ترتیب امن می‌نویسد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "programming",
+    "data"
+  ],
+  "tags": [
+    "مایگریشن",
+    "لاراول",
+    "پایگاه داده",
+    "ایندکس",
+    "کلید خارجی",
+    "طراحی جدول"
+  ],
+  "features": [
+    "طراحی جدول و نوع ستون‌ها با دلیل",
+    "ایندکس و کلید خارجی مناسب الگوی پرس‌وجو",
+    "مایگریشن آمادهٔ اجرا با متد down",
+    "مدل با رابطه‌ها و فیلدهای قابل پر شدن"
+  ],
+  "example": "می‌خواهم برای فروشگاهم سیستم کوپن تخفیف اضافه کنم که به کاربر و محصول وصل می‌شود. جدول‌ها و مایگریشن را طراحی کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

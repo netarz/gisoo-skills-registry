@@ -1,0 +1,35 @@
+{
+  "id": "prd-writing",
+  "title": "Product requirements document",
+  "title_fa": "سند نیازمندی محصول",
+  "description": "Write a product requirements document with problem, goal, success metrics, scope, user stories and open questions that a team can build from.",
+  "description_fa": "سند نیازمندی محصول (PRD) می‌نویسد؛ مسئله، هدف، معیار موفقیت، دامنه، داستان‌های کاربر و پرسش‌های بازِ تیم را شفاف می‌چیند.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "product",
+    "planning"
+  ],
+  "tags": [
+    "PRD",
+    "نیازمندی محصول",
+    "معیار موفقیت",
+    "داستان کاربر",
+    "مدیر محصول",
+    "توسعه"
+  ],
+  "features": [
+    "بیان مسئله و هدف در چند جمله",
+    "معیار موفقیت قابل‌اندازه‌گیری",
+    "داستان‌های کاربر با شرط پذیرش",
+    "فهرست خارج از دامنه و پرسش‌های باز"
+  ],
+  "example": "برای قابلیت «پرداخت اقساطی» در اپ فروشگاهی‌مان یک سند نیازمندی محصول بنویس که تیم فنی بتواند از رویش شروع کند",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ielts-writing-feedback",
+  "title": "IELTS writing feedback",
+  "title_fa": "بازخورد رایتینگ آیلتس با معیارهای رسمی",
+  "description": "Review an IELTS Task 1 or Task 2 answer against the four public band criteria and return scored feedback with concrete fixes.",
+  "description_fa": "نوشتهٔ آیلتس شما را بر پایهٔ چهار معیار نمره‌دهی بررسی می‌کند، نمرهٔ تقریبی می‌دهد و نشان می‌دهد کدام جمله‌ها را چگونه بهتر کنید.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "language",
+    "education"
+  ],
+  "tags": [
+    "آیلتس",
+    "رایتینگ",
+    "نمره‌دهی",
+    "تسک ۲",
+    "بازخورد",
+    "آزمون زبان"
+  ],
+  "features": [
+    "نمرهٔ تقریبی برای هر یک از چهار معیار",
+    "نشان‌دادن جمله‌های ضعیف با بازنویسی پیشنهادی",
+    "بررسی ساختار پاراگراف‌ها و پاسخ به سؤال",
+    "برنامهٔ تمرین برای سه ضعف اصلی"
+  ],
+  "example": "این Task 2 را نوشته‌ام دربارهٔ آموزش آنلاین. نمره‌اش چند می‌شود و کجا ضعف دارم؟",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

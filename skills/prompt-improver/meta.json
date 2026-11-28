@@ -1,0 +1,34 @@
+{
+  "id": "prompt-improver",
+  "title": "Prompt improver",
+  "title_fa": "بهتر کردن پرامپت",
+  "description": "Rewrite a vague request to an AI assistant into a precise prompt with role, goal, context, constraints and an output format, and explain what was added.",
+  "description_fa": "درخواست مبهم به دستیار هوشمند را به پرامپت دقیق بازنویسی می‌کند؛ با نقش، هدف، زمینه، محدودیت‌ها و قالب خروجی، و توضیح می‌دهد چه چیزی اضافه شد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "ai",
+    "productivity"
+  ],
+  "tags": [
+    "پرامپت",
+    "بازنویسی",
+    "دستیار هوشمند",
+    "دستور دقیق",
+    "هوش مصنوعی"
+  ],
+  "features": [
+    "بازنویسی درخواست در پنج بخش روشن",
+    "فهرست اطلاعاتی که کاربر باید تکمیل کند",
+    "دو نسخه، کوتاه و کامل",
+    "توضیح تغییرها برای یادگیری کاربر"
+  ],
+  "example": "به دستیار نوشته‌ام «برای فروشگاهم متن بنویس» و جواب خوبی نگرفتم، این درخواست را بهتر کن",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "say-no-politely",
+  "title": "Saying no politely",
+  "title_fa": "نه گفتن مودبانه با حفظ رابطه",
+  "description": "Decline requests warmly and clearly with a four-part structure, ready sentences for family, work and friends, and options such as a delay or partial yes.",
+  "description_fa": "رد درخواست را مهربانانه و روشن با ساختار چهارجزئی می‌آموزد؛ جمله‌های آماده برای خانواده، کار و دوستان و گزینه‌هایی مثل مهلت یا قبول جزئی.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "growth",
+    "daily-life"
+  ],
+  "tags": [
+    "نه گفتن",
+    "رد درخواست",
+    "تعارف",
+    "رابطه",
+    "مرزبندی"
+  ],
+  "features": [
+    "ساختار چهارجزئی برای نه گفتن",
+    "جمله‌های آماده برای خانواده، کار و دوستان",
+    "گزینه‌های میانه مثل مهلت و قبول جزئی",
+    "پاسخ به اصرار و تعارف"
+  ],
+  "example": "همکاری مدام از من کمک می‌خواهد و نمی‌توانم رد کنم، چند جملهٔ مؤدبانه برای نه گفتن بنویس",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}

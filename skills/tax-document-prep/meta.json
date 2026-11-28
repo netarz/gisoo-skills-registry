@@ -1,0 +1,35 @@
+{
+  "id": "tax-document-prep",
+  "title": "Tax documents preparation",
+  "title_fa": "آماده‌سازی مدارک مالیاتی",
+  "description": "Collect, categorize and label income and expense documents before a tax filing, and produce a checklist of what is missing for the accountant.",
+  "description_fa": "اسناد درآمد و هزینه را پیش از اظهار مالیاتی جمع و دسته‌بندی و نام‌گذاری می‌کند و فهرست موارد ناقص را برای مشاور آماده می‌سازد.",
+  "publisher": {
+    "name": "Gisoo",
+    "url": "https://gisoo.pro"
+  },
+  "categories": [
+    "finance",
+    "checklist"
+  ],
+  "tags": [
+    "مالیات",
+    "اظهارنامه",
+    "مدارک",
+    "دسته‌بندی",
+    "حسابدار",
+    "چک‌لیست"
+  ],
+  "features": [
+    "فهرست دسته‌بندی‌شدهٔ اسناد درآمد، هزینه و دارایی",
+    "نام‌گذاری و پوشه‌بندی منظم فایل‌ها",
+    "شناسایی مدارک ناقص یا ناخوانا",
+    "خلاصهٔ یک‌صفحه‌ای برای تحویل به حسابدار"
+  ],
+  "example": "نزدیک موعد اظهار مالیاتی‌ام است و فاکتورها و رسیدها همه جا پراکنده‌اند. کمک کن مدارکم را منظم کنم",
+  "language": "fa",
+  "version": "1.0.0",
+  "license": "MIT",
+  "verified": false,
+  "added_at": "2026-11-28"
+}
